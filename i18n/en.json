@@ -1,0 +1,317 @@
+{
+  "nav": {
+    "explore": "Explore",
+    "map": "Map",
+    "plan": "Plan",
+    "saved": "Saved",
+    "contact": "Contact"
+  },
+  "hero": {
+    "kicker": "TRAVEL JOURNAL · UTTARA KANNADA, KARNATAKA",
+    "title": "Where misty Sahyadri ghats descend into the Arabian Sea.",
+    "lead": "Curated field guide to crescent coves, roaring canyon waterfalls, laterite coastal forts, and ancient temple towns across Karnataka’s emerald coastline.",
+    "ctaExplore": "Explore destinations",
+    "ctaSaved": "View wishlist",
+    "statPlaces": "Destinations",
+    "statGeo": "Geography",
+    "statGeoVal": "Western Ghats & Coast",
+    "statWindow": "Best window",
+    "statWindowVal": "Oct – Mar"
+  },
+  "explore": {
+    "eyebrow": "FIELD ATLAS",
+    "title": "Discover Uttara Kannada",
+    "searchPlaceholder": "Search Yana Caves, Banavasi, Kumta, Byndoor, quiet beaches…",
+    "nearMe": "Near me",
+    "sortLabel": "Sort by",
+    "sortName": "Name (A–Z)",
+    "sortDistance": "Distance (nearest)",
+    "talukAll": "All taluks",
+    "seasonAll": "All seasons",
+    "seasonWinter": "Winter (Oct–Feb)",
+    "seasonPostMonsoon": "Post-monsoon (Aug–Nov)",
+    "seasonMonsoon": "Monsoon (Jun–Sep)",
+    "seasonSummer": "Summer (Mar–May)",
+    "feeAll": "All entry types",
+    "feeFree": "Free entry",
+    "feePaid": "Ticket / permit",
+    "feeCheck": "Check locally",
+    "resetFilters": "Reset filters",
+    "emptyTitle": "No places match your filter",
+    "emptyDesc": "Try clearing your search keyword or adjusting the filters.",
+    "showingPrefix": "Showing",
+    "showingOf": "of",
+    "showingSuffix": "places",
+    "awaySuffix": "km away",
+    "exploreBtn": "Explore",
+    "quietTag": "Quiet & less crowded"
+  },
+  "categories": {
+    "all": "All",
+    "beaches": "Beaches",
+    "waterfalls": "Waterfalls",
+    "temples": "Temples",
+    "heritage": "Heritage",
+    "nature": "Nature & Ghats",
+    "quiet": "Quiet Beaches"
+  },
+  "saved": {
+    "eyebrow": "YOUR SHORTLIST",
+    "title": "Saved Places",
+    "clear": "Clear saved",
+    "shareList": "Share my list",
+    "empty": "Tap the ♥ button on any destination card to save places to your Uttara Kannada wishlist.",
+    "copied": "Wishlist link copied!"
+  },
+  "modal": {
+    "bestSeason": "Best season",
+    "entryFee": "Entry fee",
+    "timings": "Timings",
+    "howToReach": "How to reach",
+    "tips": "Travel tips",
+    "nearby": "Nearby places",
+    "openGmaps": "Open in Google Maps",
+    "directions": "Get Directions",
+    "share": "Share",
+    "save": "Save",
+    "saved": "Saved",
+    "monsoonTitle": "Monsoon Caution (June – September)",
+    "monsoonText": "Heavy Sahyadri rainfall brings rough Arabian Sea swells, strong rip currents, slippery trails, and swollen river currents. Check local advisories before visiting.",
+    "weatherTitle": "Current Weather",
+    "whatsapp": "WhatsApp",
+    "copyLink": "Copy link",
+    "copied": "Copied!"
+  },
+  "map": {
+    "eyebrow": "FULL DISTRICT MAP",
+    "title": "Uttara Kannada Interactive Map",
+    "subtitle": "Color-coded pins by category. Tap Near me to sort destinations from your location.",
+    "viewDetails": "View details",
+    "openGmaps": "Google Maps",
+    "geoPending": "Locating you…",
+    "geoDenied": "Location permission denied. Showing all destinations without distance sorting.",
+    "geoUnsupported": "Geolocation is not supported in your browser."
+  },
+  "plan": {
+    "eyebrow": "CURATED ROUTES",
+    "title": "Plan Your Trip",
+    "subtitle": "Ready-made 2 to 5 day itineraries with travel time estimates and full Google Maps routes.",
+    "openFullRoute": "Open full route in Google Maps",
+    "travelNote": "Travel:",
+    "daysLabel": "Days"
+  },
+  "film": {
+    "eyebrow": "VISUAL DISPATCH",
+    "title": "Uttara Kannada on Film",
+    "lead": "Long-form tourism reels load only on demand from YouTube privacy-enhanced mode (youtube-nocookie.com) so pages stay fast on low-bandwidth ghat roads.",
+    "watchBtn": "Watch overview film"
+  },
+  "contact": {
+    "eyebrow": "LOCAL TIPS & INQUIRIES",
+    "title": "Ask a Local Guide or Suggest an Update",
+    "lead": "Planning a monsoon trek, coastal loop, or spotted a changed entry timing? Drop a message below.",
+    "nameLabel": "Your Name",
+    "emailLabel": "Email Address",
+    "topicLabel": "Topic",
+    "topicTrip": "Trip route advice",
+    "topicPlace": "Suggest a new place",
+    "topicFix": "Correction / timing update",
+    "messageLabel": "Message",
+    "submit": "Send message",
+    "successTitle": "Thank you! Your message has been sent.",
+    "successBody": "We received your inquiry and will reply soon."
+  },
+  "mobileNav": {
+    "explore": "Explore",
+    "map": "Map",
+    "plan": "Plan",
+    "saved": "Saved"
+  },
+  "footer": {
+    "tagline": "Independent travel guide celebrating Karnataka’s Western Ghats & Konkan coast.",
+    "note": "Verify local forest permits, ferry timings, and tide safety before travel.",
+    "madeBy": "Made with love from Shrinivas Hegde"
+  },
+  "places": {
+    "om-beach": {
+      "name": "Om Beach",
+      "shortDesc": "Gokarna's signature crescent shoreline shaped naturally like the sacred Om symbol."
+    },
+    "kudle-beach": {
+      "name": "Kudle Beach",
+      "shortDesc": "Wide palm-fringed cove tucked beneath coastal hillocks a short walk from Gokarna."
+    },
+    "gokarna-mahabaleshwar-temple": {
+      "name": "Mahabaleshwar Temple, Gokarna",
+      "shortDesc": "Ancient granite Shiva shrine housing the sacred Atmalinga steps from Gokarna Main Beach."
+    },
+    "murudeshwar-temple": {
+      "name": "Murudeshwar Temple & Raja Gopura",
+      "shortDesc": "Dramatic seaside temple on Kanduka Hill with a towering Raja Gopura and Shiva statue."
+    },
+    "yana-rocks": {
+      "name": "Yana Rocks & Caves",
+      "shortDesc": "Towering black karst limestone monoliths and natural Yana Caves in dense Sahyadri rainforest."
+    },
+    "unchalli-falls": {
+      "name": "Unchalli Falls",
+      "shortDesc": "Thunderous 116-metre cascade where the Aghanashini River plunges into a misty gorge."
+    },
+    "magod-falls": {
+      "name": "Magod Falls",
+      "shortDesc": "Two-tiered Bedti River waterfall plunging into a verdant Western Ghats valley."
+    },
+    "mirjan-fort": {
+      "name": "Mirjan Fort",
+      "shortDesc": "Moss-draped laterite fort near the Aghanashini river tied to Queen Chennabhairadevi."
+    },
+    "banavasi-madhukeshwara-temple": {
+      "name": "Madhukeshwara Temple, Banavasi",
+      "shortDesc": "9th-century sandstone shrine in Karnataka's oldest historical capital on the Varada river."
+    },
+    "sirsi-marikamba-temple": {
+      "name": "Sri Marikamba Temple, Sirsi",
+      "shortDesc": "Vibrant 17th-century temple adorned with traditional Kaavi mural art in Sirsi."
+    },
+    "devbagh-beach": {
+      "name": "Devbagh Beach",
+      "shortDesc": "Casuarina-lined sandy spit where the Kali River meets the Arabian Sea near Karwar."
+    },
+    "karwar-tagore-beach": {
+      "name": "Rabindranath Tagore Beach, Karwar",
+      "shortDesc": "Broad crescent city promenade that inspired Rabindranath Tagore's earliest drama."
+    },
+    "idagunji-mahaganapati-temple": {
+      "name": "Sri Mahaganapati Temple, Idagunji",
+      "shortDesc": "Celebrated two-armed Ganesha shrine nestled in green areca groves near Honnavar."
+    },
+    "dandeli-wildlife-sanctuary": {
+      "name": "Dandeli Wildlife Sanctuary",
+      "shortDesc": "Biodiverse moist-deciduous forest famed for hornbills, black panthers, and the Kali valley."
+    },
+    "syntheri-rocks": {
+      "name": "Syntheri Rocks",
+      "shortDesc": "Dramatic 300-foot granite monolith carved by the rushing Kaneri River in Dandeli forests."
+    },
+    "half-moon-beach": {
+      "name": "Half Moon Beach",
+      "shortDesc": "Secluded crescent cove reachable by coastal cliff trail or boat from Om Beach."
+    },
+    "paradise-beach": {
+      "name": "Paradise Beach",
+      "shortDesc": "Rocky-headland pocket beach at the southern tip of Gokarna's classic trek."
+    },
+    "murudeshwar-beach": {
+      "name": "Murudeshwar Beach",
+      "shortDesc": "Lively crescent shoreline sweeping beneath Kanduka Hill and Murudeshwar Gopura."
+    },
+    "kumta-beach": {
+      "name": "Kumta Beach",
+      "shortDesc": "Quiet coastal strip near Vannalli and Baada villages with palm groves and fishing boats."
+    },
+    "tadadi": {
+      "name": "Tadadi",
+      "shortDesc": "Scenic fishing harbour and estuary where the Aghanashini River meets the Arabian Sea."
+    },
+    "kasarkod-beach": {
+      "name": "Kasarkod Beach",
+      "shortDesc": "Blue Flag certified eco-beach south of Honnavar with casuarina trails and clean sands."
+    },
+    "ankola-beach": {
+      "name": "Ankola Beach",
+      "shortDesc": "Unhurried Konkan coastline near Belambar and Nadibag fringed with coconut palms."
+    },
+    "sathodi-falls": {
+      "name": "Sathodi Falls",
+      "shortDesc": "Broad rectangular curtain cascade hidden in Kallaramane Ghat near Yellapur."
+    },
+    "vibhooti-falls": {
+      "name": "Vibhooti Falls",
+      "shortDesc": "Clear forest cascade near Yana named after the limestone rocks framing its stream."
+    },
+    "burude-falls": {
+      "name": "Burude Falls",
+      "shortDesc": "Secluded multi-step waterfall set amidst dense Siddapur spice estates and ghats."
+    },
+    "shivaganga-falls": {
+      "name": "Shivaganga Falls",
+      "shortDesc": "74-metre waterfall on the Shalmala River tucked behind a verdant gorge near Sonda."
+    },
+    "apsarakonda-falls": {
+      "name": "Apsarakonda Falls",
+      "shortDesc": "Hillside waterfall and coastal park overlooking Apsarakonda cove near Honnavar."
+    },
+    "sahasralinga": {
+      "name": "Sahasralinga",
+      "shortDesc": "Hundreds of ancient Shiva lingas carved onto mid-stream boulders of the Shalmala River."
+    },
+    "sadashivgad-fort": {
+      "name": "Sadashivgad Fort",
+      "shortDesc": "Hilltop 18th-century fort guarding the confluence of the Kali River and Arabian Sea."
+    },
+    "warship-museum": {
+      "name": "Warship Museum (INS Chapal)",
+      "shortDesc": "Decommissioned 1971-era Indian Navy missile boat exhibited ashore on Tagore Beach."
+    },
+    "kavala-caves": {
+      "name": "Kavala Caves",
+      "shortDesc": "Ancient volcanic-limestone subterranean caverns reached down 375 steps in Kali Tiger Reserve."
+    },
+    "castle-rock": {
+      "name": "Castle Rock",
+      "shortDesc": "Misty Sahyadri railway outpost bordering Goa, gateway to Dudhsagar & Braganza Ghat."
+    },
+    "supa-dam": {
+      "name": "Supa Dam",
+      "shortDesc": "101-metre concrete gravity dam across the Kali River surrounded by Ganeshgudi hills."
+    },
+    "anshi-national-park": {
+      "name": "Anshi National Park",
+      "shortDesc": "Evergreen core of Kali Tiger Reserve along the winding Karwar–Joida mountain pass."
+    },
+    "kali-river-rafting": {
+      "name": "Kali River Rafting (Ganeshgudi)",
+      "shortDesc": "White-water rafting stretch below Supa Dam weaving through emerald Kali canyon rapids."
+    },
+    "devimane-ghat": {
+      "name": "Devimane Ghat",
+      "shortDesc": "Lush Western Ghats mountain pass connecting Kumta coast to Sirsi plateau."
+    },
+    "mundgod-tibetan-settlement": {
+      "name": "Mundgod Tibetan Settlement",
+      "shortDesc": "Peaceful Doeguling monastic settlement home to Drepung & Gaden Tibetan monasteries."
+    },
+    "honnavar-backwaters": {
+      "name": "Honnavar Backwaters & Mangrove Boardwalk",
+      "shortDesc": "Sharavathi estuary islands, wooden mangrove boardwalk, and sunset boat cruises."
+    },
+    "nirvana-beach": {
+      "name": "Nirvana Beach",
+      "shortDesc": "Expansive, uncrowded Kumta golden shoreline backed by casuarinas, famed for quiet sunsets."
+    },
+    "baada-beach": {
+      "name": "Baada Beach",
+      "shortDesc": "Secluded Kumta coastal pocket tucked between wooded hills and quiet laterite cliffs."
+    },
+    "aghanashini-beach": {
+      "name": "Aghanashini Beach & Estuary",
+      "shortDesc": "Untouched river-meets-sea shoreline, ferry crossing, and mangrove coast near Kumta."
+    },
+    "ottinene-beach": {
+      "name": "Ottinene Beach & Sunset Point",
+      "shortDesc": "Peaceful forested cliffside (Kshitija Nesara Dhama) above quiet sands just south of Bhatkal."
+    },
+    "someshwara-beach-byndoor": {
+      "name": "Someshwara Beach, Paduvari",
+      "shortDesc": "Uncrowded river-estuary golden beach beside an ancient shore Shiva temple in Byndoor."
+    },
+    "sonda-swarnavalli-matha": {
+      "name": "Sonda Swarnavalli Matha",
+      "shortDesc": "Historic Advaita spiritual seat (Shri Sonda Swarnavalli Mahasamsthanam) on the Shalmala banks amidst Malnad hills."
+    },
+    "bhimana-gudda": {
+      "name": "Bhimana Gudda",
+      "shortDesc": "Panoramic ~636 m Western Ghats hilltop viewpoint near Nilkund overlooking the Aghanashini valley."
+    }
+  }
+}

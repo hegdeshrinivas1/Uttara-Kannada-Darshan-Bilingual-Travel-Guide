@@ -1,0 +1,255 @@
+[
+  {
+    "id": "gokarna-2d",
+    "days": 2,
+    "title": "2 Days Gokarna: Beaches & Sacred Temple",
+    "kannadaTitle": "2 ದಿನಗಳ ಗೋಕರ್ಣ: ಕಡಲತೀರ ಮತ್ತು ದೇವಾಲಯ ಪ್ರವಾಸ",
+    "summary": "Classic cliff-trail beach hopping paired with ancient Car Street heritage.",
+    "kannadaSummary": "ಬೆಟ್ಟದ ಕಾಲುಹಾದಿಯ ಬೀಚ್ ನಡಿಗೆ ಮತ್ತು ಪ್ರಾಚೀನ ಮಹಾಬಲೇಶ್ವರ ದರ್ಶನ.",
+    "stops": [
+      {
+        "day": 1,
+        "slug": "gokarna-mahabaleshwar-temple",
+        "time": "Morning · Day 1",
+        "travelTime": "Start in Gokarna town",
+        "note": "Begin with early morning darshan at Mahabaleshwar Temple and a walk along Gokarna Main Beach."
+      },
+      {
+        "day": 1,
+        "slug": "kudle-beach",
+        "time": "Afternoon · Day 1",
+        "travelTime": "~10 min drive + 10 min walk",
+        "note": "Check in near Kudle ridge, relax under palm shade, and watch sunset across the horseshoe bay."
+      },
+      {
+        "day": 2,
+        "slug": "om-beach",
+        "time": "Morning · Day 2",
+        "travelTime": "~15 min ridge walk or 10 min auto",
+        "note": "Walk south over the headland to Om Beach for views of the twin crescent curves."
+      },
+      {
+        "day": 2,
+        "slug": "half-moon-beach",
+        "time": "Midday · Day 2",
+        "travelTime": "~25 min coastal trail",
+        "note": "Trek the shaded headland trail to secluded Half Moon cove."
+      },
+      {
+        "day": 2,
+        "slug": "paradise-beach",
+        "time": "Afternoon · Day 2",
+        "travelTime": "~25 min cliff hike",
+        "note": "Finish at Paradise Beach boulders before returning by motorboat or trail before dusk."
+      }
+    ]
+  },
+  {
+    "id": "dandeli-3d",
+    "days": 3,
+    "title": "3 Days Dandeli Adventure: Rafting, Safari & Caves",
+    "kannadaTitle": "3 ದಿನಗಳ ದಾಂಡೇಲಿ ಸಾಹಸ: ರಾಫ್ಟಿಂಗ್, ಸಫಾರಿ ಮತ್ತು ಗುಹೆಗಳು",
+    "summary": "White-water rapids, hornbill-rich forests, limestone caverns, and river canyons.",
+    "kannadaSummary": "ಕಾಳಿ ನದಿ ರಾಫ್ಟಿಂಗ್, ಅರಣ್ಯ ಸಫಾರಿ, ಕವಳ ಗುಹೆ ಮತ್ತು ಸಿಂಥೇರಿ ರಾಕ್ಸ್.",
+    "stops": [
+      {
+        "day": 1,
+        "slug": "supa-dam",
+        "time": "Morning · Day 1",
+        "travelTime": "Start near Ganeshgudi",
+        "note": "Take in reservoir vistas at Ganeshgudi viewpoints overlooking Supa Dam."
+      },
+      {
+        "day": 1,
+        "slug": "kali-river-rafting",
+        "time": "Midday · Day 1",
+        "travelTime": "~10 min from Supa Dam",
+        "note": "Tackle Class II–III rapids on the 9 km Kali River rafting stretch (subject to water release)."
+      },
+      {
+        "day": 2,
+        "slug": "dandeli-wildlife-sanctuary",
+        "time": "Morning · Day 2",
+        "travelTime": "~30 min drive to Dandeli",
+        "note": "Take an early morning Forest Department safari for Great Hornbills and forest wildlife."
+      },
+      {
+        "day": 2,
+        "slug": "syntheri-rocks",
+        "time": "Afternoon · Day 2",
+        "travelTime": "~55 min forest drive",
+        "note": "Descend the shaded steps to the 300-foot Syntheri granite monolith by the Kaneri River."
+      },
+      {
+        "day": 3,
+        "slug": "kavala-caves",
+        "time": "Morning · Day 3",
+        "travelTime": "~45 min via Ambikanagar",
+        "note": "Explore the subterranean limestone chambers of Kavala Caves with headlamps before heading out."
+      }
+    ]
+  },
+  {
+    "id": "coastal-3d",
+    "days": 3,
+    "title": "3 Days Coastal: Karwar – Devbagh – Murudeshwar – Gokarna",
+    "kannadaTitle": "3 ದಿನಗಳ ಕರಾವಳಿ ಪ್ರವಾಸ: ಕಾರವಾರ – ದೇವಬಾಗ್ – ಮುರುಡೇಶ್ವರ – ಗೋಕರ್ಣ",
+    "summary": "Scenic NH-66 Konkan coastal drive connecting island bays, sea temples, and forts.",
+    "kannadaSummary": "ಕಾರವಾರದ ಕಡಲತೀರ, ದೇವಬಾಗ್, ಮುರುಡೇಶ್ವರ ಮತ್ತು ಗೋಕರ್ಣ ತೀರಗಳ ಸಂಪೂರ್ಣ ಪಯಣ.",
+    "stops": [
+      {
+        "day": 1,
+        "slug": "karwar-tagore-beach",
+        "time": "Morning · Day 1",
+        "travelTime": "Start in Karwar",
+        "note": "Stroll Rabindranath Tagore Beach and step aboard the INS Chapal Warship Museum."
+      },
+      {
+        "day": 1,
+        "slug": "devbagh-beach",
+        "time": "Afternoon · Day 1",
+        "travelTime": "~15 min across Kali bridge",
+        "note": "Cross the Kali estuary to Devbagh casuarina sands and climb nearby Sadashivgad Fort for sunset."
+      },
+      {
+        "day": 2,
+        "slug": "murudeshwar-temple",
+        "time": "Morning · Day 2",
+        "travelTime": "~2 hr 15 min south via NH-66",
+        "note": "Visit Kanduka Hill temple, ride the Raja Gopura lift, and unwind along Murudeshwar Beach."
+      },
+      {
+        "day": 2,
+        "slug": "honnavar-backwaters",
+        "time": "Afternoon · Day 2",
+        "travelTime": "~35 min north toward Honnavar",
+        "note": "Walk the Sharavathi mangrove boardwalk and watch sunset over Kasarkod Eco Beach."
+      },
+      {
+        "day": 3,
+        "slug": "mirjan-fort",
+        "time": "Morning · Day 3",
+        "travelTime": "~45 min north via NH-66",
+        "note": "Explore moss-clad laterite walls at Mirjan Fort before finishing the afternoon at Om Beach, Gokarna."
+      },
+      {
+        "day": 3,
+        "slug": "om-beach",
+        "time": "Evening · Day 3",
+        "travelTime": "~30 min from Mirjan",
+        "note": "End your coastal loop watching sunset over Om Beach's twin bays."
+      }
+    ]
+  },
+  {
+    "id": "ghats-4d",
+    "days": 4,
+    "title": "4 Days Ghats: Sirsi – Banavasi – Sahasralinga – Unchalli – Magod – Yana",
+    "kannadaTitle": "4 ದಿನಗಳ ಮಲೆನಾಡು-ಘಟ್ಟ ಪ್ರವಾಸ: ಶಿರಸಿ – ಬನವಾಸಿ – ಸಹಸ್ರಲಿಂಗ – ಉಂಚಳ್ಳಿ – ಮಾಗೋಡು – ಯಾಣ",
+    "summary": "Deep dive into Malnad temple architecture, river lingas, canyon waterfalls, and karst spires.",
+    "kannadaSummary": "ಶಿರಸಿಯ ದೇವಾಲಯಗಳು, ಬನವಾಸಿ, ಸಹಸ್ರಲಿಂಗ, ಉಂಚಳ್ಳಿ, ಮಾಗೋಡು ಜಲಪಾತ ಮತ್ತು ಯಾಣ ಶಿಖರಗಳು.",
+    "stops": [
+      {
+        "day": 1,
+        "slug": "sirsi-marikamba-temple",
+        "time": "Morning · Day 1",
+        "travelTime": "Base in Sirsi",
+        "note": "Admire Kaavi mural art at Sri Marikamba Temple before driving out to Banavasi."
+      },
+      {
+        "day": 1,
+        "slug": "banavasi-madhukeshwara-temple",
+        "time": "Afternoon · Day 1",
+        "travelTime": "~35 min from Sirsi",
+        "note": "Explore Karnataka's oldest historical capital on the Varada River and Kadamba stonework."
+      },
+      {
+        "day": 2,
+        "slug": "sahasralinga",
+        "time": "Morning · Day 2",
+        "travelTime": "~30 min north of Sirsi",
+        "note": "Walk the suspension bridge over the carved Shalmala River lingas amid peaceful forest bends."
+      },
+      {
+        "day": 2,
+        "slug": "sonda-swarnavalli-matha",
+        "time": "Midday · Day 2",
+        "travelTime": "~15 min via Sonda road",
+        "note": "Visit Shri Sonda Swarnavalli Mahasamsthanam and serene Shalmala riverside shrines before heading to Yellapur."
+      },
+      {
+        "day": 2,
+        "slug": "magod-falls",
+        "time": "Afternoon · Day 2",
+        "travelTime": "~1 hr 20 min via Yellapur",
+        "note": "Witness the two-step Bedti River cascade and stay near Jenukallu Gudda for dusk."
+      },
+      {
+        "day": 3,
+        "slug": "unchalli-falls",
+        "time": "Morning · Day 3",
+        "travelTime": "~1 hr 30 min via Siddapur road",
+        "note": "Experience the thunderous 116-metre drop of Aghanashini at Unchalli Falls viewpoints."
+      },
+      {
+        "day": 4,
+        "slug": "yana-rocks",
+        "time": "Morning · Day 4",
+        "travelTime": "~1 hr 15 min via Devimane Ghat",
+        "note": "Hike the shaded forest trail up to the towering black karst pinnacles of Yana and Vibhooti Falls."
+      }
+    ]
+  },
+  {
+    "id": "best-5d",
+    "days": 5,
+    "title": "5 Days Best of Uttara Kannada (Coast + Ghats)",
+    "kannadaTitle": "5 ದಿನಗಳ ಉತ್ತರ ಕನ್ನಡ ಸಮಗ್ರ ಪ್ರವಾಸ (ಕರಾವಳಿ + ಘಟ್ಟ)",
+    "summary": "Grand circle uniting Dandeli jungles, Yellapur-Sirsi waterfalls, Yana forest spires, Gokarna coves, and Karwar bay.",
+    "kannadaSummary": "ದಾಂಡೇಲಿ ಕಾಡು, ಮಾಗೋಡು–ಉಂಚಳ್ಳಿ ಜಲಪಾತ, ಯಾಣ, ಗೋಕರ್ಣ, ಮುರುಡೇಶ್ವರ ಮತ್ತು ಕಾರವಾರದ ಪೂರ್ಣ ಸುತ್ತು.",
+    "stops": [
+      {
+        "day": 1,
+        "slug": "dandeli-wildlife-sanctuary",
+        "time": "Day 1",
+        "travelTime": "~1 hr 30 min from Hubballi",
+        "note": "Morning wildlife safari in Dandeli forests and afternoon Kali River rafting at Ganeshgudi."
+      },
+      {
+        "day": 2,
+        "slug": "magod-falls",
+        "time": "Day 2",
+        "travelTime": "~1 hr 45 min via Yellapur",
+        "note": "Head south to Magod Falls and Sahasralinga river carvings before halting in Sirsi."
+      },
+      {
+        "day": 3,
+        "slug": "unchalli-falls",
+        "time": "Day 3",
+        "travelTime": "~1 hr from Sirsi",
+        "note": "Morning overlook at Unchalli Falls, then descend Devimane Ghat to Yana Rocks."
+      },
+      {
+        "day": 4,
+        "slug": "murudeshwar-temple",
+        "time": "Day 4",
+        "travelTime": "~1 hr 45 min via Honnavar",
+        "note": "Visit Honnavar mangrove boardwalk, Idagunji Ganesha, and sunset at Murudeshwar Temple."
+      },
+      {
+        "day": 5,
+        "slug": "om-beach",
+        "time": "Day 5",
+        "travelTime": "~1 hr 30 min north to Gokarna",
+        "note": "Morning at Gokarna's Om Beach and Mirjan Fort, wrapping up at Tagore Beach or Sadashivgad in Karwar."
+      },
+      {
+        "day": 5,
+        "slug": "sadashivgad-fort",
+        "time": "Evening · Day 5",
+        "travelTime": "~1 hr 15 min north to Karwar",
+        "note": "Close the 5-day arc watching the Kali River meet the Arabian Sea from Sadashivgad Fort."
+      }
+    ]
+  }
+]

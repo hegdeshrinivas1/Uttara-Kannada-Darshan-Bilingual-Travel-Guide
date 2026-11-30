@@ -1,0 +1,3494 @@
+[
+  {
+    "id": "om-beach",
+    "slug": "om-beach",
+    "name": "Om Beach",
+    "kannadaName": "ಓಂ ಬೀಚ್",
+    "taluk": "Kumta",
+    "category": [
+      "beaches",
+      "nature"
+    ],
+    "shortDesc": "Gokarna's signature crescent shoreline shaped naturally like the sacred Om symbol.",
+    "longDesc": "Two sweeping bays meet at a rocky headland to trace the Devanagari Om curve along the Arabian Sea. Framed by coconut groves and red laterite cliffs, Om Beach is a hub for coastal treks toward Half Moon and Paradise beaches, quiet sunset views, and seasonal water sports.",
+    "bestSeason": "October to March",
+    "seasonTags": [
+      "winter",
+      "post-monsoon"
+    ],
+    "entryFee": "Free",
+    "feeType": "free",
+    "timings": "Open daily (daylight hours recommended)",
+    "howToReach": "About 6 km south of Gokarna town via paved coastal road; auto-rickshaws and scooters are available from Gokarna bus stand and Gokarna Road railway station (~15 km).",
+    "nearby": [
+      "kudle-beach",
+      "half-moon-beach",
+      "gokarna-mahabaleshwar-temple"
+    ],
+    "tips": [
+      "Start early or visit around 5 PM to avoid harsh midday sun.",
+      "Follow the marked cliff trail south to reach Half Moon Beach on foot.",
+      "Swim only in designated zones; rocky stretches have strong rip currents."
+    ],
+    "lat": 14.51906,
+    "lng": 74.32542,
+    "mapsQuery": "Om Beach, Kumta, Uttara Kannada",
+    "photo": "./images/om-beach.jpg",
+    "photoWidth": 1600,
+    "photoHeight": 900,
+    "photoAlt": "Elevated panoramic view showing the twin crescent bays of Om Beach in Gokarna",
+    "photoCredit": {
+      "photographer": "Abhinav Gupta",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AOm_Beach_Gokarna_%28233946249%29.jpeg"
+    },
+    "gallery": [
+      {
+        "src": "./images/om-beach.jpg",
+        "webp": "./images/om-beach.webp",
+        "src800": "./images/om-beach-800.jpg",
+        "webp800": "./images/om-beach-800.webp",
+        "width": 1600,
+        "height": 900,
+        "alt": "Elevated panoramic view showing the twin crescent bays of Om Beach in Gokarna",
+        "photographer": "Abhinav Gupta",
+        "license": "CC BY 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AOm_Beach_Gokarna_%28233946249%29.jpeg"
+      },
+      {
+        "src": "./images/om-beach-2.jpg",
+        "webp": "./images/om-beach-2.webp",
+        "src800": "./images/om-beach-2-800.jpg",
+        "webp800": "./images/om-beach-2-800.webp",
+        "width": 1600,
+        "height": 940,
+        "alt": "Golden sunset reflection across the sweeping Arabian Sea cove at Om Beach",
+        "photographer": "Saransh Gupta",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AOm_Beach%2C_Gokarna_%28Sunset%29.jpg"
+      },
+      {
+        "src": "./images/om-beach-3.jpg",
+        "webp": "./images/om-beach-3.webp",
+        "src800": "./images/om-beach-3-800.jpg",
+        "webp800": "./images/om-beach-3-800.webp",
+        "width": 1600,
+        "height": 1067,
+        "alt": "Palm-fringed headland and crescent shoreline of Om Beach in bright daylight",
+        "photographer": "Alexey Komarov",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AOm_Beach%2C_Gokarna%2C_Karnataka_2023-01-07-1.jpg"
+      }
+    ],
+    "monsoonCaution": true,
+    "verified": true
+  },
+  {
+    "id": "kudle-beach",
+    "slug": "kudle-beach",
+    "name": "Kudle Beach",
+    "kannadaName": "ಕುಡ್ಲೆ ಬೀಚ್",
+    "taluk": "Kumta",
+    "category": [
+      "beaches"
+    ],
+    "shortDesc": "Wide palm-fringed cove tucked beneath coastal hillocks a short walk from Gokarna.",
+    "longDesc": "Sheltered in a gentle horseshoe curve just north of Om Beach, Kudle Beach offers golden sand, calm winter waters, and unobstructed western horizon sunsets. A short hillside walkway links it to both Gokarna town and the southern beach trail.",
+    "bestSeason": "October to March",
+    "seasonTags": [
+      "winter",
+      "post-monsoon"
+    ],
+    "entryFee": "Free",
+    "feeType": "free",
+    "timings": "Open daily",
+    "howToReach": "Roughly 3 km from Gokarna town; vehicles park near the hilltop ridge followed by a 5-10 minute pedestrian path down to the sand.",
+    "nearby": [
+      "om-beach",
+      "gokarna-mahabaleshwar-temple",
+      "half-moon-beach"
+    ],
+    "tips": [
+      "Carry a torch if walking the hillside path after sunset.",
+      "Beachfront cafes operate mostly between October and April."
+    ],
+    "lat": 14.52845,
+    "lng": 74.31586,
+    "mapsQuery": "Kudle Beach, Kumta, Uttara Kannada",
+    "photo": "./images/kudle-beach.jpg",
+    "photoWidth": 1600,
+    "photoHeight": 1200,
+    "photoAlt": "Palm-lined shoreline and calm waves at Kudle Beach in Gokarna",
+    "photoCredit": {
+      "photographer": "Happyshopper",
+      "license": "CC BY 2.5",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKudle_beach_gokarna.jpg"
+    },
+    "gallery": [
+      {
+        "src": "./images/kudle-beach.jpg",
+        "webp": "./images/kudle-beach.webp",
+        "src800": "./images/kudle-beach-800.jpg",
+        "webp800": "./images/kudle-beach-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Palm-lined shoreline and calm waves at Kudle Beach in Gokarna",
+        "photographer": "Happyshopper",
+        "license": "CC BY 2.5",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKudle_beach_gokarna.jpg"
+      },
+      {
+        "src": "./images/kudle-beach-2.jpg",
+        "webp": "./images/kudle-beach-2.webp",
+        "src800": "./images/kudle-beach-2-800.jpg",
+        "webp800": "./images/kudle-beach-2-800.webp",
+        "width": 1152,
+        "height": 864,
+        "alt": "Kudle Beach view 2",
+        "photographer": "Malavikanandan30",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKudle_Beach%2C_Gokarna.jpg"
+      }
+    ],
+    "monsoonCaution": true,
+    "verified": true
+  },
+  {
+    "id": "gokarna-mahabaleshwar-temple",
+    "slug": "gokarna-mahabaleshwar-temple",
+    "name": "Mahabaleshwar Temple, Gokarna",
+    "kannadaName": "ಮಹಾಬಲೇಶ್ವರ ದೇವಾಲಯ, ಗೋಕರ್ಣ",
+    "taluk": "Kumta",
+    "category": [
+      "temples",
+      "heritage"
+    ],
+    "shortDesc": "Ancient granite Shiva shrine housing the sacred Atmalinga steps from Gokarna Main Beach.",
+    "longDesc": "Built in classic Dravidian granite architecture, the Mahabaleshwar Temple is one of coastal Karnataka's most revered Shaivite pilgrimage centres. Its sanctum enshrines the Atmalinga, drawing devotees year-round, especially during Maha Shivaratri.",
+    "bestSeason": "October to March",
+    "seasonTags": [
+      "all-year",
+      "winter"
+    ],
+    "entryFee": "Free (special seva tickets optional; check locally)",
+    "feeType": "free",
+    "timings": "Check locally (typically morning and evening darshan sessions)",
+    "howToReach": "Located in the heart of Gokarna town along Car Street, 10 km from Gokarna Road railway station and 55 km from Karwar via NH-66.",
+    "nearby": [
+      "kudle-beach",
+      "om-beach",
+      "mirjan-fort"
+    ],
+    "tips": [
+      "Traditional attire is generally required inside the inner sanctum.",
+      "Leave footwear and cameras at designated counters outside."
+    ],
+    "lat": 14.54333,
+    "lng": 74.31639,
+    "mapsQuery": "Mahabaleshwar Temple Gokarna, Kumta, Uttara Kannada",
+    "photo": "./images/gokarna-mahabaleshwar-temple.jpg",
+    "photoWidth": 1360,
+    "photoHeight": 1813,
+    "photoAlt": "Historic granite temple gateway and courtyard of Mahabaleshwar Temple in Gokarna",
+    "photoCredit": {
+      "photographer": "Nvvchar",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMain_entry_to_the_Mahabaleshwar_Temple_at_Gokaran.jpg"
+    },
+    "gallery": [
+      {
+        "src": "./images/gokarna-mahabaleshwar-temple.jpg",
+        "webp": "./images/gokarna-mahabaleshwar-temple.webp",
+        "src800": "./images/gokarna-mahabaleshwar-temple-800.jpg",
+        "webp800": "./images/gokarna-mahabaleshwar-temple-800.webp",
+        "width": 1360,
+        "height": 1813,
+        "alt": "Historic granite temple gateway and courtyard of Mahabaleshwar Temple in Gokarna",
+        "photographer": "Nvvchar",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMain_entry_to_the_Mahabaleshwar_Temple_at_Gokaran.jpg"
+      },
+      {
+        "src": "./images/gokarna-mahabaleshwar-temple-2.jpg",
+        "webp": "./images/gokarna-mahabaleshwar-temple-2.webp",
+        "src800": "./images/gokarna-mahabaleshwar-temple-2-800.jpg",
+        "webp800": "./images/gokarna-mahabaleshwar-temple-2-800.webp",
+        "width": 1024,
+        "height": 768,
+        "alt": "Mahabaleshwar Temple, Gokarna view 2",
+        "photographer": "Deepak Patil",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AChariot_for_Lord_Gokarna_Mahabaleshwar_-_panoramio.jpg"
+      }
+    ],
+    "monsoonCaution": false,
+    "verified": true
+  },
+  {
+    "id": "murudeshwar-temple",
+    "slug": "murudeshwar-temple",
+    "name": "Murudeshwar Temple & Raja Gopura",
+    "kannadaName": "ಮುರುಡೇಶ್ವರ ದೇವಾಲಯ",
+    "taluk": "Bhatkal",
+    "category": [
+      "temples",
+      "heritage"
+    ],
+    "shortDesc": "Dramatic seaside temple on Kanduka Hill with a towering Raja Gopura and Shiva statue.",
+    "longDesc": "Perched on a peninsula surrounded on three sides by the Arabian Sea, Murudeshwar combines living temple heritage with monumental coastal architecture. Visitors can take the lift inside the multi-storeyed Raja Gopura for panoramic views over the sea and the giant seated Shiva statue.",
+    "bestSeason": "October to March",
+    "seasonTags": [
+      "all-year",
+      "winter"
+    ],
+    "entryFee": "Free temple entry; Gopura lift ticket check locally",
+    "feeType": "free",
+    "timings": "Check locally (typically morning to early afternoon, and late afternoon to night)",
+    "howToReach": "2 km off NH-66 at Murudeshwar; Murudeshwar railway station on the Konkan Railway is 3 km away.",
+    "nearby": [
+      "murudeshwar-beach",
+      "apsarakonda-falls",
+      "idagunji-mahaganapati-temple"
+    ],
+    "tips": [
+      "Dress modestly when entering the temple precincts.",
+      "Early mornings offer quieter temple queues and clear photography light."
+    ],
+    "lat": 14.10082,
+    "lng": 74.50542,
+    "mapsQuery": "Murudeshwar Temple, Bhatkal, Uttara Kannada",
+    "photo": "./images/murudeshwar-temple.jpg",
+    "photoWidth": 1600,
+    "photoHeight": 1200,
+    "photoAlt": "Murudeshwar Temple Raja Gopura and Shiva statue overlooking the Arabian Sea",
+    "photoCredit": {
+      "photographer": "Adhya.B",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AShiva_statue_murudeshwar_beach.jpg"
+    },
+    "gallery": [
+      {
+        "src": "./images/murudeshwar-temple.jpg",
+        "webp": "./images/murudeshwar-temple.webp",
+        "src800": "./images/murudeshwar-temple-800.jpg",
+        "webp800": "./images/murudeshwar-temple-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Murudeshwar Temple Raja Gopura and Shiva statue overlooking the Arabian Sea",
+        "photographer": "Adhya.B",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AShiva_statue_murudeshwar_beach.jpg"
+      },
+      {
+        "src": "./images/murudeshwar-temple-2.jpg",
+        "webp": "./images/murudeshwar-temple-2.webp",
+        "src800": "./images/murudeshwar-temple-2-800.jpg",
+        "webp800": "./images/murudeshwar-temple-2-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Murudeshwar Temple & Raja Gopura view 2",
+        "photographer": "Venkatakrishna.K",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMurudeshwar_temple%2C_Karnataka%2C_Lord_Shiva.jpg"
+      },
+      {
+        "src": "./images/murudeshwar-temple-3.jpg",
+        "webp": "./images/murudeshwar-temple-3.webp",
+        "src800": "./images/murudeshwar-temple-3-800.jpg",
+        "webp800": "./images/murudeshwar-temple-3-800.webp",
+        "width": 1600,
+        "height": 900,
+        "alt": "Murudeshwar Temple & Raja Gopura view 3",
+        "photographer": "Outlander07",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AStatue_of_Nandi_at_Murudeshwar_Temple.jpg"
+      }
+    ],
+    "monsoonCaution": false,
+    "verified": true
+  },
+  {
+    "id": "yana-rocks",
+    "slug": "yana-rocks",
+    "name": "Yana Rocks & Caves",
+    "kannadaName": "ಯಾಣ ಶಿಖರಗಳು",
+    "taluk": "Kumta",
+    "category": [
+      "nature",
+      "heritage"
+    ],
+    "shortDesc": "Towering black karst limestone monoliths and natural Yana Caves in dense Sahyadri rainforest.",
+    "longDesc": "Set deep in the evergreen forests between Kumta and Sirsi, Yana's two jagged crystalline limestone spires—Bhairaveshwara Shikhara and Mohini Shikhara—rise sharply above the canopy. A short stone-and-mud forest trail leads to the cave shrine beneath Bhairaveshwara.",
+    "bestSeason": "October to February",
+    "seasonTags": [
+      "winter",
+      "post-monsoon"
+    ],
+    "entryFee": "Check locally",
+    "feeType": "check",
+    "timings": "Daylight hours (typically 6:00 AM to 6:00 PM; check locally)",
+    "howToReach": "About 30 km from Kumta and 45 km from Sirsi; visitors walk roughly 1 km along a shaded forest path from the parking area.",
+    "nearby": [
+      "vibhooti-falls",
+      "mirjan-fort",
+      "devimane-ghat"
+    ],
+    "tips": [
+      "Wear sturdy gripped footwear; stones inside the cave temple stay damp.",
+      "Watch for leeches during post-monsoon humidity; carry salt or repellent."
+    ],
+    "lat": 14.57861,
+    "lng": 74.55982,
+    "mapsQuery": "Yana Rocks, Kumta, Uttara Kannada",
+    "photo": "./images/yana-rocks.jpg",
+    "photoWidth": 1600,
+    "photoHeight": 1200,
+    "photoAlt": "Bhairaveshwara Shikhara black crystalline limestone spires rising out of Yana forest",
+    "photoCredit": {
+      "photographer": "Sumit11051993",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AYana_caves_Gokarna.jpg"
+    },
+    "gallery": [
+      {
+        "src": "./images/yana-rocks.jpg",
+        "webp": "./images/yana-rocks.webp",
+        "src800": "./images/yana-rocks-800.jpg",
+        "webp800": "./images/yana-rocks-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Bhairaveshwara Shikhara black crystalline limestone spires rising out of Yana forest",
+        "photographer": "Sumit11051993",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AYana_caves_Gokarna.jpg"
+      },
+      {
+        "src": "./images/yana-rocks-2.jpg",
+        "webp": "./images/yana-rocks-2.webp",
+        "src800": "./images/yana-rocks-2-800.jpg",
+        "webp800": "./images/yana-rocks-2-800.webp",
+        "width": 1360,
+        "height": 1813,
+        "alt": "Natural karst limestone cave passage inside Yana Rocks & Caves",
+        "photographer": "Ramya suresh",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ACaves_of_yana.jpg"
+      },
+      {
+        "src": "./images/yana-rocks-3.jpg",
+        "webp": "./images/yana-rocks-3.webp",
+        "src800": "./images/yana-rocks-3-800.jpg",
+        "webp800": "./images/yana-rocks-3-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Towering black limestone rock spire framed against green Sahyadri hills at Yana",
+        "photographer": "Dgbhat99",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AThe_Great_Shiva_Rock%2C_Yana.jpg"
+      },
+      {
+        "src": "./images/yana-rocks-4.jpg",
+        "webp": "./images/yana-rocks-4.webp",
+        "src800": "./images/yana-rocks-4-800.jpg",
+        "webp800": "./images/yana-rocks-4-800.webp",
+        "width": 1600,
+        "height": 900,
+        "alt": "Dramatic dark limestone cliffs of Yana Caves rising above forest steps",
+        "photographer": "solarisgirl",
+        "license": "CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AYana_looms_over_us_%2848014338386%29.jpg"
+      }
+    ],
+    "monsoonCaution": false,
+    "verified": true,
+    "searchAliases": [
+      "yana caves",
+      "bhairaveshwara shikhara",
+      "mohini shikhara",
+      "yana limestone caves"
+    ]
+  },
+  {
+    "id": "unchalli-falls",
+    "slug": "unchalli-falls",
+    "name": "Unchalli Falls",
+    "kannadaName": "ಉಂಚಳ್ಳಿ ಜಲಪಾತ",
+    "taluk": "Siddapur",
+    "category": [
+      "waterfalls",
+      "nature"
+    ],
+    "shortDesc": "Thunderous 116-metre cascade where the Aghanashini River plunges into a misty gorge.",
+    "longDesc": "Locally known as Keppa Joga for its deafening roar, Unchalli Falls drops sheer down a forested amphitheatre in the Aghanashini valley. Well-laid viewpoints let travellers look straight across at the mist rising from the canyon floor.",
+    "bestSeason": "August to January",
+    "seasonTags": [
+      "post-monsoon",
+      "monsoon",
+      "winter"
+    ],
+    "entryFee": "Check locally",
+    "feeType": "check",
+    "timings": "Check locally (daylight hours only)",
+    "howToReach": "Located near Heggarne, 35 km from Siddapur and 45 km from Sirsi; a short paved walk from the gate reaches the viewpoint.",
+    "nearby": [
+      "burude-falls",
+      "magod-falls",
+      "sirsi-marikamba-temple",
+      "bhimana-gudda"
+    ],
+    "tips": [
+      "The gorge fills with dense fog in peak monsoon; post-monsoon offers clearer views.",
+      "Steps to lower viewpoints can be slippery—stay behind safety railings."
+    ],
+    "lat": 14.40997,
+    "lng": 74.74811,
+    "mapsQuery": "Unchalli Falls, Siddapur, Uttara Kannada",
+    "photo": "./images/unchalli-falls.jpg",
+    "photoWidth": 1600,
+    "photoHeight": 1200,
+    "photoAlt": "Unchalli Falls plunging into a deep wooded canyon in the Western Ghats",
+    "photoCredit": {
+      "photographer": "Sukruth",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A%E0%B2%89%E0%B2%82%E0%B2%9A%E0%B2%B3%E0%B3%8D%E0%B2%B3%E0%B2%BF_%E0%B2%9C%E0%B2%B2%E0%B2%AA%E0%B2%BE%E0%B2%A4.JPG"
+    },
+    "gallery": [
+      {
+        "src": "./images/unchalli-falls.jpg",
+        "webp": "./images/unchalli-falls.webp",
+        "src800": "./images/unchalli-falls-800.jpg",
+        "webp800": "./images/unchalli-falls-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Unchalli Falls plunging into a deep wooded canyon in the Western Ghats",
+        "photographer": "Sukruth",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A%E0%B2%89%E0%B2%82%E0%B2%9A%E0%B2%B3%E0%B3%8D%E0%B2%B3%E0%B2%BF_%E0%B2%9C%E0%B2%B2%E0%B2%AA%E0%B2%BE%E0%B2%A4.JPG"
+      },
+      {
+        "src": "./images/unchalli-falls-2.jpg",
+        "webp": "./images/unchalli-falls-2.webp",
+        "src800": "./images/unchalli-falls-2-800.jpg",
+        "webp800": "./images/unchalli-falls-2-800.webp",
+        "width": 1600,
+        "height": 901,
+        "alt": "Unchalli Falls view 2",
+        "photographer": "Dinesh Valke from Thane, India",
+        "license": "CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A..._towards_Unchalli_Falls_%288286225877%29.jpg"
+      }
+    ],
+    "monsoonCaution": true,
+    "verified": true
+  },
+  {
+    "id": "magod-falls",
+    "slug": "magod-falls",
+    "name": "Magod Falls",
+    "kannadaName": "ಮಾಗೋಡು ಜಲಪಾತ",
+    "taluk": "Yellapur",
+    "category": [
+      "waterfalls",
+      "nature"
+    ],
+    "shortDesc": "Two-tiered Bedti River waterfall plunging into a verdant Western Ghats valley.",
+    "longDesc": "Fed by the Bedti (Gangavali) River near Yellapur, Magod Falls drops in two dramatic stages surrounded by dense deciduous and evergreen woodland. Adjacent Jenukallu Gudda offers sweeping sunset vistas over forested ridges.",
+    "bestSeason": "August to December",
+    "seasonTags": [
+      "post-monsoon",
+      "monsoon",
+      "winter"
+    ],
+    "entryFee": "Check locally",
+    "feeType": "check",
+    "timings": "Check locally (typically 9:00 AM to 5:00 PM)",
+    "howToReach": "17 km from Yellapur town off NH-63 via Magod village; taxis and local buses serve Yellapur.",
+    "nearby": [
+      "sathodi-falls",
+      "kavala-caves",
+      "sahasralinga"
+    ],
+    "tips": [
+      "Combine Magod Falls with nearby Jenukallu Gudda sunset point on the same loop.",
+      "Carry drinking water and snacks as options near the falls are limited."
+    ],
+    "lat": 14.84817,
+    "lng": 74.75027,
+    "mapsQuery": "Magod Falls, Yellapur, Uttara Kannada",
+    "photo": "./images/magod-falls.jpg",
+    "photoWidth": 1360,
+    "photoHeight": 1020,
+    "photoAlt": "Two-tiered cascade of Magod Falls amidst lush green Western Ghats hills",
+    "photoCredit": {
+      "photographer": "Prad.gk",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMagod_Falls_Karnataka.JPG"
+    },
+    "gallery": [
+      {
+        "src": "./images/magod-falls.jpg",
+        "webp": "./images/magod-falls.webp",
+        "src800": "./images/magod-falls-800.jpg",
+        "webp800": "./images/magod-falls-800.webp",
+        "width": 1360,
+        "height": 1020,
+        "alt": "Two-tiered cascade of Magod Falls amidst lush green Western Ghats hills",
+        "photographer": "Prad.gk",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMagod_Falls_Karnataka.JPG"
+      },
+      {
+        "src": "./images/magod-falls-2.jpg",
+        "webp": "./images/magod-falls-2.webp",
+        "src800": "./images/magod-falls-2-800.jpg",
+        "webp800": "./images/magod-falls-2-800.webp",
+        "width": 1156,
+        "height": 867,
+        "alt": "Magod Falls view 2",
+        "photographer": "Mr Sangamesh pallakki",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKuli_magod_falls.jpg"
+      },
+      {
+        "src": "./images/magod-falls-3.jpg",
+        "webp": "./images/magod-falls-3.webp",
+        "src800": "./images/magod-falls-3-800.jpg",
+        "webp800": "./images/magod-falls-3-800.webp",
+        "width": 1360,
+        "height": 1020,
+        "alt": "Magod Falls view 3",
+        "photographer": "ShrinivasN",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMagod_Falls_Yellapur.JPG"
+      },
+      {
+        "src": "./images/magod-falls-4.jpg",
+        "webp": "./images/magod-falls-4.webp",
+        "src800": "./images/magod-falls-4-800.jpg",
+        "webp800": "./images/magod-falls-4-800.webp",
+        "width": 1600,
+        "height": 1071,
+        "alt": "Magod Falls view 4",
+        "photographer": "Tiruka.yatrika",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMagod_Falls.jpg"
+      }
+    ],
+    "monsoonCaution": true,
+    "verified": true
+  },
+  {
+    "id": "mirjan-fort",
+    "slug": "mirjan-fort",
+    "name": "Mirjan Fort",
+    "kannadaName": "ಮಿರ್ಜಾನ್ ಕೋಟೆ",
+    "taluk": "Kumta",
+    "category": [
+      "heritage"
+    ],
+    "shortDesc": "Moss-draped laterite fort near the Aghanashini river tied to Queen Chennabhairadevi.",
+    "longDesc": "Built in the 16th century with warm red laterite blocks, double fortification walls, and secret escape passages, Mirjan Fort guarded coastal spice-trade routes along the Aghanashini estuary. Monsoon rains cloak its ramparts in emerald moss, making it one of coastal Karnataka's most photogenic heritage monuments.",
+    "bestSeason": "September to March",
+    "seasonTags": [
+      "post-monsoon",
+      "winter"
+    ],
+    "entryFee": "Free (ASI monument; check locally)",
+    "feeType": "free",
+    "timings": "Check locally (typically 8:00 AM to 6:00 PM)",
+    "howToReach": "Just 500 m off NH-66 near Mirjan village, 11 km north of Kumta and 22 km from Gokarna.",
+    "nearby": [
+      "yana-rocks",
+      "kumta-beach",
+      "gokarna-mahabaleshwar-temple"
+    ],
+    "tips": [
+      "Visit right after the rains in September-November when the laterite walls glow green.",
+      "Watch your step around unguarded wells and historic bastion walls."
+    ],
+    "lat": 14.48906,
+    "lng": 74.41748,
+    "mapsQuery": "Mirjan Fort, Kumta, Uttara Kannada",
+    "photo": "./images/mirjan-fort.jpg",
+    "photoWidth": 1600,
+    "photoHeight": 1200,
+    "photoAlt": "Laterite bastions and green moss-covered lawns of Mirjan Fort",
+    "photoCredit": {
+      "photographer": "Sydzo",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMirjan_Fort%2C_Uttara_Kannada%2C_Karnataka.JPG"
+    },
+    "gallery": [
+      {
+        "src": "./images/mirjan-fort.jpg",
+        "webp": "./images/mirjan-fort.webp",
+        "src800": "./images/mirjan-fort-800.jpg",
+        "webp800": "./images/mirjan-fort-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Laterite bastions and green moss-covered lawns of Mirjan Fort",
+        "photographer": "Sydzo",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMirjan_Fort%2C_Uttara_Kannada%2C_Karnataka.JPG"
+      },
+      {
+        "src": "./images/mirjan-fort-2.jpg",
+        "webp": "./images/mirjan-fort-2.webp",
+        "src800": "./images/mirjan-fort-2-800.jpg",
+        "webp800": "./images/mirjan-fort-2-800.webp",
+        "width": 1280,
+        "height": 960,
+        "alt": "Mirjan Fort view 2",
+        "photographer": "Wins10",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMirjan_fort%2C_Kumta.jpg"
+      },
+      {
+        "src": "./images/mirjan-fort-3.jpg",
+        "webp": "./images/mirjan-fort-3.webp",
+        "src800": "./images/mirjan-fort-3-800.jpg",
+        "webp800": "./images/mirjan-fort-3-800.webp",
+        "width": 1600,
+        "height": 900,
+        "alt": "Mirjan Fort view 3",
+        "photographer": "Nagamani L E",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMIRJAN_FORT_06.jpg"
+      }
+    ],
+    "monsoonCaution": false,
+    "verified": true
+  },
+  {
+    "id": "banavasi-madhukeshwara-temple",
+    "slug": "banavasi-madhukeshwara-temple",
+    "name": "Madhukeshwara Temple, Banavasi",
+    "kannadaName": "ಮಧುಕೇಶ್ವರ ದೇವಾಲಯ, ಬನವಾಸಿ",
+    "taluk": "Sirsi",
+    "category": [
+      "temples",
+      "heritage"
+    ],
+    "shortDesc": "9th-century sandstone shrine in Karnataka's oldest historical capital on the Varada river.",
+    "longDesc": "Once the seat of the Kadamba dynasty—the earliest indigenous Kannada kingdom—Banavasi preserves intricate Chalukya-Kadamba stone artistry inside the Madhukeshwara Temple. Highlights include the honey-hued Shiva Linga, carved stone cot (mantapa), and peaceful riverfront surroundings.",
+    "bestSeason": "October to March",
+    "seasonTags": [
+      "all-year",
+      "winter"
+    ],
+    "entryFee": "Free",
+    "feeType": "free",
+    "timings": "Check locally (typically morning and evening hours)",
+    "howToReach": "23 km southeast of Sirsi along the Sirsi-Sorab road, with frequent buses from Sirsi.",
+    "nearby": [
+      "sirsi-marikamba-temple",
+      "sahasralinga"
+    ],
+    "tips": [
+      "Ask temple caretakers about the stone-carved pavilion and Kadamba inscriptions.",
+      "Try local Kadamba-region pineapple and spiced Malnad snacks on the drive from Sirsi."
+    ],
+    "lat": 14.53526,
+    "lng": 75.01712,
+    "mapsQuery": "Madhukeshwara Temple Banavasi, Sirsi, Uttara Kannada",
+    "photo": "./images/banavasi-madhukeshwara-temple.jpg",
+    "photoWidth": 1600,
+    "photoHeight": 1067,
+    "photoAlt": "Carved sandstone pillars and temple courtyard of Madhukeshwara Temple in Banavasi",
+    "photoCredit": {
+      "photographer": "Ramya R Joshi",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMadhukeshwara_Temple%2C_Banavasi.jpg"
+    },
+    "gallery": [
+      {
+        "src": "./images/banavasi-madhukeshwara-temple.jpg",
+        "webp": "./images/banavasi-madhukeshwara-temple.webp",
+        "src800": "./images/banavasi-madhukeshwara-temple-800.jpg",
+        "webp800": "./images/banavasi-madhukeshwara-temple-800.webp",
+        "width": 1600,
+        "height": 1067,
+        "alt": "Carved sandstone pillars and temple courtyard of Madhukeshwara Temple in Banavasi",
+        "photographer": "Ramya R Joshi",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMadhukeshwara_Temple%2C_Banavasi.jpg"
+      },
+      {
+        "src": "./images/banavasi-madhukeshwara-temple-2.jpg",
+        "webp": "./images/banavasi-madhukeshwara-temple-2.webp",
+        "src800": "./images/banavasi-madhukeshwara-temple-2-800.jpg",
+        "webp800": "./images/banavasi-madhukeshwara-temple-2-800.webp",
+        "width": 1600,
+        "height": 1063,
+        "alt": "Madhukeshwara Temple, Banavasi view 2",
+        "photographer": "Ajaya.n.g",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMadhukeshwara_temple_at_Banavasi_sirsi.JPG"
+      },
+      {
+        "src": "./images/banavasi-madhukeshwara-temple-3.jpg",
+        "webp": "./images/banavasi-madhukeshwara-temple-3.webp",
+        "src800": "./images/banavasi-madhukeshwara-temple-3-800.jpg",
+        "webp800": "./images/banavasi-madhukeshwara-temple-3-800.webp",
+        "width": 1600,
+        "height": 881,
+        "alt": "Madhukeshwara Temple, Banavasi view 3",
+        "photographer": "solarisgirl",
+        "license": "CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMadhukeshwara_Temple%2C_Banavasi_%2848014205983%29.jpg"
+      }
+    ],
+    "monsoonCaution": false,
+    "verified": true,
+    "searchAliases": [
+      "banavasi",
+      "kadamba capital",
+      "madhukeshwara temple"
+    ]
+  },
+  {
+    "id": "sirsi-marikamba-temple",
+    "slug": "sirsi-marikamba-temple",
+    "name": "Sri Marikamba Temple, Sirsi",
+    "kannadaName": "ಶ್ರೀ ಮಾರಿಕಾಂಬಾ ದೇವಾಲಯ, ಶಿರಸಿ",
+    "taluk": "Sirsi",
+    "category": [
+      "temples",
+      "heritage"
+    ],
+    "shortDesc": "Vibrant 17th-century temple adorned with traditional Kaavi mural art in Sirsi.",
+    "longDesc": "Dedicated to Goddess Marikamba, this cultural landmark in the Malnad heartland of Sirsi is famed for its towering wooden chariot, red-ochre Kaavi wall murals, and the biennial Marikamba Jatre festival that gathers visitors from across Karnataka.",
+    "bestSeason": "October to March",
+    "seasonTags": [
+      "all-year",
+      "winter"
+    ],
+    "entryFee": "Free",
+    "feeType": "free",
+    "timings": "Check locally (typically open morning through evening)",
+    "howToReach": "In the centre of Sirsi town, well connected by KSRTC buses from Hubballi, Bengaluru, Kumta, and Karwar.",
+    "nearby": [
+      "sahasralinga",
+      "banavasi-madhukeshwara-temple"
+    ],
+    "tips": [
+      "Notice the traditional Kaavi etched-lime wall murals along the outer shrine walls.",
+      "Sirsi serves as an ideal base for exploring waterfalls and Sahasralinga."
+    ],
+    "lat": 14.61219,
+    "lng": 74.83953,
+    "mapsQuery": "Sri Marikamba Temple Sirsi, Sirsi, Uttara Kannada",
+    "photo": "./images/sirsi-marikamba-temple.jpg",
+    "photoWidth": 1600,
+    "photoHeight": 1199,
+    "photoAlt": "Ornate gateway and Kaavi mural facade of Sri Marikamba Temple in Sirsi",
+    "photoCredit": {
+      "photographer": "Rajen.bhat",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMarikamba_TempleinSirsi.jpg"
+    },
+    "gallery": [
+      {
+        "src": "./images/sirsi-marikamba-temple.jpg",
+        "webp": "./images/sirsi-marikamba-temple.webp",
+        "src800": "./images/sirsi-marikamba-temple-800.jpg",
+        "webp800": "./images/sirsi-marikamba-temple-800.webp",
+        "width": 1600,
+        "height": 1199,
+        "alt": "Ornate gateway and Kaavi mural facade of Sri Marikamba Temple in Sirsi",
+        "photographer": "Rajen.bhat",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMarikamba_TempleinSirsi.jpg"
+      },
+      {
+        "src": "./images/sirsi-marikamba-temple-2.jpg",
+        "webp": "./images/sirsi-marikamba-temple-2.webp",
+        "src800": "./images/sirsi-marikamba-temple-2-800.jpg",
+        "webp800": "./images/sirsi-marikamba-temple-2-800.webp",
+        "width": 1600,
+        "height": 900,
+        "alt": "Sri Marikamba Temple, Sirsi view 2",
+        "photographer": "solarisgirl",
+        "license": "CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMarikamba_Temple%2C_Sirsi_%2848029209132%29.jpg"
+      },
+      {
+        "src": "./images/sirsi-marikamba-temple-3.jpg",
+        "webp": "./images/sirsi-marikamba-temple-3.webp",
+        "src800": "./images/sirsi-marikamba-temple-3-800.jpg",
+        "webp800": "./images/sirsi-marikamba-temple-3-800.webp",
+        "width": 1600,
+        "height": 900,
+        "alt": "Sri Marikamba Temple, Sirsi view 3",
+        "photographer": "solarisgirl",
+        "license": "CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMarikamba_Temple%2C_Sirsi_%2848029105021%29.jpg"
+      }
+    ],
+    "monsoonCaution": false,
+    "verified": true,
+    "searchAliases": [
+      "shri marikamba temple",
+      "marikamba temple",
+      "sirsi temple"
+    ]
+  },
+  {
+    "id": "devbagh-beach",
+    "slug": "devbagh-beach",
+    "name": "Devbagh Beach",
+    "kannadaName": "ದೇವಬಾಗ್ ಬೀಚ್",
+    "taluk": "Karwar",
+    "category": [
+      "beaches",
+      "nature"
+    ],
+    "shortDesc": "Casuarina-lined sandy spit where the Kali River meets the Arabian Sea near Karwar.",
+    "longDesc": "Fringed by whispering casuarina groves and gentle Arabian Sea surf, Devbagh sits near the Kali river mouth with views toward Oyster Rock and Kurumgad islands. Clear mornings often bring dolphin sightings offshore and boat excursions along the estuary.",
+    "bestSeason": "October to May",
+    "seasonTags": [
+      "winter",
+      "summer",
+      "post-monsoon"
+    ],
+    "entryFee": "Free public shore; resort/boat activities check locally",
+    "feeType": "free",
+    "timings": "Open daily",
+    "howToReach": "4 km north of Karwar town across the Kali bridge near Kodibag; reachable by auto or boat.",
+    "nearby": [
+      "karwar-tagore-beach",
+      "sadashivgad-fort"
+    ],
+    "tips": [
+      "Book morning boat trips early for higher chances of spotting coastal dolphins.",
+      "Pair an afternoon visit here with sunset views from Sadashivgad Fort."
+    ],
+    "lat": 14.84475,
+    "lng": 74.11981,
+    "mapsQuery": "Devbagh Beach, Karwar, Uttara Kannada",
+    "photo": "./images/devbagh-beach.jpg",
+    "photoWidth": 1600,
+    "photoHeight": 1200,
+    "photoAlt": "Casuarina grove bordering golden sand and calm Arabian Sea waves at Devbagh",
+    "photoCredit": {
+      "photographer": "Agnel3",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADevbagh.jpg"
+    },
+    "gallery": [
+      {
+        "src": "./images/devbagh-beach.jpg",
+        "webp": "./images/devbagh-beach.webp",
+        "src800": "./images/devbagh-beach-800.jpg",
+        "webp800": "./images/devbagh-beach-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Casuarina grove bordering golden sand and calm Arabian Sea waves at Devbagh",
+        "photographer": "Agnel3",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADevbagh.jpg"
+      }
+    ],
+    "monsoonCaution": true,
+    "verified": true,
+    "quiet": true,
+    "crowdLevel": "Low"
+  },
+  {
+    "id": "karwar-tagore-beach",
+    "slug": "karwar-tagore-beach",
+    "name": "Rabindranath Tagore Beach, Karwar",
+    "kannadaName": "ರವೀಂದ್ರನಾಥ್ ಟಾಗೋರ್ ಬೀಚ್, ಕಾರವಾರ",
+    "taluk": "Karwar",
+    "category": [
+      "beaches"
+    ],
+    "shortDesc": "Broad crescent city promenade that inspired Rabindranath Tagore's earliest drama.",
+    "longDesc": "Sweeping along Karwar Bay beside the Warship Museum and Kali estuary, Rabindranath Tagore Beach honours the poet's 1882 stay in Karwar, which he remembered fondly in his memoirs. Wide sidewalks, golden evening light, and island silhouettes make it ideal for an unhurried coastal stroll.",
+    "bestSeason": "October to May",
+    "seasonTags": [
+      "winter",
+      "all-year"
+    ],
+    "entryFee": "Free",
+    "feeType": "free",
+    "timings": "Open daily",
+    "howToReach": "Directly along the western waterfront of Karwar city, 1 km from Karwar bus stand and 7 km from Karwar railway station.",
+    "nearby": [
+      "warship-museum",
+      "devbagh-beach",
+      "sadashivgad-fort"
+    ],
+    "tips": [
+      "Visit the adjacent Warship Museum and coastal aquarium before sunset.",
+      "Calm waters suit wading, though lifeguards advise caution during high swells."
+    ],
+    "lat": 14.81635,
+    "lng": 74.12624,
+    "mapsQuery": "Rabindranath Tagore Beach, Karwar, Uttara Kannada",
+    "photo": "./images/karwar-tagore-beach.jpg",
+    "photoWidth": 1280,
+    "photoHeight": 720,
+    "photoAlt": "Wide golden sand curve of Rabindranath Tagore Beach in Karwar at dusk",
+    "photoCredit": {
+      "photographer": "OmWiki101",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AGlazing_Rays_on_Rabindranath_Tagore_Beach%2C_Karwar.jpg"
+    },
+    "gallery": [
+      {
+        "src": "./images/karwar-tagore-beach.jpg",
+        "webp": "./images/karwar-tagore-beach.webp",
+        "src800": "./images/karwar-tagore-beach-800.jpg",
+        "webp800": "./images/karwar-tagore-beach-800.webp",
+        "width": 1280,
+        "height": 720,
+        "alt": "Wide golden sand curve of Rabindranath Tagore Beach in Karwar at dusk",
+        "photographer": "OmWiki101",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AGlazing_Rays_on_Rabindranath_Tagore_Beach%2C_Karwar.jpg"
+      },
+      {
+        "src": "./images/karwar-tagore-beach-2.jpg",
+        "webp": "./images/karwar-tagore-beach-2.webp",
+        "src800": "./images/karwar-tagore-beach-2-800.jpg",
+        "webp800": "./images/karwar-tagore-beach-2-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Rabindranath Tagore Beach, Karwar view 2",
+        "photographer": "Sankara Subramanian from Bangalore, India",
+        "license": "CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABeach_at_Karwar%2C_Karnataka%2C_India.jpg"
+      },
+      {
+        "src": "./images/karwar-tagore-beach-3.jpg",
+        "webp": "./images/karwar-tagore-beach-3.webp",
+        "src800": "./images/karwar-tagore-beach-3-800.jpg",
+        "webp800": "./images/karwar-tagore-beach-3-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Rabindranath Tagore Beach, Karwar view 3",
+        "photographer": "DeepakBerwal12",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKarwar_Beach%2C_Karnataka.jpg"
+      },
+      {
+        "src": "./images/karwar-tagore-beach-4.jpg",
+        "webp": "./images/karwar-tagore-beach-4.webp",
+        "src800": "./images/karwar-tagore-beach-4-800.jpg",
+        "webp800": "./images/karwar-tagore-beach-4-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Rabindranath Tagore Beach, Karwar view 4",
+        "photographer": "DeepakBerwal12",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKarwar_Beach_Evening_1.jpg"
+      }
+    ],
+    "monsoonCaution": true,
+    "verified": true
+  },
+  {
+    "id": "idagunji-mahaganapati-temple",
+    "slug": "idagunji-mahaganapati-temple",
+    "name": "Sri Mahaganapati Temple, Idagunji",
+    "kannadaName": "ಶ್ರೀ ಮಹಾಗಣಪತಿ ದೇವಾಲಯ, ಇಡಗುಂಜಿ",
+    "taluk": "Honnavar",
+    "category": [
+      "temples"
+    ],
+    "shortDesc": "Celebrated two-armed Ganesha shrine nestled in green areca groves near Honnavar.",
+    "longDesc": "Revered for over 1,500 years, Idagunji enshrines a distinctive standing black-stone image of Lord Ganesha holding a modaka and a lotus. Pilgrims travelling along the coastal temple circuit regularly stop here for serene morning prayers and traditional prasada.",
+    "bestSeason": "October to March",
+    "seasonTags": [
+      "all-year",
+      "winter"
+    ],
+    "entryFee": "Free",
+    "feeType": "free",
+    "timings": "Check locally (typically early morning to early afternoon and evening)",
+    "howToReach": "About 15 km south of Honnavar and 7 km off NH-66 near Manki; local buses and autos run from Honnavar and Murudeshwar.",
+    "nearby": [
+      "murudeshwar-temple",
+      "kasarkod-beach",
+      "honnavar-backwaters"
+    ],
+    "tips": [
+      "Morning hours before 11 AM tend to have shorter darshan queues on weekends.",
+      "Easily combined with Honnavar mangrove boardwalk and Murudeshwar in one day."
+    ],
+    "lat": 14.23111,
+    "lng": 74.49476,
+    "mapsQuery": "Idagunji Mahaganapati Temple, Honnavar, Uttara Kannada",
+    "photo": "./images/idagunji-mahaganapati-temple.jpg",
+    "photoWidth": 1600,
+    "photoHeight": 1024,
+    "photoAlt": "Traditional tiled temple roof and stone lamp pillar at Idagunji Mahaganapati Temple",
+    "photoCredit": {
+      "photographer": "Adityamadhav83",
+      "license": "CC BY 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2025_Idagunji_Ganesh_Temple_view.jpg"
+    },
+    "gallery": [
+      {
+        "src": "./images/idagunji-mahaganapati-temple.jpg",
+        "webp": "./images/idagunji-mahaganapati-temple.webp",
+        "src800": "./images/idagunji-mahaganapati-temple-800.jpg",
+        "webp800": "./images/idagunji-mahaganapati-temple-800.webp",
+        "width": 1600,
+        "height": 1024,
+        "alt": "Traditional tiled temple roof and stone lamp pillar at Idagunji Mahaganapati Temple",
+        "photographer": "Adityamadhav83",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3A2025_Idagunji_Ganesh_Temple_view.jpg"
+      },
+      {
+        "src": "./images/idagunji-mahaganapati-temple-2.jpg",
+        "webp": "./images/idagunji-mahaganapati-temple-2.webp",
+        "src800": "./images/idagunji-mahaganapati-temple-2-800.jpg",
+        "webp800": "./images/idagunji-mahaganapati-temple-2-800.webp",
+        "width": 1024,
+        "height": 768,
+        "alt": "Sri Mahaganapati Temple, Idagunji view 2",
+        "photographer": "Deepak Patil",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AIdagunji_Ganesh_Temple%27s_Entrance_-_panoramio.jpg"
+      }
+    ],
+    "monsoonCaution": false,
+    "verified": true
+  },
+  {
+    "id": "dandeli-wildlife-sanctuary",
+    "slug": "dandeli-wildlife-sanctuary",
+    "name": "Dandeli Wildlife Sanctuary",
+    "kannadaName": "ದಾಂಡೇಲಿ ವನ್ಯಜೀವಿ ಅಭಯಾರಣ್ಯ",
+    "taluk": "Dandeli",
+    "category": [
+      "nature"
+    ],
+    "shortDesc": "Biodiverse moist-deciduous forest famed for hornbills, black panthers, and the Kali valley.",
+    "longDesc": "Part of the Kali Tiger Reserve landscape, Dandeli's emerald forests shelter Malabar Pied Hornbills, Great Hornbills, spotted deer, gaur, and elusive melanistic leopards. Guided jungle safaris, birdwatching trails, and riverfront camps showcase the wild heart of northern Uttara Kannada.",
+    "bestSeason": "October to May",
+    "seasonTags": [
+      "winter",
+      "post-monsoon",
+      "summer"
+    ],
+    "entryFee": "Check locally (Forest Department safari permits required)",
+    "feeType": "paid",
+    "timings": "Check locally (morning and afternoon safari slots; closed during peak monsoon)",
+    "howToReach": "Centred around Dandeli town, 56 km from Hubballi airport/railway station and 75 km from Karwar.",
+    "nearby": [
+      "kali-river-rafting",
+      "syntheri-rocks",
+      "kavala-caves"
+    ],
+    "tips": [
+      "Book official Forest Department safari slots in advance on weekends.",
+      "Carry binoculars—Dandeli is one of South India's finest hornbill habitats."
+    ],
+    "lat": 15.2528,
+    "lng": 74.618,
+    "mapsQuery": "Dandeli Wildlife Sanctuary, Dandeli, Uttara Kannada",
+    "photo": "./images/dandeli-wildlife-sanctuary.jpg",
+    "photoWidth": 1600,
+    "photoHeight": 1012,
+    "photoAlt": "Misty woodland canopy and river bend inside Dandeli Wildlife Sanctuary",
+    "photoCredit": {
+      "photographer": "Alosh Bennett from Hyderabad, India",
+      "license": "CC BY 2.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADandeli_%283996113256%29.jpg"
+    },
+    "gallery": [
+      {
+        "src": "./images/dandeli-wildlife-sanctuary.jpg",
+        "webp": "./images/dandeli-wildlife-sanctuary.webp",
+        "src800": "./images/dandeli-wildlife-sanctuary-800.jpg",
+        "webp800": "./images/dandeli-wildlife-sanctuary-800.webp",
+        "width": 1600,
+        "height": 1012,
+        "alt": "Misty woodland canopy and river bend inside Dandeli Wildlife Sanctuary",
+        "photographer": "Alosh Bennett from Hyderabad, India",
+        "license": "CC BY 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADandeli_%283996113256%29.jpg"
+      },
+      {
+        "src": "./images/dandeli-wildlife-sanctuary-2.jpg",
+        "webp": "./images/dandeli-wildlife-sanctuary-2.webp",
+        "src800": "./images/dandeli-wildlife-sanctuary-2-800.jpg",
+        "webp800": "./images/dandeli-wildlife-sanctuary-2-800.webp",
+        "width": 1600,
+        "height": 1067,
+        "alt": "Dandeli Wildlife Sanctuary view 2",
+        "photographer": "Drashokk",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMalabar_Pied_Hornbill_07.jpg"
+      },
+      {
+        "src": "./images/dandeli-wildlife-sanctuary-3.jpg",
+        "webp": "./images/dandeli-wildlife-sanctuary-3.webp",
+        "src800": "./images/dandeli-wildlife-sanctuary-3-800.jpg",
+        "webp800": "./images/dandeli-wildlife-sanctuary-3-800.webp",
+        "width": 1500,
+        "height": 1000,
+        "alt": "Dandeli Wildlife Sanctuary view 3",
+        "photographer": "Prajwalkm",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AForest_wagtail_dandeli.jpg"
+      }
+    ],
+    "monsoonCaution": false,
+    "verified": false,
+    "searchAliases": [
+      "dandeli",
+      "dandeli safari",
+      "kali tiger reserve"
+    ]
+  },
+  {
+    "id": "syntheri-rocks",
+    "slug": "syntheri-rocks",
+    "name": "Syntheri Rocks",
+    "kannadaName": "ಸಿಂಥೇರಿ ರಾಕ್ಸ್",
+    "taluk": "Joida",
+    "category": [
+      "nature",
+      "heritage"
+    ],
+    "shortDesc": "Dramatic 300-foot granite monolith carved by the rushing Kaneri River in Dandeli forests.",
+    "longDesc": "Deep within the Dandeli Wildlife Sanctuary, the Kaneri River slices past a sheer 90-metre crystalline granite cliff honeycomb-textured by water erosion and wild bee colonies. A series of shaded forest steps descends to a riverside viewing platform framed by boulders.",
+    "bestSeason": "October to May",
+    "seasonTags": [
+      "winter",
+      "post-monsoon"
+    ],
+    "entryFee": "Check locally (Forest checkpost fee)",
+    "feeType": "paid",
+    "timings": "Check locally (typically 8:00 AM to 5:00 PM)",
+    "howToReach": "32 km south of Dandeli via Ulavi/Joida forest road; best visited by hired cab or jeep.",
+    "nearby": [
+      "dandeli-wildlife-sanctuary",
+      "kavala-caves",
+      "supa-dam"
+    ],
+    "tips": [
+      "Wear comfortable walking shoes for the 400+ forest steps down and back up.",
+      "Do not enter the river currents; whirlpools around submerged boulders are hazardous."
+    ],
+    "lat": 15.1095,
+    "lng": 74.5446,
+    "mapsQuery": "Syntheri Rocks, Joida, Uttara Kannada",
+    "photo": "./images/syntheri-rocks.jpg",
+    "photoWidth": 960,
+    "photoHeight": 720,
+    "photoAlt": "Sheer granite cliff wall of Syntheri Rocks towering over the Kaneri River",
+    "photoCredit": {
+      "photographer": "Parag Bahl",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AWater_Channel_at_Syntheri_Rocks.jpg"
+    },
+    "gallery": [
+      {
+        "src": "./images/syntheri-rocks.jpg",
+        "webp": "./images/syntheri-rocks.webp",
+        "src800": "./images/syntheri-rocks-800.jpg",
+        "webp800": "./images/syntheri-rocks-800.webp",
+        "width": 960,
+        "height": 720,
+        "alt": "Sheer granite cliff wall of Syntheri Rocks towering over the Kaneri River",
+        "photographer": "Parag Bahl",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AWater_Channel_at_Syntheri_Rocks.jpg"
+      }
+    ],
+    "monsoonCaution": false,
+    "verified": false
+  },
+  {
+    "id": "half-moon-beach",
+    "slug": "half-moon-beach",
+    "name": "Half Moon Beach",
+    "kannadaName": "ಹಾಫ್ ಮೂನ್ ಬೀಚ್",
+    "taluk": "Kumta",
+    "category": [
+      "beaches",
+      "nature"
+    ],
+    "shortDesc": "Secluded crescent cove reachable by coastal cliff trail or boat from Om Beach.",
+    "longDesc": "Tucked behind rocky coastal ridges south of Om Beach, Half Moon Beach is a quiet half-circular bay shaded by coastal forest. Without direct road access, visitors arrive along the scenic Gokarna headland trail or by local boat rides.",
+    "bestSeason": "October to March",
+    "seasonTags": [
+      "winter",
+      "post-monsoon"
+    ],
+    "entryFee": "Free",
+    "feeType": "free",
+    "timings": "Open daily (daylight trek recommended)",
+    "howToReach": "About a 25-30 minute cliffside hike south from Om Beach, or a short motorboat ride from Om Beach.",
+    "nearby": [
+      "om-beach",
+      "paradise-beach",
+      "kudle-beach"
+    ],
+    "tips": [
+      "Wear sturdy shoes for rocky sections of the headland trail.",
+      "Carry water and return before dusk if hiking back over the ridge."
+    ],
+    "lat": 14.51797,
+    "lng": 74.33094,
+    "mapsQuery": "Half Moon Beach, Kumta, Uttara Kannada",
+    "photo": "./images/half-moon-beach.jpg",
+    "photoWidth": 1600,
+    "photoHeight": 900,
+    "photoAlt": "Secluded crescent bay of Half Moon Beach near Gokarna",
+    "photoCredit": {
+      "photographer": "Sourabh.biswas003",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APXL_20260103_091848995.MP_Half_Moon_Beach_Gokarna_Karnatak_04.jpg"
+    },
+    "gallery": [
+      {
+        "src": "./images/half-moon-beach.jpg",
+        "webp": "./images/half-moon-beach.webp",
+        "src800": "./images/half-moon-beach-800.jpg",
+        "webp800": "./images/half-moon-beach-800.webp",
+        "width": 1600,
+        "height": 900,
+        "alt": "Secluded crescent bay of Half Moon Beach near Gokarna",
+        "photographer": "Sourabh.biswas003",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APXL_20260103_091848995.MP_Half_Moon_Beach_Gokarna_Karnatak_04.jpg"
+      },
+      {
+        "src": "./images/half-moon-beach-2.jpg",
+        "webp": "./images/half-moon-beach-2.webp",
+        "src800": "./images/half-moon-beach-2-800.jpg",
+        "webp800": "./images/half-moon-beach-2-800.webp",
+        "width": 1600,
+        "height": 934,
+        "alt": "Half Moon Beach view 2",
+        "photographer": "Sourabh.biswas003",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APXL_20260103_091848995.MP_Half_Moon_Beach_Gokarna_Karnatak_01.jpg"
+      },
+      {
+        "src": "./images/half-moon-beach-3.jpg",
+        "webp": "./images/half-moon-beach-3.webp",
+        "src800": "./images/half-moon-beach-3-800.jpg",
+        "webp800": "./images/half-moon-beach-3-800.webp",
+        "width": 1600,
+        "height": 853,
+        "alt": "Half Moon Beach view 3",
+        "photographer": "Sourabh.biswas003",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APXL_20260103_091848995.MP_Half_Moon_Beach_Gokarna_Karnatak_02.jpg"
+      }
+    ],
+    "monsoonCaution": true,
+    "verified": true,
+    "quiet": true,
+    "crowdLevel": "Low"
+  },
+  {
+    "id": "paradise-beach",
+    "slug": "paradise-beach",
+    "name": "Paradise Beach",
+    "kannadaName": "ಪ್ಯಾರಡೈಸ್ ಬೀಚ್",
+    "taluk": "Kumta",
+    "category": [
+      "beaches",
+      "nature"
+    ],
+    "shortDesc": "Rocky-headland pocket beach at the southern tip of Gokarna's classic trek.",
+    "longDesc": "Also known locally as Full Moon Beach, Paradise Beach marks the southern end of the classic Gokarna four-beach ridge walk. White-granite boulders, clear winter tides, and an unspoilt coastal backdrop make it popular with hikers.",
+    "bestSeason": "October to March",
+    "seasonTags": [
+      "winter",
+      "post-monsoon"
+    ],
+    "entryFee": "Free",
+    "feeType": "free",
+    "timings": "Open daily (daylight hours recommended)",
+    "howToReach": "Accessible via the forest-and-cliff trail from Half Moon Beach (~25 min walk) or by boat from Belekan or Om Beach.",
+    "nearby": [
+      "half-moon-beach",
+      "om-beach",
+      "tadadi"
+    ],
+    "tips": [
+      "Strong currents and submerged rocks make swimming risky—stay near shallow edges.",
+      "Check boat return timings in advance if you prefer not to hike back uphill."
+    ],
+    "lat": 14.51812,
+    "lng": 74.33761,
+    "mapsQuery": "Paradise Beach Gokarna, Kumta, Uttara Kannada",
+    "photo": "./images/paradise-beach.jpg",
+    "photoWidth": 1600,
+    "photoHeight": 866,
+    "photoAlt": "Boulder-framed cove of Paradise Beach near Gokarna",
+    "photoCredit": {
+      "photographer": "Sourabh.biswas003",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APXL_20260103_054657562.MP_Paradise_beach_gokarna_Paradise_Beach_Trail%2C_Gokarna%2C_Karnataka_581326_06.jpg"
+    },
+    "gallery": [
+      {
+        "src": "./images/paradise-beach.jpg",
+        "webp": "./images/paradise-beach.webp",
+        "src800": "./images/paradise-beach-800.jpg",
+        "webp800": "./images/paradise-beach-800.webp",
+        "width": 1600,
+        "height": 866,
+        "alt": "Boulder-framed cove of Paradise Beach near Gokarna",
+        "photographer": "Sourabh.biswas003",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APXL_20260103_054657562.MP_Paradise_beach_gokarna_Paradise_Beach_Trail%2C_Gokarna%2C_Karnataka_581326_06.jpg"
+      },
+      {
+        "src": "./images/paradise-beach-2.jpg",
+        "webp": "./images/paradise-beach-2.webp",
+        "src800": "./images/paradise-beach-2-800.jpg",
+        "webp800": "./images/paradise-beach-2-800.webp",
+        "width": 1600,
+        "height": 900,
+        "alt": "Paradise Beach view 2",
+        "photographer": "Sourabh.biswas003",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APXL_20260103_054657562.MP_Paradise_beach_gokarna_Paradise_Beach_Trail%2C_Gokarna%2C_Karnataka_581326_05.jpg"
+      },
+      {
+        "src": "./images/paradise-beach-3.jpg",
+        "webp": "./images/paradise-beach-3.webp",
+        "src800": "./images/paradise-beach-3-800.jpg",
+        "webp800": "./images/paradise-beach-3-800.webp",
+        "width": 1600,
+        "height": 900,
+        "alt": "Paradise Beach view 3",
+        "photographer": "Sourabh.biswas003",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APXL_20260103_054657562.MP_Paradise_beach_gokarna_Paradise_Beach_Trail%2C_Gokarna%2C_Karnataka_581326_15.jpg"
+      }
+    ],
+    "monsoonCaution": true,
+    "verified": true,
+    "quiet": true,
+    "crowdLevel": "Low"
+  },
+  {
+    "id": "murudeshwar-beach",
+    "slug": "murudeshwar-beach",
+    "name": "Murudeshwar Beach",
+    "kannadaName": "ಮುರುಡೇಶ್ವರ ಬೀಚ್",
+    "taluk": "Bhatkal",
+    "category": [
+      "beaches"
+    ],
+    "shortDesc": "Lively crescent shoreline sweeping beneath Kanduka Hill and Murudeshwar Gopura.",
+    "longDesc": "Curving gently north and south of Kanduka headland, Murudeshwar Beach pairs scenic Arabian Sea sunsets with direct views of the towering Shiva statue and temple gopura. Seasonal boat rides also depart toward Netrani Island.",
+    "bestSeason": "October to May",
+    "seasonTags": [
+      "winter",
+      "summer",
+      "post-monsoon"
+    ],
+    "entryFee": "Free",
+    "feeType": "free",
+    "timings": "Open daily",
+    "howToReach": "Adjacent to Murudeshwar Temple, 2 km west of NH-66 and 3 km from Murudeshwar railway station.",
+    "nearby": [
+      "murudeshwar-temple",
+      "apsarakonda-falls",
+      "idagunji-mahaganapati-temple"
+    ],
+    "tips": [
+      "Keep valuables dry and use licensed operators for Netrani boat trips.",
+      "Evenings get busy around the promenade; weekdays are calmer."
+    ],
+    "lat": 14.09718,
+    "lng": 74.48665,
+    "mapsQuery": "Murudeshwar Beach, Bhatkal, Uttara Kannada",
+    "photo": "./images/murudeshwar-beach.jpg",
+    "photoWidth": 1600,
+    "photoHeight": 1200,
+    "photoAlt": "Murudeshwar Beach shoreline below the temple promontory",
+    "photoCredit": {
+      "photographer": "RNM at en.wikipedia",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMurudeshwar_Beach_in_India.jpg"
+    },
+    "gallery": [
+      {
+        "src": "./images/murudeshwar-beach.jpg",
+        "webp": "./images/murudeshwar-beach.webp",
+        "src800": "./images/murudeshwar-beach-800.jpg",
+        "webp800": "./images/murudeshwar-beach-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Murudeshwar Beach shoreline below the temple promontory",
+        "photographer": "RNM at en.wikipedia",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMurudeshwar_Beach_in_India.jpg"
+      },
+      {
+        "src": "./images/murudeshwar-beach-2.jpg",
+        "webp": "./images/murudeshwar-beach-2.webp",
+        "src800": "./images/murudeshwar-beach-2-800.jpg",
+        "webp800": "./images/murudeshwar-beach-2-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Murudeshwar Beach view 2",
+        "photographer": "Rkrish67",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMurudeshwar_temple_from_beach.jpg"
+      },
+      {
+        "src": "./images/murudeshwar-beach-3.jpg",
+        "webp": "./images/murudeshwar-beach-3.webp",
+        "src800": "./images/murudeshwar-beach-3-800.jpg",
+        "webp800": "./images/murudeshwar-beach-3-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Murudeshwar Beach view 3",
+        "photographer": "Shantul",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AMurudeshwar_Beach.jpg"
+      }
+    ],
+    "monsoonCaution": true,
+    "verified": true
+  },
+  {
+    "id": "kumta-beach",
+    "slug": "kumta-beach",
+    "name": "Kumta Beach",
+    "kannadaName": "ಕುಮಟಾ ಬೀಚ್",
+    "taluk": "Kumta",
+    "category": [
+      "beaches"
+    ],
+    "shortDesc": "Quiet coastal strip near Vannalli and Baada villages with palm groves and fishing boats.",
+    "longDesc": "Stretching along Kumta's western shoreline around Vannalli and Baada, Kumta Beach stays delightfully uncrowded compared to nearby Gokarna. Morning walks reveal traditional wooden fishing boats, casuarina shade, and peaceful sunsets.",
+    "bestSeason": "October to March",
+    "seasonTags": [
+      "winter",
+      "post-monsoon"
+    ],
+    "entryFee": "Free",
+    "feeType": "free",
+    "timings": "Open daily",
+    "howToReach": "Roughly 4 km west of Kumta town and railway station via Vannalli/Baada coastal road.",
+    "nearby": [
+      "mirjan-fort",
+      "om-beach",
+      "tadadi"
+    ],
+    "tips": [
+      "Limited commercial stalls—carry water and light snacks.",
+      "Visit at sunrise or dusk for calm views and shorebirds."
+    ],
+    "lat": 14.4265,
+    "lng": 74.3905,
+    "mapsQuery": "Kumta Beach, Kumta, Uttara Kannada",
+    "photo": "./images/kumta-beach.jpg",
+    "photoWidth": 1600,
+    "photoHeight": 900,
+    "photoAlt": "Palm-fringed sands of Kumta Beach along the Arabian Sea",
+    "photoCredit": {
+      "photographer": "Mangesh Nadkarni",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKumta_Beach.jpg"
+    },
+    "gallery": [
+      {
+        "src": "./images/kumta-beach.jpg",
+        "webp": "./images/kumta-beach.webp",
+        "src800": "./images/kumta-beach-800.jpg",
+        "webp800": "./images/kumta-beach-800.webp",
+        "width": 1600,
+        "height": 900,
+        "alt": "Palm-fringed sands of Kumta Beach along the Arabian Sea",
+        "photographer": "Mangesh Nadkarni",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKumta_Beach.jpg"
+      },
+      {
+        "src": "./images/kumta-beach-2.jpg",
+        "webp": "./images/kumta-beach-2.webp",
+        "src800": "./images/kumta-beach-2-800.jpg",
+        "webp800": "./images/kumta-beach-2-800.webp",
+        "width": 1024,
+        "height": 768,
+        "alt": "Kumta Beach view 2",
+        "photographer": "Renuka B Nayak",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASunset_at_Kumta_beach_karnataka.jpg"
+      },
+      {
+        "src": "./images/kumta-beach-3.jpg",
+        "webp": "./images/kumta-beach-3.webp",
+        "src800": "./images/kumta-beach-3-800.jpg",
+        "webp800": "./images/kumta-beach-3-800.webp",
+        "width": 1600,
+        "height": 900,
+        "alt": "Kumta Beach view 3",
+        "photographer": "Imsnap11",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKumta_beach.jpg"
+      }
+    ],
+    "monsoonCaution": true,
+    "verified": false,
+    "quiet": true,
+    "crowdLevel": "Low"
+  },
+  {
+    "id": "tadadi",
+    "slug": "tadadi",
+    "name": "Tadadi",
+    "kannadaName": "ತದಡಿ",
+    "taluk": "Kumta",
+    "category": [
+      "beaches",
+      "nature"
+    ],
+    "shortDesc": "Scenic fishing harbour and estuary where the Aghanashini River meets the Arabian Sea.",
+    "longDesc": "At the mouth of the un-dammed Aghanashini River, Tadadi (Tadri) is a working Konkan fishing port framed by wooded hills and mudflats. Early morning boat auctions, ferry crossings toward Gokarna's southern edge, and mangrove estuaries showcase coastal life.",
+    "bestSeason": "October to March",
+    "seasonTags": [
+      "winter",
+      "post-monsoon"
+    ],
+    "entryFee": "Free",
+    "feeType": "free",
+    "timings": "Open daily (harbour busiest early mornings)",
+    "howToReach": "About 12 km from Gokarna and 16 km from Kumta along the Aghanashini coastal road.",
+    "nearby": [
+      "paradise-beach",
+      "kumta-beach",
+      "mirjan-fort"
+    ],
+    "tips": [
+      "Arrive around 7–8 AM to watch colourful fishing trawlers unload.",
+      "Respect working harbour space and local fishing crews."
+    ],
+    "lat": 14.52544,
+    "lng": 74.35358,
+    "mapsQuery": "Tadadi, Kumta, Uttara Kannada",
+    "photo": "./images/tadadi.jpg",
+    "photoWidth": 800,
+    "photoHeight": 600,
+    "photoAlt": "Fishing boats anchored at Tadadi Aghanashini estuary harbour",
+    "photoCredit": {
+      "photographer": "Sirsiman",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATadadi_port.jpg"
+    },
+    "gallery": [
+      {
+        "src": "./images/tadadi.jpg",
+        "webp": "./images/tadadi.webp",
+        "src800": "./images/tadadi-800.jpg",
+        "webp800": "./images/tadadi-800.webp",
+        "width": 800,
+        "height": 600,
+        "alt": "Fishing boats anchored at Tadadi Aghanashini estuary harbour",
+        "photographer": "Sirsiman",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ATadadi_port.jpg"
+      }
+    ],
+    "monsoonCaution": true,
+    "verified": true
+  },
+  {
+    "id": "kasarkod-beach",
+    "slug": "kasarkod-beach",
+    "name": "Kasarkod Beach",
+    "kannadaName": "ಕಾಸರಕೋಡು ಬೀಚ್",
+    "taluk": "Honnavar",
+    "category": [
+      "beaches",
+      "nature"
+    ],
+    "shortDesc": "Blue Flag certified eco-beach south of Honnavar with casuarina trails and clean sands.",
+    "longDesc": "Recognized internationally with Blue Flag eco-tourism certification, Kasarkod Beach sits along a lush casuarina buffer south of the Sharavathi river mouth. Well-kept bamboo seating, accessible walkways, and calm winter surf make it a family-friendly coastal stop.",
+    "bestSeason": "October to May",
+    "seasonTags": [
+      "winter",
+      "summer",
+      "post-monsoon"
+    ],
+    "entryFee": "Check locally (nominal eco-beach maintenance fee)",
+    "feeType": "paid",
+    "timings": "Check locally (typically morning to sunset)",
+    "howToReach": "About 4 km south of Honnavar town off NH-66 near Kasarkod village.",
+    "nearby": [
+      "honnavar-backwaters",
+      "apsarakonda-falls",
+      "idagunji-mahaganapati-temple"
+    ],
+    "tips": [
+      "Follow posted eco-zone plastic-free guidelines.",
+      "Walk the nearby mangrove boardwalk along Sharavathi backwaters before sunset."
+    ],
+    "lat": 14.26131,
+    "lng": 74.43221,
+    "mapsQuery": "Kasarkod Beach, Honnavar, Uttara Kannada",
+    "photo": "./images/kasarkod-beach.jpg",
+    "photoWidth": 1600,
+    "photoHeight": 1021,
+    "photoAlt": "Clean eco-certified sands and casuarina trees at Kasarkod Beach, Honnavar",
+    "photoCredit": {
+      "photographer": "sarangib",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKasrkod-beach-park-Honnavar.jpg"
+    },
+    "gallery": [
+      {
+        "src": "./images/kasarkod-beach.jpg",
+        "webp": "./images/kasarkod-beach.webp",
+        "src800": "./images/kasarkod-beach-800.jpg",
+        "webp800": "./images/kasarkod-beach-800.webp",
+        "width": 1600,
+        "height": 1021,
+        "alt": "Clean eco-certified sands and casuarina trees at Kasarkod Beach, Honnavar",
+        "photographer": "sarangib",
+        "license": "CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKasrkod-beach-park-Honnavar.jpg"
+      }
+    ],
+    "monsoonCaution": true,
+    "verified": true,
+    "quiet": true,
+    "crowdLevel": "Low"
+  },
+  {
+    "id": "ankola-beach",
+    "slug": "ankola-beach",
+    "name": "Ankola Beach",
+    "kannadaName": "ಅಂಕೋಲಾ ಬೀಚ್",
+    "taluk": "Ankola",
+    "category": [
+      "beaches"
+    ],
+    "shortDesc": "Unhurried Konkan coastline near Belambar and Nadibag fringed with coconut palms.",
+    "longDesc": "West of historic Ankola town, the coastal sands around Belambar and Nadibag offer breezy stretches of Arabian Sea shoreline backed by coconut palms and quiet coastal hamlets. Ideal for slow evening walks away from crowded resorts.",
+    "bestSeason": "October to March",
+    "seasonTags": [
+      "winter",
+      "post-monsoon"
+    ],
+    "entryFee": "Free",
+    "feeType": "free",
+    "timings": "Open daily",
+    "howToReach": "Around 5–7 km west of Ankola bus stand along the Belambar / Nadibag village road.",
+    "nearby": [
+      "gokarna-mahabaleshwar-temple",
+      "mirjan-fort"
+    ],
+    "tips": [
+      "Pair with a stop in Ankola town for authentic coastal Karnataka meals.",
+      "Avoid swimming without checking tide depth as lifeguards are not stationed here."
+    ],
+    "lat": 14.63796,
+    "lng": 74.28512,
+    "mapsQuery": "Ankola Beach, Ankola, Uttara Kannada",
+    "photo": "./images/ankola-beach.jpg",
+    "photoWidth": 1600,
+    "photoHeight": 936,
+    "photoAlt": "Quiet palm-lined sands along the Ankola coastline",
+    "photoCredit": {
+      "photographer": "Prashnaik",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ANadibag_Beach.jpg"
+    },
+    "gallery": [
+      {
+        "src": "./images/ankola-beach.jpg",
+        "webp": "./images/ankola-beach.webp",
+        "src800": "./images/ankola-beach-800.jpg",
+        "webp800": "./images/ankola-beach-800.webp",
+        "width": 1600,
+        "height": 936,
+        "alt": "Quiet palm-lined sands along the Ankola coastline",
+        "photographer": "Prashnaik",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ANadibag_Beach.jpg"
+      },
+      {
+        "src": "./images/ankola-beach-2.jpg",
+        "webp": "./images/ankola-beach-2.webp",
+        "src800": "./images/ankola-beach-2-800.jpg",
+        "webp800": "./images/ankola-beach-2-800.webp",
+        "width": 1600,
+        "height": 900,
+        "alt": "Ankola Beach view 2",
+        "photographer": "Rohan Dhule",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AHonnebail_Beach_-_Ankola.jpg"
+      }
+    ],
+    "monsoonCaution": true,
+    "verified": true,
+    "quiet": true,
+    "crowdLevel": "Low"
+  },
+  {
+    "id": "sathodi-falls",
+    "slug": "sathodi-falls",
+    "name": "Sathodi Falls",
+    "kannadaName": "ಸಾತೋಡಿ ಜಲಪಾತ",
+    "taluk": "Yellapur",
+    "category": [
+      "waterfalls",
+      "nature"
+    ],
+    "shortDesc": "Broad rectangular curtain cascade hidden in Kallaramane Ghat near Yellapur.",
+    "longDesc": "Formed by jungle streams converging inside the Ganeshgudi-Yellapur forest belt, Sathodi Falls spills over a 15-metre dark basalt ledge into a wide forest pool before draining into Kodasalli backwaters.",
+    "bestSeason": "September to February",
+    "seasonTags": [
+      "post-monsoon",
+      "winter"
+    ],
+    "entryFee": "Check locally (forest entry ticket)",
+    "feeType": "paid",
+    "timings": "Check locally (typically daylight hours, closed in heavy monsoon)",
+    "howToReach": "About 32 km from Yellapur via Ganeshgudi/Kallaramane forest road; the final forest track can be rough.",
+    "nearby": [
+      "magod-falls",
+      "syntheri-rocks",
+      "kavala-caves"
+    ],
+    "tips": [
+      "Avoid entering the plunge pool when forest officials restrict access during high flow.",
+      "Cell reception drops inside the forest valley—download offline maps beforehand."
+    ],
+    "lat": 14.948,
+    "lng": 74.586,
+    "mapsQuery": "Sathodi Falls, Yellapur, Uttara Kannada",
+    "photo": "./images/sathodi-falls.jpg",
+    "photoWidth": 1600,
+    "photoHeight": 1200,
+    "photoAlt": "Full foaming curtain waterfall at Sathodi Falls plunging into the Kallaramane gorge near Yellapur",
+    "photoCredit": {
+      "photographer": "ShrinivasN",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASathodi_Falls_Yellapur.JPG"
+    },
+    "gallery": [
+      {
+        "src": "./images/sathodi-falls.jpg",
+        "webp": "./images/sathodi-falls.webp",
+        "src800": "./images/sathodi-falls-800.jpg",
+        "webp800": "./images/sathodi-falls-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Full foaming curtain waterfall at Sathodi Falls plunging into the Kallaramane gorge near Yellapur",
+        "photographer": "ShrinivasN",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASathodi_Falls_Yellapur.JPG"
+      },
+      {
+        "src": "./images/sathodi-falls-2.jpg",
+        "webp": "./images/sathodi-falls-2.webp",
+        "src800": "./images/sathodi-falls-2-800.jpg",
+        "webp800": "./images/sathodi-falls-2-800.webp",
+        "width": 1600,
+        "height": 900,
+        "alt": "Lush monsoon cascade of Sathodi Falls plunging down black rock steps amidst dense Yellapur forest",
+        "photographer": "Subramanya C K",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASathodi_Falls_in_Monsoon.jpg"
+      },
+      {
+        "src": "./images/sathodi-falls-3.jpg",
+        "webp": "./images/sathodi-falls-3.webp",
+        "src800": "./images/sathodi-falls-3-800.jpg",
+        "webp800": "./images/sathodi-falls-3-800.webp",
+        "width": 974,
+        "height": 722,
+        "alt": "Sathodi Falls broad stream cascading over dark basalt ledges",
+        "photographer": "Hema Priyadharshini",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASathodi_Falls.JPG"
+      }
+    ],
+    "monsoonCaution": true,
+    "verified": true
+  },
+  {
+    "id": "vibhooti-falls",
+    "slug": "vibhooti-falls",
+    "name": "Vibhooti Falls",
+    "kannadaName": "ವಿಭೂತಿ ಜಲಪಾತ",
+    "taluk": "Kumta",
+    "category": [
+      "waterfalls",
+      "nature"
+    ],
+    "shortDesc": "Clear forest cascade near Yana named after the limestone rocks framing its stream.",
+    "longDesc": "Nestled deep in evergreen rainforest off the Yana–Sirsi corridor, Vibhooti Falls drops in two terraced tiers past pale limestone formations resembling sacred vibhooti ash. A peaceful 1.5 km forest footpath leads to the cool lower stream.",
+    "bestSeason": "September to March",
+    "seasonTags": [
+      "post-monsoon",
+      "winter"
+    ],
+    "entryFee": "Check locally",
+    "feeType": "check",
+    "timings": "Check locally (daylight hours)",
+    "howToReach": "Located near Mabgi/Vaddi off the Kumta-Sirsi route, roughly 10 km from Yana Rocks.",
+    "nearby": [
+      "yana-rocks",
+      "devimane-ghat",
+      "mirjan-fort"
+    ],
+    "tips": [
+      "Easy to pair with Yana Rocks in a half-day forest outing.",
+      "Do not leave plastic waste behind in this sensitive forest stream."
+    ],
+    "lat": 14.59835,
+    "lng": 74.55137,
+    "mapsQuery": "Vibhooti Falls, Kumta, Uttara Kannada",
+    "photo": "./images/vibhooti-falls.jpg",
+    "photoWidth": 834,
+    "photoHeight": 1482,
+    "photoAlt": "Multi-tiered clear water cascade at Vibhooti Falls in the lush forest near Yana",
+    "photoCredit": {
+      "photographer": "Rohan Dhule",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AVibhooti_Falls_-_Ankola.jpg"
+    },
+    "gallery": [
+      {
+        "src": "./images/vibhooti-falls.jpg",
+        "webp": "./images/vibhooti-falls.webp",
+        "src800": "./images/vibhooti-falls-800.jpg",
+        "webp800": "./images/vibhooti-falls-800.webp",
+        "width": 834,
+        "height": 1482,
+        "alt": "Multi-tiered clear water cascade at Vibhooti Falls in the lush forest near Yana",
+        "photographer": "Rohan Dhule",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AVibhooti_Falls_-_Ankola.jpg"
+      },
+      {
+        "src": "./images/vibhooti-falls-2.jpg",
+        "webp": "./images/vibhooti-falls-2.webp",
+        "src800": "./images/vibhooti-falls-2-800.jpg",
+        "webp800": "./images/vibhooti-falls-2-800.webp",
+        "width": 639,
+        "height": 960,
+        "alt": "Forest stream spilling down natural rock steps into a cool plunge pool at Vibhooti Falls",
+        "photographer": "Shash89",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AVibuthi_water_falls.jpg"
+      }
+    ],
+    "monsoonCaution": true,
+    "verified": true
+  },
+  {
+    "id": "burude-falls",
+    "slug": "burude-falls",
+    "name": "Burude Falls",
+    "kannadaName": "ಬುರುಡೆ ಜಲಪಾತ",
+    "taluk": "Siddapur",
+    "category": [
+      "waterfalls",
+      "nature"
+    ],
+    "shortDesc": "Secluded multi-step waterfall set amidst dense Siddapur spice estates and ghats.",
+    "longDesc": "Also known as Dodmane Falls, Burude Falls tumbles down rocky woodland shelves along the Siddapur–Kumta ghat border. A scenic trek past arecanut gardens and rainforest streams leads to the cascading tiers.",
+    "bestSeason": "September to January",
+    "seasonTags": [
+      "post-monsoon",
+      "winter"
+    ],
+    "entryFee": "Check locally",
+    "feeType": "check",
+    "timings": "Check locally (daylight hours)",
+    "howToReach": "Around 25 km from Siddapur and 55 km from Sirsi via Kyadagi/Dodmane road.",
+    "nearby": [
+      "unchalli-falls",
+      "devimane-ghat",
+      "sirsi-marikamba-temple"
+    ],
+    "tips": [
+      "Hire a local guide if trekking further beyond the main trail in lush post-monsoon growth.",
+      "Expect leeches during wet weather; wear long socks."
+    ],
+    "lat": 14.3318,
+    "lng": 74.6619,
+    "mapsQuery": "Burude Falls, Siddapur, Uttara Kannada",
+    "photo": "./images/burude-falls.jpg",
+    "photoWidth": 1237,
+    "photoHeight": 2202,
+    "photoAlt": "Multi-step woodland cascade of Burude Falls in Siddapur taluk",
+    "photoCredit": {
+      "photographer": "Sachin Bv",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABurude_Falls.jpg"
+    },
+    "gallery": [
+      {
+        "src": "./images/burude-falls.jpg",
+        "webp": "./images/burude-falls.webp",
+        "src800": "./images/burude-falls-800.jpg",
+        "webp800": "./images/burude-falls-800.webp",
+        "width": 1237,
+        "height": 2202,
+        "alt": "Multi-step woodland cascade of Burude Falls in Siddapur taluk",
+        "photographer": "Sachin Bv",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABurude_Falls.jpg"
+      },
+      {
+        "src": "./images/burude-falls-2.jpg",
+        "webp": "./images/burude-falls-2.webp",
+        "src800": "./images/burude-falls-2-800.jpg",
+        "webp800": "./images/burude-falls-2-800.webp",
+        "width": 720,
+        "height": 1280,
+        "alt": "Burude Falls view 2",
+        "photographer": "Deshna Subramanian",
+        "license": "CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABurude_Falls_in_Karnataka.jpg"
+      }
+    ],
+    "monsoonCaution": true,
+    "verified": false
+  },
+  {
+    "id": "shivaganga-falls",
+    "slug": "shivaganga-falls",
+    "name": "Shivaganga Falls",
+    "kannadaName": "ಶಿವಗಂಗಾ ಜಲಪಾತ",
+    "taluk": "Sirsi",
+    "category": [
+      "waterfalls",
+      "nature"
+    ],
+    "shortDesc": "74-metre waterfall on the Shalmala River tucked behind a verdant gorge near Sonda.",
+    "longDesc": "Fed by the sacred Shalmala River downstream of Sahasralinga, Shivaganga Falls drops dramatically into a deep forest canyon near Sonda. Visitors enjoy quiet forest walks to the overlook and can spot a tiny Ganesh island upstream.",
+    "bestSeason": "August to January",
+    "seasonTags": [
+      "post-monsoon",
+      "winter",
+      "monsoon"
+    ],
+    "entryFee": "Free",
+    "feeType": "free",
+    "timings": "Daylight hours",
+    "howToReach": "About 35 km from Sirsi via Sonda (Swarnavalli) road; taxis or two-wheelers reach the village trailhead.",
+    "nearby": [
+      "sonda-swarnavalli-matha",
+      "sahasralinga",
+      "sirsi-marikamba-temple"
+    ],
+    "tips": [
+      "Combine with Sonda Swarnavalli Matha and Sahasralinga on a single Sirsi circuit.",
+      "Wet boulders at the valley edge can be slick after rain."
+    ],
+    "lat": 14.79722,
+    "lng": 74.75699,
+    "mapsQuery": "Shivaganga Falls, Sirsi, Uttara Kannada",
+    "photo": "./images/shivaganga-falls.jpg",
+    "photoWidth": 816,
+    "photoHeight": 1020,
+    "photoAlt": "Shivaganga Falls pouring dramatically into a deep forested gorge on the Shalmala River near Sonda",
+    "photoCredit": {
+      "photographer": "Shrinivas Hegde",
+      "license": "User contribution",
+      "sourceUrl": ""
+    },
+    "gallery": [
+      {
+        "src": "./images/shivaganga-falls.jpg",
+        "webp": "./images/shivaganga-falls.webp",
+        "src800": "./images/shivaganga-falls-800.jpg",
+        "webp800": "./images/shivaganga-falls-800.webp",
+        "width": 816,
+        "height": 1020,
+        "alt": "Shivaganga Falls pouring dramatically into a deep forested gorge on the Shalmala River near Sonda",
+        "photographer": "Shrinivas Hegde",
+        "license": "User contribution",
+        "sourceUrl": "",
+        "position": "center 62%"
+      },
+      {
+        "src": "./images/shivaganga-falls-2.jpg",
+        "webp": "./images/shivaganga-falls-2.webp",
+        "src800": "./images/shivaganga-falls-2-800.jpg",
+        "webp800": "./images/shivaganga-falls-2-800.webp",
+        "width": 1600,
+        "height": 900,
+        "alt": "Shivaganga Falls plunging down forested cliffs near Sirsi",
+        "photographer": "MADHAN S BHARADWAJ",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABeautiful_shiva_ganga_falls.jpg"
+      }
+    ],
+    "monsoonCaution": true,
+    "verified": true,
+    "photoPosition": "center 62%",
+    "searchAliases": [
+      "Shuvaganga Falls",
+      "Shiva Ganga Falls",
+      "Shivaganga"
+    ]
+  },
+  {
+    "id": "apsarakonda-falls",
+    "slug": "apsarakonda-falls",
+    "name": "Apsarakonda Falls",
+    "kannadaName": "ಅಪ್ಸರಕೊಂಡ ಜಲಪಾತ",
+    "taluk": "Honnavar",
+    "category": [
+      "waterfalls",
+      "beaches"
+    ],
+    "shortDesc": "Hillside waterfall and coastal park overlooking Apsarakonda cove near Honnavar.",
+    "longDesc": "Meaning 'Pond of Celestial Nymphs', Apsarakonda pairs a gentle forest waterfall falling into a small pool with a hillside garden gazing straight over the Arabian Sea. Just steps away lie quiet cove sands and ancient Pandava caves.",
+    "bestSeason": "August to February",
+    "seasonTags": [
+      "post-monsoon",
+      "winter"
+    ],
+    "entryFee": "Check locally",
+    "feeType": "check",
+    "timings": "Check locally (typically daylight hours)",
+    "howToReach": "About 8 km south of Honnavar town off NH-66 near Kasarkod/Manki turnoff.",
+    "nearby": [
+      "kasarkod-beach",
+      "honnavar-backwaters",
+      "idagunji-mahaganapati-temple"
+    ],
+    "tips": [
+      "Waterfall volume is strongest between August and December and dwindles in peak summer.",
+      "Climb up to the seaside park pavilion for sweeping sunset vistas."
+    ],
+    "lat": 14.2312,
+    "lng": 74.44643,
+    "mapsQuery": "Apsarakonda Falls, Honnavar, Uttara Kannada",
+    "photo": "./images/apsarakonda-falls.jpg",
+    "photoWidth": 1600,
+    "photoHeight": 1074,
+    "photoAlt": "Apsarakonda waterfall and hilltop view over the Arabian Sea",
+    "photoCredit": {
+      "photographer": "Tiruka.yatrika",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AApsarakonda_Falls.jpg"
+    },
+    "gallery": [
+      {
+        "src": "./images/apsarakonda-falls.jpg",
+        "webp": "./images/apsarakonda-falls.webp",
+        "src800": "./images/apsarakonda-falls-800.jpg",
+        "webp800": "./images/apsarakonda-falls-800.webp",
+        "width": 1600,
+        "height": 1074,
+        "alt": "Apsarakonda waterfall and hilltop view over the Arabian Sea",
+        "photographer": "Tiruka.yatrika",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AApsarakonda_Falls.jpg"
+      },
+      {
+        "src": "./images/apsarakonda-falls-2.jpg",
+        "webp": "./images/apsarakonda-falls-2.webp",
+        "src800": "./images/apsarakonda-falls-2-800.jpg",
+        "webp800": "./images/apsarakonda-falls-2-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Apsarakonda Falls view 2",
+        "photographer": "Isroman.san",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AApsarakondaBeachFarView.JPG"
+      },
+      {
+        "src": "./images/apsarakonda-falls-3.jpg",
+        "webp": "./images/apsarakonda-falls-3.webp",
+        "src800": "./images/apsarakonda-falls-3-800.jpg",
+        "webp800": "./images/apsarakonda-falls-3-800.webp",
+        "width": 1360,
+        "height": 1020,
+        "alt": "Apsarakonda Falls view 3",
+        "photographer": "Isroman.san",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AApsarakondaTemple.JPG"
+      }
+    ],
+    "monsoonCaution": true,
+    "verified": true
+  },
+  {
+    "id": "sahasralinga",
+    "slug": "sahasralinga",
+    "name": "Sahasralinga",
+    "kannadaName": "ಸಹಸ್ರಲಿಂಗ",
+    "taluk": "Sirsi",
+    "category": [
+      "temples",
+      "heritage",
+      "nature"
+    ],
+    "shortDesc": "Hundreds of ancient Shiva lingas carved onto mid-stream boulders of the Shalmala River.",
+    "longDesc": "Commissioned in the 17th century under the Sonda rulers, hundreds of stone Shiva lingas and matching Nandi figures emerge from the rushing waters of the Shalmala River when water levels recede in winter and summer. A hanging suspension bridge connects the wooded riverbanks.",
+    "bestSeason": "November to May",
+    "seasonTags": [
+      "winter",
+      "summer"
+    ],
+    "entryFee": "Free",
+    "feeType": "free",
+    "timings": "Daylight hours",
+    "howToReach": "17 km north of Sirsi along the Sirsi–Yellapur road near Bhairumbe.",
+    "nearby": [
+      "sirsi-marikamba-temple",
+      "shivaganga-falls",
+      "sonda-swarnavalli-matha"
+    ],
+    "tips": [
+      "Visit between December and May when lower river levels reveal the rock carvings clearly.",
+      "Walk carefully on wet river rocks; avoid wading during monsoon high water."
+    ],
+    "lat": 14.68985,
+    "lng": 74.82529,
+    "mapsQuery": "Sahasralinga, Sirsi, Uttara Kannada",
+    "photo": "./images/sahasralinga.jpg",
+    "photoWidth": 1600,
+    "photoHeight": 900,
+    "photoAlt": "Ancient stone Shiva lingas carved on river boulders at Sahasralinga",
+    "photoCredit": {
+      "photographer": "Microrao",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASahasralinga_Sirsi.jpg"
+    },
+    "gallery": [
+      {
+        "src": "./images/sahasralinga.jpg",
+        "webp": "./images/sahasralinga.webp",
+        "src800": "./images/sahasralinga-800.jpg",
+        "webp800": "./images/sahasralinga-800.webp",
+        "width": 1600,
+        "height": 900,
+        "alt": "Ancient stone Shiva lingas carved on river boulders at Sahasralinga",
+        "photographer": "Microrao",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASahasralinga_Sirsi.jpg"
+      },
+      {
+        "src": "./images/sahasralinga-2.jpg",
+        "webp": "./images/sahasralinga-2.webp",
+        "src800": "./images/sahasralinga-2-800.jpg",
+        "webp800": "./images/sahasralinga-2-800.webp",
+        "width": 1600,
+        "height": 1016,
+        "alt": "Sahasralinga view 2",
+        "photographer": "Prash146",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASahasr_linga_sirsi.jpg"
+      },
+      {
+        "src": "./images/sahasralinga-3.jpg",
+        "webp": "./images/sahasralinga-3.webp",
+        "src800": "./images/sahasralinga-3-800.jpg",
+        "webp800": "./images/sahasralinga-3-800.webp",
+        "width": 960,
+        "height": 640,
+        "alt": "Sahasralinga view 3",
+        "photographer": "Unique.creator",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASahasralinga_-_curvings.jpg"
+      }
+    ],
+    "monsoonCaution": false,
+    "verified": true,
+    "searchAliases": [
+      "sahasra linga",
+      "shalmala river"
+    ]
+  },
+  {
+    "id": "sonda-swarnavalli-matha",
+    "slug": "sonda-swarnavalli-matha",
+    "name": "Sonda Swarnavalli Matha",
+    "kannadaName": "ಶ್ರೀ ಸೋಂದಾ ಸ್ವರ್ಣವಲ್ಲೀ ಮಠ",
+    "taluk": "Sirsi",
+    "category": [
+      "temples",
+      "heritage"
+    ],
+    "searchAliases": [
+      "Shri Sonda Swarnavalli Mahasamsthanam",
+      "Swarnavalli Matha",
+      "Swarnvalli Matha",
+      "Sonda Swarnavalli Mutt",
+      "Sodhe",
+      "Mathadevala"
+    ],
+    "shortDesc": "Historic Advaita spiritual seat (Shri Sonda Swarnavalli Mahasamsthanam) on the Shalmala banks amidst Malnad hills.",
+    "longDesc": "Nestled along the Shalmala River about 18 km north of Sirsi, Shri Sonda Swarnavalli Mahasamsthanam is a revered 1,300-year Advaita Vedanta peetha in the Adi Shankaracharya lineage. Known for its vibrant yellow Raja Gopura, Narasimha and Sharada shrines, Sanskrit pathsala, and active Western Ghats forest conservation initiatives, the Matha radiates timeless serenity.",
+    "bestSeason": "October to March",
+    "seasonTags": [
+      "winter",
+      "post-monsoon",
+      "all-year"
+    ],
+    "entryFee": "Free",
+    "feeType": "free",
+    "timings": "6:00 AM – 6:00 PM (Check locally for seva & prasada hours)",
+    "howToReach": "About 18 km north of Sirsi town on the Sonda (Sodhe) road past Sahasralinga; connected by KSRTC buses, auto-rickshaws, and taxis from Sirsi.",
+    "nearby": [
+      "sahasralinga",
+      "shivaganga-falls",
+      "sirsi-marikamba-temple"
+    ],
+    "tips": [
+      "Wear modest, traditional attire inside the temple and Matha courtyard.",
+      "Combine easily with Sahasralinga and Shivaganga Falls on a single morning circuit from Sirsi.",
+      "Midday theertha-prasada and seva timings vary on festival days—check locally."
+    ],
+    "lat": 14.74135,
+    "lng": 74.80415,
+    "mapsQuery": "Shri Sonda Swarnavalli Matha, Sonda, Sirsi, Uttara Kannada",
+    "photo": "./images/sonda-swarnavalli-matha.jpg",
+    "photoWidth": 1024,
+    "photoHeight": 768,
+    "photoAlt": "Golden Raja Gopura and carved stone entrance gateway of Shri Sonda Swarnavalli Mahasamsthanam near Sirsi",
+    "photoPosition": "center 30%",
+    "photoCredit": {
+      "photographer": "Shrinivas Hegde",
+      "license": "User contribution",
+      "sourceUrl": ""
+    },
+    "gallery": [
+      {
+        "src": "./images/sonda-swarnavalli-matha.jpg",
+        "webp": "./images/sonda-swarnavalli-matha.webp",
+        "src800": "./images/sonda-swarnavalli-matha-800.jpg",
+        "webp800": "./images/sonda-swarnavalli-matha-800.webp",
+        "width": 1024,
+        "height": 768,
+        "alt": "Golden Raja Gopura and carved stone entrance gateway of Shri Sonda Swarnavalli Mahasamsthanam near Sirsi",
+        "photographer": "Shrinivas Hegde",
+        "license": "User contribution",
+        "sourceUrl": "",
+        "position": "center 30%"
+      }
+    ],
+    "monsoonCaution": false,
+    "verified": true
+  },
+  {
+    "id": "sadashivgad-fort",
+    "slug": "sadashivgad-fort",
+    "name": "Sadashivgad Fort",
+    "kannadaName": "ಸದಾಶಿವಗಡ ಕೋಟೆ",
+    "taluk": "Karwar",
+    "category": [
+      "heritage",
+      "nature"
+    ],
+    "shortDesc": "Hilltop 18th-century fort guarding the confluence of the Kali River and Arabian Sea.",
+    "longDesc": "Built on a rocky headland north of the Kali bridge by the Sonda chiefs in 1715, Sadashivgad overlooks the dramatic meeting point of the Kali estuary and the open Arabian Sea. The hill crest preserves laterite ramparts, a Shantadurga shrine, and classic Karwar sunset panoramas.",
+    "bestSeason": "October to March",
+    "seasonTags": [
+      "all-year",
+      "winter"
+    ],
+    "entryFee": "Free",
+    "feeType": "free",
+    "timings": "Daylight hours (ideal around sunset)",
+    "howToReach": "5 km north of Karwar city immediately across the Kali River bridge along NH-66.",
+    "nearby": [
+      "devbagh-beach",
+      "karwar-tagore-beach"
+    ],
+    "tips": [
+      "Arrive 30 minutes before sunset to look down over the Kali bridge and fishing harbour.",
+      "Carry water and watch footing along old stone steps."
+    ],
+    "lat": 14.85399,
+    "lng": 74.13491,
+    "mapsQuery": "Sadashivgad Fort, Karwar, Uttara Kannada",
+    "photo": "./images/sadashivgad-fort.jpg",
+    "photoWidth": 1600,
+    "photoHeight": 1197,
+    "photoAlt": "Sadashivgad Fort hill overlooking the Kali River estuary and Arabian Sea",
+    "photoCredit": {
+      "photographer": "Rane.abhijeet",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKali_river_bridge.jpg"
+    },
+    "gallery": [
+      {
+        "src": "./images/sadashivgad-fort.jpg",
+        "webp": "./images/sadashivgad-fort.webp",
+        "src800": "./images/sadashivgad-fort-800.jpg",
+        "webp800": "./images/sadashivgad-fort-800.webp",
+        "width": 1600,
+        "height": 1197,
+        "alt": "Sadashivgad Fort hill overlooking the Kali River estuary and Arabian Sea",
+        "photographer": "Rane.abhijeet",
+        "license": "CC BY 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKali_river_bridge.jpg"
+      }
+    ],
+    "monsoonCaution": false,
+    "verified": true
+  },
+  {
+    "id": "warship-museum",
+    "slug": "warship-museum",
+    "name": "Warship Museum (INS Chapal)",
+    "kannadaName": "ಯುದ್ಧನೌಕೆ ವಸ್ತುಸಂಗ್ರಹಾಲಯ (INS ಚಪಲ್)",
+    "taluk": "Karwar",
+    "category": [
+      "heritage"
+    ],
+    "shortDesc": "Decommissioned 1971-era Indian Navy missile boat exhibited ashore on Tagore Beach.",
+    "longDesc": "Installed right beside Rabindranath Tagore Beach in Karwar, the decommissioned INS Chapal (K94) missile boat invites visitors aboard to explore its bridge, cabins, torpedo/missile housings, and naval memorabilia celebrating the 1971 maritime operations.",
+    "bestSeason": "October to May",
+    "seasonTags": [
+      "all-year",
+      "winter"
+    ],
+    "entryFee": "Check locally (nominal museum entry ticket)",
+    "feeType": "paid",
+    "timings": "Check locally (typically morning and late afternoon/evening slots)",
+    "howToReach": "Right along Rabindranath Tagore Beach promenade in Karwar city.",
+    "nearby": [
+      "karwar-tagore-beach",
+      "devbagh-beach",
+      "sadashivgad-fort"
+    ],
+    "tips": [
+      "Check afternoon opening times before heading to the beach promenade.",
+      "Stairs inside the vessel are steep and narrow—wear flat footwear."
+    ],
+    "lat": 14.8144,
+    "lng": 74.12701,
+    "mapsQuery": "INS Chapal Warship Museum, Karwar, Uttara Kannada",
+    "photo": "./images/warship-museum.jpg",
+    "photoWidth": 1600,
+    "photoHeight": 1200,
+    "photoAlt": "INS Chapal K94 missile boat preserved at the Warship Museum in Karwar",
+    "photoCredit": {
+      "photographer": "Anurag R Naik",
+      "license": "CC BY 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AINS_Chapal_%28K94%29.jpg"
+    },
+    "gallery": [
+      {
+        "src": "./images/warship-museum.jpg",
+        "webp": "./images/warship-museum.webp",
+        "src800": "./images/warship-museum-800.jpg",
+        "webp800": "./images/warship-museum-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "INS Chapal K94 missile boat preserved at the Warship Museum in Karwar",
+        "photographer": "Anurag R Naik",
+        "license": "CC BY 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AINS_Chapal_%28K94%29.jpg"
+      }
+    ],
+    "monsoonCaution": false,
+    "verified": true
+  },
+  {
+    "id": "kavala-caves",
+    "slug": "kavala-caves",
+    "name": "Kavala Caves",
+    "kannadaName": "ಕವಳ ಗುಹೆಗಳು",
+    "taluk": "Joida",
+    "category": [
+      "nature",
+      "heritage"
+    ],
+    "shortDesc": "Ancient volcanic-limestone subterranean caverns reached down 375 steps in Kali Tiger Reserve.",
+    "longDesc": "Situated deep inside the Kali Tiger Reserve near Dandeli, Kavala Caves consist of winding natural limestone chambers with stalagmite formations, including a naturally formed Shivalinga deep inside. Exploring the dark narrow passages requires crawling gently with headlamps or torches.",
+    "bestSeason": "November to May",
+    "seasonTags": [
+      "winter",
+      "summer"
+    ],
+    "entryFee": "Check locally (Forest Department reserve entry)",
+    "feeType": "paid",
+    "timings": "Check locally (closed during monsoon months)",
+    "howToReach": "Around 25 km from Dandeli through the forest reserve via Ambikanagar road.",
+    "nearby": [
+      "dandeli-wildlife-sanctuary",
+      "syntheri-rocks",
+      "supa-dam"
+    ],
+    "tips": [
+      "Carry a bright torch or headlamp and wear clothes you don't mind getting dusty.",
+      "Not recommended for travellers with severe claustrophobia or knee issues."
+    ],
+    "lat": 15.0938,
+    "lng": 74.5137,
+    "mapsQuery": "Kavala Caves, Joida, Uttara Kannada",
+    "photo": "./images/kavala-caves.jpg",
+    "photoWidth": 1600,
+    "photoHeight": 904,
+    "photoAlt": "Dense Western Ghats canopy ridge along the forest trail leading down to Kavala Caves in Kali Tiger Reserve",
+    "photoCredit": {
+      "photographer": "Vinaykri222",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKavala_karnataka01.jpg"
+    },
+    "gallery": [
+      {
+        "src": "./images/kavala-caves.jpg",
+        "webp": "./images/kavala-caves.webp",
+        "src800": "./images/kavala-caves-800.jpg",
+        "webp800": "./images/kavala-caves-800.webp",
+        "width": 1600,
+        "height": 904,
+        "alt": "Dense Western Ghats canopy ridge along the forest trail leading down to Kavala Caves in Kali Tiger Reserve",
+        "photographer": "Vinaykri222",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKavala_karnataka01.jpg"
+      },
+      {
+        "src": "./images/kavala-caves-2.jpg",
+        "webp": "./images/kavala-caves-2.webp",
+        "src800": "./images/kavala-caves-2-800.jpg",
+        "webp800": "./images/kavala-caves-2-800.webp",
+        "width": 1600,
+        "height": 904,
+        "alt": "Natural subterranean limestone formation inside Kavala Caves near Dandeli",
+        "photographer": "Vinaykri222",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKavala_karnataka.jpg"
+      }
+    ],
+    "monsoonCaution": false,
+    "verified": false
+  },
+  {
+    "id": "castle-rock",
+    "slug": "castle-rock",
+    "name": "Castle Rock",
+    "kannadaName": "ಕ್ಯಾಸಲ್ ರಾಕ್",
+    "taluk": "Joida",
+    "category": [
+      "nature",
+      "heritage"
+    ],
+    "shortDesc": "Misty Sahyadri railway outpost bordering Goa, gateway to Dudhsagar & Braganza Ghat.",
+    "longDesc": "Perched high in Joida taluk on the edge of the Western Ghats escarpment, Castle Rock is an atmospheric mountain station surrounded by shola forest, railway heritage from the 1880s meter-gauge era, and lush monsoon streams.",
+    "bestSeason": "August to February",
+    "seasonTags": [
+      "post-monsoon",
+      "monsoon",
+      "winter"
+    ],
+    "entryFee": "Free (check local forest permits if entering protected trails)",
+    "feeType": "free",
+    "timings": "Open daily (trains and daylight visits)",
+    "howToReach": "Accessible by train on the Londa–Vasco da Gama line or by road (~42 km from Dandeli via Ramnagar/Joida).",
+    "nearby": [
+      "anshi-national-park",
+      "supa-dam",
+      "dandeli-wildlife-sanctuary"
+    ],
+    "tips": [
+      "Stay strictly off active railway tracks; follow current forest department rules for trekking.",
+      "Carry rain gear and snacks as mountain mist settles quickly."
+    ],
+    "lat": 15.39729,
+    "lng": 74.33502,
+    "mapsQuery": "Castle Rock, Joida, Uttara Kannada",
+    "photo": "./images/castle-rock.jpg",
+    "photoWidth": 1156,
+    "photoHeight": 771,
+    "photoAlt": "Misty Western Ghats hillside railway station at Castle Rock",
+    "photoCredit": {
+      "photographer": "Purshi",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AOld_Castle_Rock_Station.jpg"
+    },
+    "gallery": [
+      {
+        "src": "./images/castle-rock.jpg",
+        "webp": "./images/castle-rock.webp",
+        "src800": "./images/castle-rock-800.jpg",
+        "webp800": "./images/castle-rock-800.webp",
+        "width": 1156,
+        "height": 771,
+        "alt": "Misty Western Ghats hillside railway station at Castle Rock",
+        "photographer": "Purshi",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AOld_Castle_Rock_Station.jpg"
+      },
+      {
+        "src": "./images/castle-rock-2.jpg",
+        "webp": "./images/castle-rock-2.webp",
+        "src800": "./images/castle-rock-2-800.jpg",
+        "webp800": "./images/castle-rock-2-800.webp",
+        "width": 1360,
+        "height": 1020,
+        "alt": "Castle Rock view 2",
+        "photographer": "Shyamal L.",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AChapel_in_Castle_Rock%2C_Karnataka_03.jpg"
+      },
+      {
+        "src": "./images/castle-rock-3.jpg",
+        "webp": "./images/castle-rock-3.webp",
+        "src800": "./images/castle-rock-3-800.jpg",
+        "webp800": "./images/castle-rock-3-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Castle Rock view 3",
+        "photographer": "Shyamal L.",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AChapel_in_Castle_Rock%2C_Karnataka_04.jpg"
+      }
+    ],
+    "monsoonCaution": false,
+    "verified": true
+  },
+  {
+    "id": "supa-dam",
+    "slug": "supa-dam",
+    "name": "Supa Dam",
+    "kannadaName": "ಸೂಪಾ ಅಣೆಕಟ್ಟು",
+    "taluk": "Joida",
+    "category": [
+      "nature",
+      "heritage"
+    ],
+    "shortDesc": "101-metre concrete gravity dam across the Kali River surrounded by Ganeshgudi hills.",
+    "longDesc": "Standing tall across the upper Kali River in Ganeshgudi (Joida taluk), Supa Dam forms a vast turquoise reservoir edged by dense forest ridges. Scenic viewpoints near Ganeshgudi overlook the dam basin and attract hornbill watchers.",
+    "bestSeason": "October to March",
+    "seasonTags": [
+      "all-year",
+      "winter"
+    ],
+    "entryFee": "Free viewpoint (interior dam premises restricted; check locally)",
+    "feeType": "free",
+    "timings": "Check locally (viewpoint open daylight hours)",
+    "howToReach": "About 23 km west of Dandeli along the Ganeshgudi–Joida road.",
+    "nearby": [
+      "kali-river-rafting",
+      "dandeli-wildlife-sanctuary",
+      "anshi-national-park"
+    ],
+    "tips": [
+      "Photography on top of the dam wall is generally restricted—use public viewpoints at Ganeshgudi.",
+      "Early mornings near Ganeshgudi often reward birders with hornbill sightings."
+    ],
+    "lat": 15.2762,
+    "lng": 74.52692,
+    "mapsQuery": "Supa Dam, Joida, Uttara Kannada",
+    "photo": "./images/supa-dam.jpg",
+    "photoWidth": 1600,
+    "photoHeight": 916,
+    "photoAlt": "Vast reservoir and forested hills around Supa Dam across the Kali River",
+    "photoCredit": {
+      "photographer": "Chinmayisk",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASupa_dam_back_waters.JPG"
+    },
+    "gallery": [
+      {
+        "src": "./images/supa-dam.jpg",
+        "webp": "./images/supa-dam.webp",
+        "src800": "./images/supa-dam-800.jpg",
+        "webp800": "./images/supa-dam-800.webp",
+        "width": 1600,
+        "height": 916,
+        "alt": "Vast reservoir and forested hills around Supa Dam across the Kali River",
+        "photographer": "Chinmayisk",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASupa_dam_back_waters.JPG"
+      },
+      {
+        "src": "./images/supa-dam-2.jpg",
+        "webp": "./images/supa-dam-2.webp",
+        "src800": "./images/supa-dam-2-800.jpg",
+        "webp800": "./images/supa-dam-2-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Supa Dam view 2",
+        "photographer": "VasuVR",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKAD012-Supa_Dam-Kali_River-near_Dandeli.jpg"
+      },
+      {
+        "src": "./images/supa-dam-3.jpg",
+        "webp": "./images/supa-dam-3.webp",
+        "src800": "./images/supa-dam-3-800.jpg",
+        "webp800": "./images/supa-dam-3-800.webp",
+        "width": 1600,
+        "height": 900,
+        "alt": "Supa Dam view 3",
+        "photographer": "Greet2ankit",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ASupa_Dam.jpg"
+      }
+    ],
+    "monsoonCaution": false,
+    "verified": true
+  },
+  {
+    "id": "anshi-national-park",
+    "slug": "anshi-national-park",
+    "name": "Anshi National Park",
+    "kannadaName": "ಅಣಶಿ ರಾಷ್ಟ್ರೀಯ ಉದ್ಯಾನವನ",
+    "taluk": "Joida",
+    "category": [
+      "nature"
+    ],
+    "shortDesc": "Evergreen core of Kali Tiger Reserve along the winding Karwar–Joida mountain pass.",
+    "longDesc": "Part of the Kali Tiger Reserve alongside Dandeli Sanctuary, Anshi National Park protects steep emerald valleys, bamboo groves, and endangered wildlife including tigers, black panthers, Malabar giant squirrels, and Great Hornbills.",
+    "bestSeason": "November to May",
+    "seasonTags": [
+      "winter",
+      "post-monsoon"
+    ],
+    "entryFee": "Check locally (official Forest Department permits required)",
+    "feeType": "paid",
+    "timings": "Check locally (regulated safari / nature-camp timings; closed monsoon)",
+    "howToReach": "Centred near Anshi village along the Karwar–Joida ghat road, ~40 km northeast of Karwar and ~45 km from Dandeli.",
+    "nearby": [
+      "supa-dam",
+      "dandeli-wildlife-sanctuary",
+      "sadashivgad-fort"
+    ],
+    "tips": [
+      "Book official Kali Tiger Reserve eco-tourism safaris only through authorized forest counters.",
+      "Drive slowly along the ghat highway—wildlife frequently crosses near dawn and dusk."
+    ],
+    "lat": 14.9967,
+    "lng": 74.3827,
+    "mapsQuery": "Anshi National Park, Joida, Uttara Kannada",
+    "photo": "./images/anshi-national-park.jpg",
+    "photoWidth": 1600,
+    "photoHeight": 1071,
+    "photoAlt": "Thick evergreen Sahyadri rainforest canopy of Anshi National Park",
+    "photoCredit": {
+      "photographer": "Ms.Mulish",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAnshi_National_Park_drive.jpg"
+    },
+    "gallery": [
+      {
+        "src": "./images/anshi-national-park.jpg",
+        "webp": "./images/anshi-national-park.webp",
+        "src800": "./images/anshi-national-park-800.jpg",
+        "webp800": "./images/anshi-national-park-800.webp",
+        "width": 1600,
+        "height": 1071,
+        "alt": "Thick evergreen Sahyadri rainforest canopy of Anshi National Park",
+        "photographer": "Ms.Mulish",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAnshi_National_Park_drive.jpg"
+      },
+      {
+        "src": "./images/anshi-national-park-2.jpg",
+        "webp": "./images/anshi-national-park-2.webp",
+        "src800": "./images/anshi-national-park-2-800.jpg",
+        "webp800": "./images/anshi-national-park-2-800.webp",
+        "width": 1360,
+        "height": 766,
+        "alt": "Anshi National Park view 2",
+        "photographer": "Dinesh Valke from Thane, India",
+        "license": "CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAnshi_National_Park_%288890831927%29.jpg"
+      },
+      {
+        "src": "./images/anshi-national-park-3.jpg",
+        "webp": "./images/anshi-national-park-3.webp",
+        "src800": "./images/anshi-national-park-3-800.jpg",
+        "webp800": "./images/anshi-national-park-3-800.webp",
+        "width": 1360,
+        "height": 766,
+        "alt": "Anshi National Park view 3",
+        "photographer": "Dinesh Valke from Thane, India",
+        "license": "CC BY-SA 2.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAnshi_National_Park_%288890810257%29.jpg"
+      }
+    ],
+    "monsoonCaution": false,
+    "verified": false
+  },
+  {
+    "id": "kali-river-rafting",
+    "slug": "kali-river-rafting",
+    "name": "Kali River Rafting (Ganeshgudi)",
+    "kannadaName": "ಕಾಳಿ ನದಿ ರಾಫ್ಟಿಂಗ್",
+    "taluk": "Joida",
+    "category": [
+      "nature"
+    ],
+    "shortDesc": "White-water rafting stretch below Supa Dam weaving through emerald Kali canyon rapids.",
+    "longDesc": "Controlled dam releases below Supa Dam at Ganeshgudi turn a scenic 9-km stretch of the Kali River into one of South India's premier white-water rafting runs, mixing Class II–III rapids with calm canopy-shaded pools.",
+    "bestSeason": "October to May",
+    "seasonTags": [
+      "winter",
+      "post-monsoon",
+      "summer"
+    ],
+    "entryFee": "Check locally (paid guided rafting packages)",
+    "feeType": "paid",
+    "timings": "Check locally (morning & afternoon batches subject to dam water release)",
+    "howToReach": "Base camps sit around Ganeshgudi, 22 km from Dandeli town.",
+    "nearby": [
+      "supa-dam",
+      "dandeli-wildlife-sanctuary",
+      "syntheri-rocks"
+    ],
+    "tips": [
+      "Confirm water-release availability before travelling, especially late in summer.",
+      "Choose government-recognized rafting operators who provide helmets and lifejackets."
+    ],
+    "lat": 15.28158,
+    "lng": 74.53357,
+    "mapsQuery": "Kali River Rafting Ganeshgudi, Dandeli, Uttara Kannada",
+    "photo": "./images/kali-river-rafting.jpg",
+    "photoWidth": 1600,
+    "photoHeight": 1090,
+    "photoAlt": "White-water rafting rapids along the Kali River near Ganeshgudi",
+    "photoCredit": {
+      "photographer": "sarangib",
+      "license": "CC0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADandeli_river_rafting.jpg"
+    },
+    "gallery": [
+      {
+        "src": "./images/kali-river-rafting.jpg",
+        "webp": "./images/kali-river-rafting.webp",
+        "src800": "./images/kali-river-rafting-800.jpg",
+        "webp800": "./images/kali-river-rafting-800.webp",
+        "width": 1600,
+        "height": 1090,
+        "alt": "White-water rafting rapids along the Kali River near Ganeshgudi",
+        "photographer": "sarangib",
+        "license": "CC0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADandeli_river_rafting.jpg"
+      },
+      {
+        "src": "./images/kali-river-rafting-2.jpg",
+        "webp": "./images/kali-river-rafting-2.webp",
+        "src800": "./images/kali-river-rafting-2-800.jpg",
+        "webp800": "./images/kali-river-rafting-2-800.webp",
+        "width": 1600,
+        "height": 1067,
+        "alt": "Kali River Rafting (Ganeshgudi) view 2",
+        "photographer": "Likhith N.P",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADandeli_River_Rafting_-_panoramio.jpg"
+      }
+    ],
+    "monsoonCaution": false,
+    "verified": true,
+    "searchAliases": [
+      "dandeli rafting",
+      "dandeli",
+      "ganeshgudi"
+    ]
+  },
+  {
+    "id": "devimane-ghat",
+    "slug": "devimane-ghat",
+    "name": "Devimane Ghat",
+    "kannadaName": "ದೇವಿಮನೆ ಘಟ್ಟ",
+    "taluk": "Kumta",
+    "category": [
+      "nature",
+      "temples"
+    ],
+    "shortDesc": "Lush Western Ghats mountain pass connecting Kumta coast to Sirsi plateau.",
+    "longDesc": "Winding through hairpin bends draped in mist and shola forests, Devimane Ghat bridges the coastal lowlands of Kumta with the Malnad plateau of Sirsi along NH-766E. Midway up the pass stands the peaceful hilltop Devi temple viewpoint overlooking deep rolling Sahyadri valleys, flanked by forest streams and lush bends.",
+    "bestSeason": "August to February",
+    "seasonTags": [
+      "post-monsoon",
+      "monsoon",
+      "winter"
+    ],
+    "entryFee": "Free",
+    "feeType": "free",
+    "timings": "Open 24 hours (daytime driving strongly advised)",
+    "howToReach": "Along NH-766E (Kumta–Sirsi highway), roughly 32 km east of Kumta and 28 km west of Sirsi.",
+    "nearby": [
+      "yana-rocks",
+      "vibhooti-falls",
+      "bhimana-gudda",
+      "sirsi-marikamba-temple"
+    ],
+    "tips": [
+      "Drive cautiously on foggy bends and pull over only at wide safe laybys.",
+      "Look for Malabar giant squirrels in canopy trees near roadside stops."
+    ],
+    "lat": 14.51867,
+    "lng": 74.57318,
+    "mapsQuery": "Devimane Ghat, Kumta, Uttara Kannada",
+    "photo": "./images/devimane-ghat.jpg",
+    "photoWidth": 1024,
+    "photoHeight": 484,
+    "photoAlt": "Devimane Ghat temple terrace overlooking cascading emerald ridges and sunset clouds between Kumta and Sirsi",
+    "photoCredit": {
+      "photographer": "Shrinivas Hegde",
+      "license": "User contribution",
+      "sourceUrl": ""
+    },
+    "gallery": [
+      {
+        "src": "./images/devimane-ghat.jpg",
+        "webp": "./images/devimane-ghat.webp",
+        "src800": "./images/devimane-ghat-800.jpg",
+        "webp800": "./images/devimane-ghat-800.webp",
+        "width": 1024,
+        "height": 484,
+        "alt": "Devimane Ghat temple terrace overlooking cascading emerald ridges and sunset clouds between Kumta and Sirsi",
+        "photographer": "Shrinivas Hegde",
+        "license": "User contribution",
+        "sourceUrl": "",
+        "position": "center 48%"
+      },
+      {
+        "src": "./images/devimane-ghat-2.jpg",
+        "webp": "./images/devimane-ghat-2.webp",
+        "src800": "./images/devimane-ghat-2-800.jpg",
+        "webp800": "./images/devimane-ghat-2-800.webp",
+        "width": 1040,
+        "height": 708,
+        "alt": "Forested mountain curves of Devimane Ghat between Kumta and Sirsi",
+        "photographer": "Dh4445666",
+        "license": "CC BY 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADevimane_Ghat_during_Winter.jpg"
+      },
+      {
+        "src": "./images/devimane-ghat-3.jpg",
+        "webp": "./images/devimane-ghat-3.webp",
+        "src800": "./images/devimane-ghat-3-800.jpg",
+        "webp800": "./images/devimane-ghat-3-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Devimane Ghat view 2",
+        "photographer": "Dh4445666",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ADevimane_Ghat_View_point.jpg"
+      }
+    ],
+    "monsoonCaution": false,
+    "verified": true,
+    "photoPosition": "center 48%"
+  },
+  {
+    "id": "bhimana-gudda",
+    "slug": "bhimana-gudda",
+    "name": "Bhimana Gudda",
+    "kannadaName": "ಭೀಮನ ಗುಡ್ಡ",
+    "taluk": "Siddapur",
+    "category": [
+      "nature"
+    ],
+    "searchAliases": [
+      "Bheemana Gudda",
+      "Bheeman Gudda",
+      "Bheemana Eri Gudda",
+      "Bheemanavare Gudda",
+      "Nilkund",
+      "Heggarane",
+      "Sirsi"
+    ],
+    "shortDesc": "Panoramic ~636 m Western Ghats hilltop viewpoint near Nilkund overlooking the Aghanashini valley.",
+    "longDesc": "Also known as Bheemana Gudda, Bheemana Eri Gudda, and Bheemanavare Gudda, this windswept ridge near rainfall-rich Nilkund looks across dozens of layered Sahyadri hill folds and the serpentine Aghanashini River below. Linked to Mahabharata folklore of Bhima and reached via a scenic track off the Heggarane–Unchalli route, it is cherished by trekkers for misty valleys and vivid sunsets.",
+    "bestSeason": "October to February",
+    "seasonTags": [
+      "winter",
+      "post-monsoon"
+    ],
+    "entryFee": "Free",
+    "feeType": "free",
+    "timings": "Open daily (daylight & sunset hours recommended; descend before dark)",
+    "howToReach": "Located near Nilkund (~30 km from Sirsi via Amminalli and Heggarane, or ~40 km from Siddapur); drive to the hillside parking track and walk ~1.5 km to the summit.",
+    "nearby": [
+      "unchalli-falls",
+      "devimane-ghat",
+      "burude-falls"
+    ],
+    "tips": [
+      "Carry drinking water and snacks—there are no shops or shelters on the ridge.",
+      "Wear grippy shoes as open grass slopes and red soil paths get slippery in mist.",
+      "Start descending promptly after sunset before forest roads turn completely dark."
+    ],
+    "lat": 14.4622,
+    "lng": 74.6872,
+    "mapsQuery": "Bheemana Gudda, Nilkund, Siddapur, Uttara Kannada",
+    "photo": "./images/bhimana-gudda.jpg",
+    "photoWidth": 765,
+    "photoHeight": 1020,
+    "photoAlt": "Panoramic hilltop view from Bhimana Gudda overlooking forested Sahyadri ridges and the winding Aghanashini River valley",
+    "photoPosition": "center 72%",
+    "photoCredit": {
+      "photographer": "Shrinivas Hegde",
+      "license": "User contribution",
+      "sourceUrl": ""
+    },
+    "gallery": [
+      {
+        "src": "./images/bhimana-gudda.jpg",
+        "webp": "./images/bhimana-gudda.webp",
+        "src800": "./images/bhimana-gudda-800.jpg",
+        "webp800": "./images/bhimana-gudda-800.webp",
+        "width": 765,
+        "height": 1020,
+        "alt": "Panoramic hilltop view from Bhimana Gudda overlooking forested Sahyadri ridges and the winding Aghanashini River valley",
+        "photographer": "Shrinivas Hegde",
+        "license": "User contribution",
+        "sourceUrl": "",
+        "position": "center 72%"
+      },
+      {
+        "src": "./images/bhimana-gudda-2.jpg",
+        "webp": "./images/bhimana-gudda-2.webp",
+        "src800": "./images/bhimana-gudda-2-800.jpg",
+        "webp800": "./images/bhimana-gudda-2-800.webp",
+        "width": 1600,
+        "height": 1067,
+        "alt": "Sunset horizon glowing over the Aghanashini valley ridges viewed from Bheemana Gudda",
+        "photographer": "SachinRM",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3ABheeman_Gudda.jpg"
+      }
+    ],
+    "monsoonCaution": false,
+    "verified": false
+  },
+  {
+    "id": "mundgod-tibetan-settlement",
+    "slug": "mundgod-tibetan-settlement",
+    "name": "Mundgod Tibetan Settlement",
+    "kannadaName": "ಮುಂಡಗೋಡ ಟಿಬೆಟಿಯನ್ ವಸಾಹತು",
+    "taluk": "Mundgod",
+    "category": [
+      "heritage",
+      "temples"
+    ],
+    "shortDesc": "Peaceful Doeguling monastic settlement home to Drepung & Gaden Tibetan monasteries.",
+    "longDesc": "Established in 1966 in the rolling eastern plains of Mundgod, Doeguling Tibetan Settlement preserves vibrant Himalayan Buddhist heritage through colourful prayer-flag courtyards, the grand Drepung Loseling and Gaden Jangtse monasteries, and serene debating halls.",
+    "bestSeason": "October to March",
+    "seasonTags": [
+      "all-year",
+      "winter"
+    ],
+    "entryFee": "Free",
+    "feeType": "free",
+    "timings": "Check locally (monastery courtyards typically open during daytime)",
+    "howToReach": "About 5 km from Mundgod town and 45 km south of Hubballi along the Hubballi–Sirsi corridor.",
+    "nearby": [
+      "banavasi-madhukeshwara-temple",
+      "sirsi-marikamba-temple",
+      "magod-falls"
+    ],
+    "tips": [
+      "Dress modestly and ask permission before photographing monks inside prayer halls.",
+      "Sample handmade momos and thukpa at small settlement eateries."
+    ],
+    "lat": 14.9617,
+    "lng": 75.0086,
+    "mapsQuery": "Doeguling Tibetan Settlement Mundgod, Mundgod, Uttara Kannada",
+    "photo": "./images/mundgod-tibetan-settlement.jpg",
+    "photoWidth": 1600,
+    "photoHeight": 1200,
+    "photoAlt": "Golden monastery rooftops and prayer wheels in Mundgod Tibetan Settlement",
+    "photoCredit": {
+      "photographer": "Ktoya",
+      "license": "CC BY-SA 3.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKtoya%2C_Norbu_Ri_in_Village_4_of_Mundgod_Tibetan_Settlement_75.jpg"
+    },
+    "gallery": [
+      {
+        "src": "./images/mundgod-tibetan-settlement.jpg",
+        "webp": "./images/mundgod-tibetan-settlement.webp",
+        "src800": "./images/mundgod-tibetan-settlement-800.jpg",
+        "webp800": "./images/mundgod-tibetan-settlement-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Golden monastery rooftops and prayer wheels in Mundgod Tibetan Settlement",
+        "photographer": "Ktoya",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKtoya%2C_Norbu_Ri_in_Village_4_of_Mundgod_Tibetan_Settlement_75.jpg"
+      },
+      {
+        "src": "./images/mundgod-tibetan-settlement-2.jpg",
+        "webp": "./images/mundgod-tibetan-settlement-2.webp",
+        "src800": "./images/mundgod-tibetan-settlement-2-800.jpg",
+        "webp800": "./images/mundgod-tibetan-settlement-2-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Mundgod Tibetan Settlement view 2",
+        "photographer": "Ktoya",
+        "license": "CC BY-SA 3.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKtoya%2C_Doeguling_Tibetan_Settlement%2C_Mundgod_15.jpg"
+      }
+    ],
+    "monsoonCaution": false,
+    "verified": false
+  },
+  {
+    "id": "honnavar-backwaters",
+    "slug": "honnavar-backwaters",
+    "name": "Honnavar Backwaters & Mangrove Boardwalk",
+    "kannadaName": "ಹೊನ್ನಾವರ ಹಿನ್ನೀರು ಮತ್ತು ಮ್ಯಾಂಗ್ರೋವ್ ವಾಕ್",
+    "taluk": "Honnavar",
+    "category": [
+      "nature"
+    ],
+    "shortDesc": "Sharavathi estuary islands, wooden mangrove boardwalk, and sunset boat cruises.",
+    "longDesc": "Where the Sharavathi River widens into emerald islands before meeting the Arabian Sea at Honnavar, visitors can stroll the elevated Kandla Mangrove Boardwalk at Sharavathi estuary or take peaceful backwater boat rides past coconut-lined river islets.",
+    "bestSeason": "October to May",
+    "seasonTags": [
+      "winter",
+      "summer",
+      "post-monsoon"
+    ],
+    "entryFee": "Check locally (nominal boardwalk / boat ticket)",
+    "feeType": "paid",
+    "timings": "Check locally (typically morning to 6:00 PM)",
+    "howToReach": "Just north/south of the Sharavathi bridge along NH-66 in Honnavar (walkway near Kasarkod / Eco-beach approach and jetty near town).",
+    "nearby": [
+      "kasarkod-beach",
+      "apsarakonda-falls",
+      "idagunji-mahaganapati-temple"
+    ],
+    "tips": [
+      "Late afternoon light along the mangrove boardwalk creates memorable photography.",
+      "Confirm official boat operators and lifejacket availability before boarding."
+    ],
+    "lat": 14.2738,
+    "lng": 74.4422,
+    "mapsQuery": "Sharavathi Backwaters Honnavar, Honnavar, Uttara Kannada",
+    "photo": "./images/honnavar-backwaters.jpg",
+    "photoWidth": 1600,
+    "photoHeight": 900,
+    "photoAlt": "Lush mangrove boardwalk and calm Sharavathi backwaters in Honnavar",
+    "photoCredit": {
+      "photographer": "Sourabh.biswas003",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APXL_20260104_074653483.MP_Sharavathi_Kandla_Mangrove_Boardwalk_Honnavar%2C_Kasarkoda%2C_Karnataka_581342_01.jpg"
+    },
+    "gallery": [
+      {
+        "src": "./images/honnavar-backwaters.jpg",
+        "webp": "./images/honnavar-backwaters.webp",
+        "src800": "./images/honnavar-backwaters-800.jpg",
+        "webp800": "./images/honnavar-backwaters-800.webp",
+        "width": 1600,
+        "height": 900,
+        "alt": "Lush mangrove boardwalk and calm Sharavathi backwaters in Honnavar",
+        "photographer": "Sourabh.biswas003",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APXL_20260104_074653483.MP_Sharavathi_Kandla_Mangrove_Boardwalk_Honnavar%2C_Kasarkoda%2C_Karnataka_581342_01.jpg"
+      },
+      {
+        "src": "./images/honnavar-backwaters-2.jpg",
+        "webp": "./images/honnavar-backwaters-2.webp",
+        "src800": "./images/honnavar-backwaters-2-800.jpg",
+        "webp800": "./images/honnavar-backwaters-2-800.webp",
+        "width": 1360,
+        "height": 765,
+        "alt": "Honnavar Backwaters & Mangrove Boardwalk view 2",
+        "photographer": "Sourabh.biswas003",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APXL_20260104_074653483.MP_Sharavathi_Kandla_Mangrove_Boardwalk_Honnavar%2C_Kasarkoda%2C_Karnataka_581342_11.jpg"
+      },
+      {
+        "src": "./images/honnavar-backwaters-3.jpg",
+        "webp": "./images/honnavar-backwaters-3.webp",
+        "src800": "./images/honnavar-backwaters-3-800.jpg",
+        "webp800": "./images/honnavar-backwaters-3-800.webp",
+        "width": 1156,
+        "height": 650,
+        "alt": "Honnavar Backwaters & Mangrove Boardwalk view 3",
+        "photographer": "Sourabh.biswas003",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APXL_20260104_074653483.MP_Sharavathi_Kandla_Mangrove_Boardwalk_Honnavar%2C_Kasarkoda%2C_Karnataka_581342_12.jpg"
+      }
+    ],
+    "monsoonCaution": false,
+    "verified": false
+  },
+  {
+    "id": "nirvana-beach",
+    "slug": "nirvana-beach",
+    "name": "Nirvana Beach",
+    "kannadaName": "ನಿರ್ವಾಣ ಬೀಚ್",
+    "taluk": "Kumta",
+    "category": [
+      "beaches",
+      "nature"
+    ],
+    "quiet": true,
+    "crowdLevel": "Low",
+    "shortDesc": "Expansive, uncrowded Kumta golden shoreline backed by casuarinas, famed for quiet sunsets.",
+    "longDesc": "Stretching wide between Kagal and Kumta town away from Gokarna's crowded boardwalks, Nirvana Beach lives up to its name with miles of empty golden sand and a dense casuarina belt. On calm post-monsoon moonless nights, gentle surf occasionally displays natural bioluminescence.",
+    "bestSeason": "October to February",
+    "seasonTags": [
+      "winter",
+      "post-monsoon"
+    ],
+    "entryFee": "Free",
+    "feeType": "free",
+    "timings": "Open daily",
+    "howToReach": "About 7 km northwest of Kumta town toward Kagal; accessible by local auto or private bike/car.",
+    "nearby": [
+      "aghanashini-beach",
+      "kumta-beach"
+    ],
+    "tips": [
+      "Bring drinking water and a flashlight if staying for sunset or stargazing—there are no commercial shacks.",
+      "Avoid swimming deep offshore as lifeguards are not stationed along this quiet stretch."
+    ],
+    "searchAliases": [
+      "quiet beach kumta",
+      "silent beach",
+      "bioluminescence beach kumta",
+      "less crowded beach"
+    ],
+    "lat": 14.482,
+    "lng": 74.382,
+    "mapsQuery": "Nirvana Beach, Kumta, Uttara Kannada",
+    "photo": "./images/nirvana-beach.jpg",
+    "photoWidth": 1600,
+    "photoHeight": 900,
+    "photoAlt": "Wide golden sand and tranquil Arabian Sea surf at Nirvana Beach, Kumta",
+    "photoCredit": {
+      "photographer": "Sourabh.biswas003",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APXL_20260104_015230867.MP_People_at_Nirvana_Beach_Karnataka_01.jpg"
+    },
+    "gallery": [
+      {
+        "src": "./images/nirvana-beach.jpg",
+        "webp": "./images/nirvana-beach.webp",
+        "src800": "./images/nirvana-beach-800.jpg",
+        "webp800": "./images/nirvana-beach-800.webp",
+        "width": 1600,
+        "height": 900,
+        "alt": "Wide golden sand and tranquil Arabian Sea surf at Nirvana Beach, Kumta",
+        "photographer": "Sourabh.biswas003",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APXL_20260104_015230867.MP_People_at_Nirvana_Beach_Karnataka_01.jpg"
+      },
+      {
+        "src": "./images/nirvana-beach-2.jpg",
+        "webp": "./images/nirvana-beach-2.webp",
+        "src800": "./images/nirvana-beach-2-800.jpg",
+        "webp800": "./images/nirvana-beach-2-800.webp",
+        "width": 1600,
+        "height": 900,
+        "alt": "Nirvana Beach view 2",
+        "photographer": "Sourabh.biswas003",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APXL_20260104_015230867.MP_People_at_Nirvana_Beach_Karnataka_02.jpg"
+      },
+      {
+        "src": "./images/nirvana-beach-3.jpg",
+        "webp": "./images/nirvana-beach-3.webp",
+        "src800": "./images/nirvana-beach-3-800.jpg",
+        "webp800": "./images/nirvana-beach-3-800.webp",
+        "width": 1600,
+        "height": 900,
+        "alt": "Nirvana Beach view 3",
+        "photographer": "Sourabh.biswas003",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APXL_20260104_015230867.MP_People_at_Nirvana_Beach_Karnataka_04.jpg"
+      }
+    ],
+    "monsoonCaution": true,
+    "verified": false
+  },
+  {
+    "id": "baada-beach",
+    "slug": "baada-beach",
+    "name": "Baada Beach",
+    "kannadaName": "ಬಾಡಾ ಬೀಚ್",
+    "taluk": "Kumta",
+    "category": [
+      "beaches"
+    ],
+    "quiet": true,
+    "crowdLevel": "Low",
+    "shortDesc": "Secluded Kumta coastal pocket tucked between wooded hills and quiet laterite cliffs.",
+    "longDesc": "Just north of Kumta's main Vannalli shoreline, Baada Beach sits tucked away beneath green coastal hills with almost no commercial footprint. Narrow village paths and cliff trails open onto clean sand where only occasional fishermen pass by.",
+    "bestSeason": "October to March",
+    "seasonTags": [
+      "winter",
+      "post-monsoon"
+    ],
+    "entryFee": "Free",
+    "feeType": "free",
+    "timings": "Open daily",
+    "howToReach": "Around 5 km west of Kumta town via Baada village road.",
+    "nearby": [
+      "kumta-beach",
+      "nirvana-beach"
+    ],
+    "tips": [
+      "Ideal for quiet morning walks and reading by the waves.",
+      "Return to main village roads before dark as coastal paths are unlit."
+    ],
+    "searchAliases": [
+      "bada beach kumta",
+      "quiet beach kumta",
+      "less crowded beach"
+    ],
+    "lat": 14.436,
+    "lng": 74.3895,
+    "mapsQuery": "Baada Beach, Kumta, Uttara Kannada",
+    "photo": "./images/baada-beach.jpg",
+    "photoWidth": 1600,
+    "photoHeight": 1200,
+    "photoAlt": "Quiet sunlit sandy shoreline and gentle waves along the Kumta and Baada coast",
+    "photoCredit": {
+      "photographer": "Kamat~commonswiki",
+      "license": "Public domain",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKumta-beach1.JPG"
+    },
+    "gallery": [
+      {
+        "src": "./images/baada-beach.jpg",
+        "webp": "./images/baada-beach.webp",
+        "src800": "./images/baada-beach-800.jpg",
+        "webp800": "./images/baada-beach-800.webp",
+        "width": 1600,
+        "height": 1200,
+        "alt": "Quiet sunlit sandy shoreline and gentle waves along the Kumta and Baada coast",
+        "photographer": "Kamat~commonswiki",
+        "license": "Public domain",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKumta-beach1.JPG"
+      }
+    ],
+    "monsoonCaution": true,
+    "verified": false
+  },
+  {
+    "id": "aghanashini-beach",
+    "slug": "aghanashini-beach",
+    "name": "Aghanashini Beach & Estuary",
+    "kannadaName": "ಅಘನಾಶಿನಿ ಬೀಚ್ ಮತ್ತು ಅಳಿವೆ",
+    "taluk": "Kumta",
+    "category": [
+      "beaches",
+      "nature"
+    ],
+    "quiet": true,
+    "crowdLevel": "Low",
+    "shortDesc": "Untouched river-meets-sea shoreline, ferry crossing, and mangrove coast near Kumta.",
+    "longDesc": "Where the wild Aghanashini River flows into the Arabian Sea without upstream dams, tranquil estuaries, mudflats, and untouched stretches like Kadle Beach offer deep silence. Traditional wooden ferries cross between Aghanashini and Tadadi amidst rich shorebird habitat.",
+    "bestSeason": "October to March",
+    "seasonTags": [
+      "winter",
+      "post-monsoon"
+    ],
+    "entryFee": "Free shoreline (small local ferry fare if crossing)",
+    "feeType": "free",
+    "timings": "Daylight hours",
+    "howToReach": "About 10 km west of Kumta along the Aghanashini village road leading to the estuary jetty.",
+    "nearby": [
+      "tadadi",
+      "nirvana-beach"
+    ],
+    "tips": [
+      "Bring binoculars for herons, kingfishers, and coastal waders along the mudflats.",
+      "Check local ferry departure hours if combining with Tadadi or Gokarna."
+    ],
+    "searchAliases": [
+      "kadle beach",
+      "aghanashini ferry",
+      "quiet beach kumta",
+      "estuary"
+    ],
+    "lat": 14.513,
+    "lng": 74.378,
+    "mapsQuery": "Aghanashini Beach, Kumta, Uttara Kannada",
+    "photo": "./images/aghanashini-beach.jpg",
+    "photoWidth": 1600,
+    "photoHeight": 900,
+    "photoAlt": "Calm waters and mangrove edges where the Aghanashini River meets the Arabian Sea",
+    "photoCredit": {
+      "photographer": "Imsnap11",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAghanashini_river.jpg"
+    },
+    "gallery": [
+      {
+        "src": "./images/aghanashini-beach.jpg",
+        "webp": "./images/aghanashini-beach.webp",
+        "src800": "./images/aghanashini-beach-800.jpg",
+        "webp800": "./images/aghanashini-beach-800.webp",
+        "width": 1600,
+        "height": 900,
+        "alt": "Calm waters and mangrove edges where the Aghanashini River meets the Arabian Sea",
+        "photographer": "Imsnap11",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAghanashini_river.jpg"
+      },
+      {
+        "src": "./images/aghanashini-beach-2.jpg",
+        "webp": "./images/aghanashini-beach-2.webp",
+        "src800": "./images/aghanashini-beach-2-800.jpg",
+        "webp800": "./images/aghanashini-beach-2-800.webp",
+        "width": 978,
+        "height": 654,
+        "alt": "Aghanashini Beach & Estuary view 2",
+        "photographer": "Hegdekumta",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AAghanashini_river%2C_Hegde.jpg"
+      },
+      {
+        "src": "./images/aghanashini-beach-3.jpg",
+        "webp": "./images/aghanashini-beach-3.webp",
+        "src800": "./images/aghanashini-beach-3-800.jpg",
+        "webp800": "./images/aghanashini-beach-3-800.webp",
+        "width": 1600,
+        "height": 900,
+        "alt": "Aghanashini Beach & Estuary view 3",
+        "photographer": "Sourabh.biswas003",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3APXL_20260103_044311250.MP_River_Crossing_at_Aghanashini_Jetty_Aghnashini_Rd%2C_Aghanashini%2C_Karnataka_581326_02.jpg"
+      }
+    ],
+    "monsoonCaution": true,
+    "verified": false
+  },
+  {
+    "id": "ottinene-beach",
+    "slug": "ottinene-beach",
+    "name": "Ottinene Beach & Sunset Point",
+    "kannadaName": "ಒತ್ತಿನೆಣೆ ಬೀಚ್ ಮತ್ತು ಸನ್‌ಸೆಟ್ ಪಾಯಿಂಟ್",
+    "taluk": "Byndoor (Udupi Border)",
+    "category": [
+      "beaches",
+      "nature"
+    ],
+    "quiet": true,
+    "crowdLevel": "Low",
+    "shortDesc": "Peaceful forested cliffside (Kshitija Nesara Dhama) above quiet sands just south of Bhatkal.",
+    "longDesc": "Just across the southern Uttara Kannada border in Byndoor, Ottinene rises above the confluence of the Sumanavathi (Byndoor) River and Arabian Sea. Shaded woodland trails at Kshitija Nesara Dhama wind down to quiet stretches of sand with sweeping sunset panoramas.",
+    "bestSeason": "October to February",
+    "seasonTags": [
+      "winter",
+      "post-monsoon"
+    ],
+    "entryFee": "Check locally",
+    "feeType": "check",
+    "timings": "Check locally (daylight hours through sunset)",
+    "howToReach": "Roughly 25 km south of Bhatkal along NH-66 near Byndoor / Paduvari.",
+    "nearby": [
+      "someshwara-beach-byndoor",
+      "murudeshwar-beach"
+    ],
+    "tips": [
+      "Stay on the ridge viewpoint at Kshitija Nesara Dhama for unobstructed golden-hour views.",
+      "Combine effortlessly with adjacent Someshwara Beach down the headland."
+    ],
+    "searchAliases": [
+      "kshitija nesara dhama",
+      "byndoor beach",
+      "quiet beach byndoor",
+      "silent beach"
+    ],
+    "lat": 13.8548,
+    "lng": 74.6145,
+    "mapsQuery": "Ottinene Beach Kshitija Nesara Dhama, Byndoor, Karnataka",
+    "photo": "./images/ottinene-beach.jpg",
+    "photoWidth": 1080,
+    "photoHeight": 810,
+    "photoAlt": "Elevated coastal vista over Ottinene river mouth and Arabian Sea at Byndoor",
+    "photoCredit": {
+      "photographer": "Stanyserra",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKshitija_Nesara_Dhama%2C_Byndoor.jpg"
+    },
+    "gallery": [
+      {
+        "src": "./images/ottinene-beach.jpg",
+        "webp": "./images/ottinene-beach.webp",
+        "src800": "./images/ottinene-beach-800.jpg",
+        "webp800": "./images/ottinene-beach-800.webp",
+        "width": 1080,
+        "height": 810,
+        "alt": "Elevated coastal vista over Ottinene river mouth and Arabian Sea at Byndoor",
+        "photographer": "Stanyserra",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AKshitija_Nesara_Dhama%2C_Byndoor.jpg"
+      }
+    ],
+    "monsoonCaution": true,
+    "verified": false
+  },
+  {
+    "id": "someshwara-beach-byndoor",
+    "slug": "someshwara-beach-byndoor",
+    "name": "Someshwara Beach, Paduvari",
+    "kannadaName": "ಸೋಮೇಶ್ವರ ಬೀಚ್, ಪಡುವರಿ (ಬೈಂದೂರು)",
+    "taluk": "Byndoor (Udupi Border)",
+    "category": [
+      "beaches",
+      "temples"
+    ],
+    "quiet": true,
+    "crowdLevel": "Low",
+    "shortDesc": "Uncrowded river-estuary golden beach beside an ancient shore Shiva temple in Byndoor.",
+    "longDesc": "Tucked below the Ottinene headland at Paduvari just south of Uttara Kannada's Bhatkal border, Someshwara Beach pairs calm shallow waters at the Byndoor river mouth with the tranquil 15th-century Sri Someshwara shrine and stepped temple tank right beside the sea.",
+    "bestSeason": "October to March",
+    "seasonTags": [
+      "winter",
+      "post-monsoon"
+    ],
+    "entryFee": "Free",
+    "feeType": "free",
+    "timings": "Open daily",
+    "howToReach": "About 4 km west of Byndoor town / NH-66 via Paduvari road (~24 km south of Bhatkal).",
+    "nearby": [
+      "ottinene-beach",
+      "murudeshwar-beach"
+    ],
+    "tips": [
+      "Much quieter than Gokarna or Malpe—ideal for peaceful family sunset walks.",
+      "Visit the seaside Someshwara Temple courtyard before sunset."
+    ],
+    "searchAliases": [
+      "paduvari beach",
+      "byndoor beach",
+      "quiet beach byndoor",
+      "less crowded beach"
+    ],
+    "lat": 13.8602,
+    "lng": 74.6122,
+    "mapsQuery": "Someshwara Beach Paduvari, Byndoor, Karnataka",
+    "photo": "./images/someshwara-beach-byndoor.jpg",
+    "photoWidth": 675,
+    "photoHeight": 433,
+    "photoAlt": "Golden sunset over tranquil Arabian Sea waves at Someshwara Beach in Byndoor",
+    "photoCredit": {
+      "photographer": "Stanyserra",
+      "license": "CC BY-SA 4.0",
+      "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AByndoor_Beach.png"
+    },
+    "gallery": [
+      {
+        "src": "./images/someshwara-beach-byndoor.jpg",
+        "webp": "./images/someshwara-beach-byndoor.webp",
+        "src800": "./images/someshwara-beach-byndoor-800.jpg",
+        "webp800": "./images/someshwara-beach-byndoor-800.webp",
+        "width": 675,
+        "height": 433,
+        "alt": "Golden sunset over tranquil Arabian Sea waves at Someshwara Beach in Byndoor",
+        "photographer": "Stanyserra",
+        "license": "CC BY-SA 4.0",
+        "sourceUrl": "https://commons.wikimedia.org/wiki/File%3AByndoor_Beach.png"
+      }
+    ],
+    "monsoonCaution": true,
+    "verified": false
+  }
+]

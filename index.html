@@ -1,0 +1,702 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Uttara Kannada Darshan — Where the Western Ghats Meet the Arabian Sea</title>
+  <meta
+    name="description"
+    content="Explore 45 destinations across Uttara Kannada and neighboring coastal beaches: Gokarna, quiet Kumta and Byndoor beaches, Sirsi waterfalls, Sonda Swarnavalli Matha, Bhimana Gudda, Yana Caves, Banavasi, and Dandeli."
+  />
+  <!-- Replace https://uttarakannadadarshan.in with your final .in domain -->
+  <link rel="canonical" href="https://uttarakannadadarshan.in/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Uttara Kannada Darshan" />
+  <meta property="og:title" content="Uttara Kannada Darshan — Coastal &amp; Western Ghats Travel Guide" />
+  <meta
+    property="og:description"
+    content="Bilingual English &amp; Kannada field guide to 45 beaches, waterfalls, temples, forts, and forests across Uttara Kannada, with interactive map and trip routes."
+  />
+  <meta property="og:url" content="https://uttarakannadadarshan.in/" />
+  <meta property="og:image" content="https://uttarakannadadarshan.in/images/hero-poster.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Uttara Kannada Darshan — Travel Guide" />
+  <meta
+    name="twitter:description"
+    content="Explore Gokarna, Karwar, Murudeshwar, Sirsi waterfalls, Yana Rocks, and Dandeli with offline support."
+  />
+  <meta name="twitter:image" content="https://uttarakannadadarshan.in/images/hero-poster.jpg" />
+  <meta name="theme-color" content="#14452F" />
+  <link rel="manifest" href="./manifest.json" />
+  <link rel="icon" href="./images/favicon.svg" type="image/svg+xml" />
+  <link rel="apple-touch-icon" href="./images/icon-192.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500&family=Noto+Sans+Kannada:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+    crossorigin=""
+  />
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.css"
+    crossorigin=""
+  />
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet.markercluster@1.5.3/dist/MarkerCluster.Default.css"
+    crossorigin=""
+  />
+  <link rel="stylesheet" href="./css/style.css" />
+</head>
+<body>
+  <a class="skip-link" href="#explore">Skip to destinations</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Uttara Kannada Darshan Home">
+        <span class="brand-mark" aria-hidden="true">UK</span>
+        <span class="brand-text">
+          <strong class="brand-title">Uttara Kannada Darshan</strong>
+          <small class="brand-sub">ಉತ್ತರ ಕನ್ನಡ ದರ್ಶನ</small>
+        </span>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#explore" class="nav-link" data-i18n="nav.explore">Explore</a>
+        <a href="#map" class="nav-link" data-i18n="nav.map">Map</a>
+        <a href="#plan" class="nav-link" data-i18n="nav.plan">Plan</a>
+        <a href="#saved" class="nav-link" data-i18n="nav.saved">Saved</a>
+        <a href="#contact" class="nav-link" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          id="btn-lang"
+          class="icon-pill lang-pill"
+          aria-label="Switch language between Kannada and English"
+          aria-pressed="false"
+        >
+          <span class="lang-kn">ಕನ್ನಡ</span>
+          <span class="lang-sep" aria-hidden="true">|</span>
+          <span class="lang-en">EN</span>
+        </button>
+
+        <button
+          type="button"
+          id="btn-saved-jump"
+          class="icon-pill"
+          aria-label="Jump to saved places"
+          title="Saved wishlist"
+        >
+          <span class="heart-glyph" aria-hidden="true">♥</span>
+          <span id="wishlist-count">0</span>
+        </button>
+
+        <button
+          type="button"
+          id="btn-theme"
+          class="icon-pill"
+          aria-label="Toggle dark mode"
+          aria-pressed="false"
+        >
+          <span id="theme-icon" aria-hidden="true">☾</span>
+          <span class="pill-label" id="theme-label">Dark</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero: Western Ghats to Arabian Sea -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-backdrop" aria-hidden="true">
+        <picture class="hero-poster-picture">
+          <source type="image/webp" srcset="./images/hero-poster.webp" />
+          <img
+            src="./images/hero-poster.jpg"
+            alt=""
+            class="hero-poster-img"
+            width="1600"
+            height="900"
+            decoding="async"
+            fetchpriority="high"
+          />
+        </picture>
+        <video
+          id="hero-video"
+          class="hero-video"
+          muted
+          loop
+          playsinline
+          preload="metadata"
+          poster="./images/hero-poster.jpg"
+          aria-hidden="true"
+        ></video>
+        <div class="hero-scrim"></div>
+        <div class="hero-mist"></div>
+        <div class="hero-ridge"></div>
+        <div class="hero-wave"></div>
+      </div>
+
+      <div class="container hero-content">
+        <p class="hero-kicker" data-i18n="hero.kicker">TRAVEL JOURNAL · UTTARA KANNADA, KARNATAKA</p>
+        <h1 id="hero-title" class="hero-title" data-i18n="hero.title">
+          Where misty Sahyadri ghats descend into the Arabian Sea.
+        </h1>
+        <p class="hero-lead" data-i18n="hero.lead">
+          Curated field guide to crescent coves, roaring canyon waterfalls, laterite coastal forts, and ancient temple towns across Karnataka’s emerald coastline.
+        </p>
+
+        <div class="hero-cta-row">
+          <a href="#explore" class="btn btn-primary" data-i18n="hero.ctaExplore">Explore destinations</a>
+          <button type="button" id="hero-saved-btn" class="btn btn-ghost">
+            ♥ <span data-i18n="hero.ctaSaved">View wishlist</span> (<span id="hero-wishlist-count">0</span>)
+          </button>
+        </div>
+
+        <dl class="hero-stats" aria-label="District highlights">
+          <div>
+            <dt data-i18n="hero.statPlaces">Destinations</dt>
+            <dd id="stat-places-count">45</dd>
+          </div>
+          <div>
+            <dt data-i18n="hero.statGeo">Geography</dt>
+            <dd data-i18n="hero.statGeoVal">Western Ghats &amp; Coast</dd>
+          </div>
+          <div>
+            <dt data-i18n="hero.statWindow">Best window</dt>
+            <dd data-i18n="hero.statWindowVal">Oct – Mar</dd>
+          </div>
+        </dl>
+      </div>
+    </section>
+
+    <!-- Explore Section -->
+    <section id="explore" class="section explore-section" aria-labelledby="explore-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow" data-i18n="explore.eyebrow">FIELD ATLAS</p>
+            <h2 id="explore-heading" class="section-title" data-i18n="explore.title">Discover Uttara Kannada</h2>
+          </div>
+          <p class="section-meta" id="results-summary" aria-live="polite">
+            Loading destinations…
+          </p>
+        </div>
+
+        <!-- Search & Category Filter Controls -->
+        <div class="controls-bar" role="region" aria-label="Destination filters">
+          <div class="controls-top-row">
+            <div class="search-wrap">
+              <label for="search-input" class="sr-only">Search places, taluks, or descriptions</label>
+              <input
+                type="search"
+                id="search-input"
+                class="search-input"
+                placeholder="Search Yana Caves, Banavasi, Kumta, Byndoor, quiet beaches…"
+                data-i18n-placeholder="explore.searchPlaceholder"
+                autocomplete="off"
+              />
+            </div>
+
+            <div class="select-filters">
+              <label for="filter-taluk" class="sr-only">Filter by taluk</label>
+              <select id="filter-taluk" class="filter-select" aria-label="Filter by taluk">
+                <option value="all" data-i18n="explore.talukAll">All taluks</option>
+              </select>
+
+              <label for="filter-season" class="sr-only">Filter by best season</label>
+              <select id="filter-season" class="filter-select" aria-label="Filter by best season">
+                <option value="all" data-i18n="explore.seasonAll">All seasons</option>
+                <option value="winter" data-i18n="explore.seasonWinter">Winter (Oct–Feb)</option>
+                <option value="post-monsoon" data-i18n="explore.seasonPostMonsoon">Post-monsoon (Aug–Nov)</option>
+                <option value="monsoon" data-i18n="explore.seasonMonsoon">Monsoon (Jun–Sep)</option>
+                <option value="summer" data-i18n="explore.seasonSummer">Summer (Mar–May)</option>
+              </select>
+
+              <label for="filter-fee" class="sr-only">Filter by entry fee</label>
+              <select id="filter-fee" class="filter-select" aria-label="Filter by entry fee">
+                <option value="all" data-i18n="explore.feeAll">All entry types</option>
+                <option value="free" data-i18n="explore.feeFree">Free entry</option>
+                <option value="paid" data-i18n="explore.feePaid">Ticket / permit</option>
+                <option value="check" data-i18n="explore.feeCheck">Check locally</option>
+              </select>
+
+              <label for="sort-select" class="sr-only">Sort destinations</label>
+              <select id="sort-select" class="filter-select" aria-label="Sort destinations">
+                <option value="default" data-i18n="explore.sortLabel">Sort by</option>
+                <option value="name" data-i18n="explore.sortName">Name (A–Z)</option>
+                <option value="distance" data-i18n="explore.sortDistance">Distance (nearest)</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="chip-row" id="category-chips" role="group" aria-label="Filter by category">
+            <button type="button" class="chip active" data-category="all" aria-pressed="true" data-i18n="categories.all">All</button>
+            <button type="button" class="chip" data-category="beaches" aria-pressed="false" data-i18n="categories.beaches">Beaches</button>
+            <button type="button" class="chip chip-quiet" data-category="quiet" aria-pressed="false" data-i18n="categories.quiet">Quiet Beaches</button>
+            <button type="button" class="chip" data-category="waterfalls" aria-pressed="false" data-i18n="categories.waterfalls">Waterfalls</button>
+            <button type="button" class="chip" data-category="temples" aria-pressed="false" data-i18n="categories.temples">Temples</button>
+            <button type="button" class="chip" data-category="heritage" aria-pressed="false" data-i18n="categories.heritage">Heritage</button>
+            <button type="button" class="chip" data-category="nature" aria-pressed="false" data-i18n="categories.nature">Nature &amp; Ghats</button>
+            <button type="button" id="btn-near-me" class="chip chip-near">
+              <span aria-hidden="true">📍</span>
+              <span data-i18n="explore.nearMe">Near me</span>
+            </button>
+          </div>
+        </div>
+
+        <p id="geo-status" class="geo-status" role="status" aria-live="polite" hidden></p>
+
+        <!-- Friendly Error Banner -->
+        <div id="places-error" class="error-banner" role="alert" hidden>
+          <div>
+            <strong>Could not load destination data.</strong>
+            <p id="places-error-detail">
+              If you opened this file directly via <code>file://</code>, start a local static server (e.g. <code>npx serve</code>) so browser <code>fetch()</code> can read <code>./data/places.json</code>.
+            </p>
+          </div>
+          <button type="button" id="btn-retry-fetch" class="btn btn-primary">Retry</button>
+        </div>
+
+        <!-- Places Grid (starts with skeletons to avoid CLS) -->
+        <div id="places-grid" class="places-grid" aria-live="polite">
+          <article class="place-card skeleton-card" aria-hidden="true">
+            <div class="card-media skeleton-box"></div>
+            <div class="card-body">
+              <div class="skeleton-line short"></div>
+              <div class="skeleton-line title"></div>
+              <div class="skeleton-line"></div>
+              <div class="skeleton-line medium"></div>
+            </div>
+          </article>
+          <article class="place-card skeleton-card" aria-hidden="true">
+            <div class="card-media skeleton-box"></div>
+            <div class="card-body">
+              <div class="skeleton-line short"></div>
+              <div class="skeleton-line title"></div>
+              <div class="skeleton-line"></div>
+              <div class="skeleton-line medium"></div>
+            </div>
+          </article>
+          <article class="place-card skeleton-card" aria-hidden="true">
+            <div class="card-media skeleton-box"></div>
+            <div class="card-body">
+              <div class="skeleton-line short"></div>
+              <div class="skeleton-line title"></div>
+              <div class="skeleton-line"></div>
+              <div class="skeleton-line medium"></div>
+            </div>
+          </article>
+        </div>
+
+        <div id="empty-state" class="empty-state" hidden>
+          <h3 data-i18n="explore.emptyTitle">No places match your filter</h3>
+          <p data-i18n="explore.emptyDesc">Try clearing your search keyword or switching back to All categories.</p>
+          <button type="button" id="btn-reset-filters" class="btn btn-primary" data-i18n="explore.resetFilters">Reset filters</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive District Map Section -->
+    <section id="map" class="section map-section" aria-labelledby="map-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow" data-i18n="map.eyebrow">FULL DISTRICT MAP</p>
+            <h2 id="map-heading" class="section-title" data-i18n="map.title">Uttara Kannada Interactive Map</h2>
+            <p class="section-meta" data-i18n="map.subtitle">
+              Color-coded pins by category. Tap Near me to sort destinations from your location.
+            </p>
+          </div>
+          <button type="button" id="btn-map-near-me" class="btn btn-secondary">
+            <span aria-hidden="true">📍</span>
+            <span data-i18n="explore.nearMe">Near me</span>
+          </button>
+        </div>
+
+        <div class="chip-row map-chip-row" id="map-category-chips" role="group" aria-label="Filter map pins by category">
+          <button type="button" class="chip active" data-category="all" aria-pressed="true" data-i18n="categories.all">All</button>
+          <button type="button" class="chip" data-category="beaches" aria-pressed="false">
+            <span class="pin-dot pin-beaches" aria-hidden="true"></span>
+            <span data-i18n="categories.beaches">Beaches</span>
+          </button>
+          <button type="button" class="chip chip-quiet" data-category="quiet" aria-pressed="false">
+            <span class="pin-dot pin-beaches" aria-hidden="true"></span>
+            <span data-i18n="categories.quiet">Quiet Beaches</span>
+          </button>
+          <button type="button" class="chip" data-category="waterfalls" aria-pressed="false">
+            <span class="pin-dot pin-waterfalls" aria-hidden="true"></span>
+            <span data-i18n="categories.waterfalls">Waterfalls</span>
+          </button>
+          <button type="button" class="chip" data-category="temples" aria-pressed="false">
+            <span class="pin-dot pin-temples" aria-hidden="true"></span>
+            <span data-i18n="categories.temples">Temples</span>
+          </button>
+          <button type="button" class="chip" data-category="heritage" aria-pressed="false">
+            <span class="pin-dot pin-heritage" aria-hidden="true"></span>
+            <span data-i18n="categories.heritage">Heritage</span>
+          </button>
+          <button type="button" class="chip" data-category="nature" aria-pressed="false">
+            <span class="pin-dot pin-nature" aria-hidden="true"></span>
+            <span data-i18n="categories.nature">Nature &amp; Ghats</span>
+          </button>
+        </div>
+
+        <div id="district-map" class="district-map" role="region" aria-label="Interactive map of Uttara Kannada attractions"></div>
+      </div>
+    </section>
+
+    <!-- Plan Your Trip (Itineraries) Section -->
+    <section id="plan" class="section plan-section" aria-labelledby="plan-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow" data-i18n="plan.eyebrow">CURATED ROUTES</p>
+            <h2 id="plan-heading" class="section-title" data-i18n="plan.title">Plan Your Trip</h2>
+            <p class="section-meta" data-i18n="plan.subtitle">
+              Ready-made 2 to 5 day itineraries with travel time estimates and full Google Maps routes.
+            </p>
+          </div>
+        </div>
+
+        <div class="itinerary-tabs" id="itinerary-tabs" role="tablist" aria-label="Trip itineraries"></div>
+        <div id="itinerary-panel" class="itinerary-panel" role="tabpanel"></div>
+      </div>
+    </section>
+
+    <!-- Saved Wishlist Section -->
+    <section id="saved" class="section saved-section" aria-labelledby="saved-heading">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <p class="section-eyebrow" data-i18n="saved.eyebrow">YOUR SHORTLIST</p>
+            <h2 id="saved-heading" class="section-title" data-i18n="saved.title">Saved Places</h2>
+          </div>
+          <div class="saved-header-actions">
+            <button type="button" id="btn-share-saved" class="btn btn-secondary" hidden>
+              <span aria-hidden="true">↗</span>
+              <span data-i18n="saved.shareList">Share my list</span>
+            </button>
+            <button type="button" id="btn-clear-saved" class="btn btn-ghost" data-i18n="saved.clear" hidden>
+              Clear saved
+            </button>
+          </div>
+        </div>
+
+        <p id="saved-share-feedback" class="geo-status" role="status" aria-live="polite" hidden></p>
+        <div id="saved-grid" class="places-grid"></div>
+        <p id="saved-empty" class="saved-empty" data-i18n="saved.empty">
+          Tap the ♥ button on any destination card to save places to your Uttara Kannada wishlist.
+        </p>
+      </div>
+    </section>
+
+    <!-- Visual Reel (Lazy YouTube-Nocookie Embed) -->
+    <section id="film" class="section film-section" aria-labelledby="film-heading">
+      <div class="container film-grid">
+        <div>
+          <p class="section-eyebrow" data-i18n="film.eyebrow">VISUAL DISPATCH</p>
+          <h2 id="film-heading" class="section-title" data-i18n="film.title">Uttara Kannada on Film</h2>
+          <p class="film-lead" data-i18n="film.lead">
+            Long-form tourism reels are loaded on demand from YouTube’s privacy-enhanced domain (youtube-nocookie.com) so pages stay light on coastal and ghat networks.
+          </p>
+        </div>
+
+        <div
+          class="video-facade"
+          id="yt-facade"
+          data-video-id="YEDIijPh0lE"
+          data-video-title="Uttara Kannada — Karnataka Tourism Overview"
+        >
+          <picture>
+            <source type="image/webp" srcset="./images/mirjan-fort.webp" />
+            <img
+              src="./images/mirjan-fort.jpg"
+              alt="Mirjan Fort ramparts overlooking Uttara Kannada hills — click to play travel overview video"
+              loading="lazy"
+              decoding="async"
+              width="1600"
+              height="1200"
+            />
+          </picture>
+          <button type="button" id="btn-play-film" class="video-play-btn" aria-label="Load and play Uttara Kannada travel overview video">
+            <span class="play-triangle" aria-hidden="true">▶</span>
+            <span data-i18n="film.watchBtn">Watch overview film</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Suggestions Form (Netlify Forms) -->
+    <section id="contact" class="section contact-section" aria-labelledby="contact-heading">
+      <div class="container contact-grid">
+        <div>
+          <p class="section-eyebrow" data-i18n="contact.eyebrow">LOCAL TIPS &amp; INQUIRIES</p>
+          <h2 id="contact-heading" class="section-title" data-i18n="contact.title">
+            Ask a Local Guide or Suggest an Update
+          </h2>
+          <p class="film-lead" data-i18n="contact.lead">
+            Planning a monsoon trek, coastal loop, or spotted a changed entry timing? Drop a message below.
+          </p>
+        </div>
+
+        <form
+          id="contact-form"
+          class="contact-card"
+          name="contact"
+          method="POST"
+          data-netlify="true"
+          data-netlify-honeypot="bot-field"
+        >
+          <input type="hidden" name="form-name" value="contact" />
+          <input
+            type="hidden"
+            name="subject"
+            data-remove-prefix
+            value="[Uttara Kannada Darshan] New Contact Inquiry (%{submissionId})"
+          />
+          <p class="sr-only">
+            <label>
+              Do not fill this out if you are human:
+              <input name="bot-field" tabindex="-1" autocomplete="off" />
+            </label>
+          </p>
+
+          <div class="form-row">
+            <label for="contact-name" data-i18n="contact.nameLabel">Your Name</label>
+            <input
+              type="text"
+              id="contact-name"
+              name="name"
+              required
+              autocomplete="name"
+              class="form-input"
+            />
+          </div>
+
+          <div class="form-row">
+            <label for="contact-email" data-i18n="contact.emailLabel">Email Address</label>
+            <input
+              type="email"
+              id="contact-email"
+              name="email"
+              required
+              autocomplete="email"
+              class="form-input"
+            />
+          </div>
+
+          <div class="form-row">
+            <label for="contact-topic" data-i18n="contact.topicLabel">Topic</label>
+            <select id="contact-topic" name="topic" class="form-input">
+              <option value="trip" data-i18n="contact.topicTrip">Trip route advice</option>
+              <option value="place" data-i18n="contact.topicPlace">Suggest a new place</option>
+              <option value="fix" data-i18n="contact.topicFix">Correction / timing update</option>
+            </select>
+          </div>
+
+          <div class="form-row">
+            <label for="contact-message" data-i18n="contact.messageLabel">Message</label>
+            <textarea
+              id="contact-message"
+              name="message"
+              rows="4"
+              required
+              class="form-input"
+            ></textarea>
+          </div>
+
+          <button type="submit" id="contact-submit" class="btn btn-primary" data-i18n="contact.submit">
+            Send message
+          </button>
+
+          <div id="contact-success" class="form-success" role="status" aria-live="polite" hidden>
+            <strong data-i18n="contact.successTitle">Thank you! Your message has been sent.</strong>
+            <p data-i18n="contact.successBody">We received your inquiry and will reply soon.</p>
+          </div>
+
+          <p id="contact-error" class="form-error" role="alert" hidden></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Place Detail Modal -->
+  <div
+    id="place-modal"
+    class="modal-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    hidden
+  >
+    <div class="modal-dialog" tabindex="-1">
+      <button type="button" id="modal-close" class="modal-close" aria-label="Close place details">
+        ✕
+      </button>
+
+      <div id="modal-media" class="modal-media"></div>
+      <div id="modal-gallery-strip" class="modal-gallery-strip" hidden></div>
+
+      <div class="modal-body">
+        <div class="modal-top-meta">
+          <span id="modal-taluk" class="badge"></span>
+          <span id="modal-categories" class="modal-cat-list"></span>
+        </div>
+
+        <h2 id="modal-title" class="modal-title"></h2>
+        <p id="modal-kn-title" class="modal-kn-title"></p>
+
+        <!-- Live Open-Meteo Weather Strip (silent if unavailable) -->
+        <div id="modal-weather" class="weather-strip" hidden>
+          <span class="weather-label" data-i18n="modal.weatherTitle">Current Weather</span>
+          <span id="modal-weather-value" class="weather-value"></span>
+        </div>
+
+        <!-- Monsoon Caution Banner for Beaches & Waterfalls -->
+        <div id="modal-monsoon" class="monsoon-caution" hidden>
+          <strong data-i18n="modal.monsoonTitle">Monsoon Caution (June – September)</strong>
+          <p data-i18n="modal.monsoonText">
+            Heavy Sahyadri rainfall brings rough Arabian Sea swells, strong rip currents, slippery trails, and swollen river currents. Check local advisories before visiting.
+          </p>
+        </div>
+
+        <p id="modal-long-desc" class="modal-desc"></p>
+
+        <dl class="modal-facts">
+          <div>
+            <dt data-i18n="modal.bestSeason">Best season</dt>
+            <dd id="modal-season"></dd>
+          </div>
+          <div>
+            <dt data-i18n="modal.entryFee">Entry fee</dt>
+            <dd id="modal-fee"></dd>
+          </div>
+          <div>
+            <dt data-i18n="modal.timings">Timings</dt>
+            <dd id="modal-timings"></dd>
+          </div>
+          <div>
+            <dt data-i18n="modal.howToReach">How to reach</dt>
+            <dd id="modal-reach"></dd>
+          </div>
+        </dl>
+
+        <div id="modal-tips-wrap" class="modal-block">
+          <h3 data-i18n="modal.tips">Travel tips</h3>
+          <ul id="modal-tips" class="tips-list"></ul>
+        </div>
+
+        <div id="modal-nearby-wrap" class="modal-block" hidden>
+          <h3 data-i18n="modal.nearby">Nearby places</h3>
+          <div id="modal-nearby" class="nearby-chips"></div>
+        </div>
+
+        <div class="modal-actions">
+          <a
+            id="modal-gmaps-view"
+            class="btn btn-primary"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-i18n="modal.openGmaps"
+          >
+            Open in Google Maps
+          </a>
+          <a
+            id="modal-gmaps-dir"
+            class="btn btn-secondary"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-i18n="modal.directions"
+          >
+            Get Directions
+          </a>
+          <button type="button" id="modal-save-btn" class="btn btn-ghost">
+            ♥ Save
+          </button>
+          <button type="button" id="modal-share-btn" class="btn btn-ghost" data-i18n="modal.share">
+            Share
+          </button>
+          <a
+            id="modal-whatsapp-btn"
+            class="btn btn-ghost"
+            href="#"
+            target="_blank"
+            rel="noopener noreferrer"
+            data-i18n="modal.whatsapp"
+          >
+            WhatsApp
+          </a>
+          <button type="button" id="modal-copy-btn" class="btn btn-ghost" data-i18n="modal.copyLink">
+            Copy link
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Photo Lightbox Dialog -->
+  <div
+    id="lightbox"
+    class="lightbox-backdrop"
+    role="dialog"
+    aria-modal="true"
+    aria-label="Photo gallery viewer"
+    hidden
+  >
+    <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close lightbox">✕</button>
+    <button type="button" id="lightbox-prev" class="lightbox-nav prev" aria-label="Previous photo">‹</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption id="lightbox-caption" class="lightbox-caption"></figcaption>
+    </figure>
+    <button type="button" id="lightbox-next" class="lightbox-nav next" aria-label="Next photo">›</button>
+  </div>
+
+  <!-- Sticky Mobile Bottom Bar -->
+  <nav class="mobile-bottom-bar" aria-label="Mobile quick navigation">
+    <a href="#explore" class="mobile-tab">
+      <span aria-hidden="true">🧭</span>
+      <span data-i18n="mobileNav.explore">Explore</span>
+    </a>
+    <a href="#map" class="mobile-tab">
+      <span aria-hidden="true">🗺</span>
+      <span data-i18n="mobileNav.map">Map</span>
+    </a>
+    <a href="#plan" class="mobile-tab">
+      <span aria-hidden="true">📅</span>
+      <span data-i18n="mobileNav.plan">Plan</span>
+    </a>
+    <a href="#saved" class="mobile-tab">
+      <span aria-hidden="true">♥</span>
+      <span data-i18n="mobileNav.saved">Saved</span>
+    </a>
+  </nav>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Uttara Kannada Darshan</strong>
+        <p data-i18n="footer.tagline">Independent travel guide celebrating Karnataka’s Western Ghats &amp; Konkan coast.</p>
+      </div>
+      <p class="footer-note" data-i18n="footer.note">Verify local forest permits, ferry timings, and tide safety before travel.</p>
+    </div>
+    <div class="container footer-bottom">
+      <p class="footer-made-by" data-i18n="footer.madeBy">Made with love from Shrinivas Hegde</p>
+    </div>
+  </footer>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" crossorigin="" defer></script>
+  <script src="https://unpkg.com/leaflet.markercluster@1.5.3/dist/leaflet.markercluster.js" crossorigin="" defer></script>
+  <script src="./js/app.js" defer></script>
+</body>
+</html>

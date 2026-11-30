@@ -1,0 +1,10 @@
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Local preview / package folders
+.dist/
+node_modules/
+*.log
