@@ -133,20 +133,7 @@ Follow these steps once your site is deployed on Netlify so submissions are emai
 
 ---
 
-## 5. Connect Your Custom `.in` Domain
-
-1. In Netlify Dashboard, go to **Domain management → Add a domain** and enter your `.in` domain (for example, `uttarakannadadarshan.in`).
-2. Configure DNS records at your domain registrar:
-   - **Option A — Netlify DNS (Recommended):** Point your registrar's nameservers to the four Netlify DNS nameservers displayed in Netlify.
-   - **Option B — External DNS:**
-     - Apex (`@`) `A` record → `75.2.60.5`
-     - `www` `CNAME` record → `<your-site-name>.netlify.app`
-3. Wait for DNS propagation, then click **Verify DNS configuration** and **Provision certificate** under **HTTPS** for free Let's Encrypt SSL.
-4. Replace the placeholder `https://uttarakannadadarshan.in` URLs in `index.html` (canonical, Open Graph, Twitter cards), `js/app.js` (`baseDomain` for JSON-LD), `sitemap.xml`, and `robots.txt` with your live domain.
-
----
-
-## 6. Customization Guide
+## 5. Customization Guide
 
 ### Adding or Updating a Place
 
