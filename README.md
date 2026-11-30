@@ -80,23 +80,7 @@ Visit `http://localhost:3000` (for `npx serve`) or `http://localhost:8080`.
 
 ---
 
-## 2. Push to GitHub
-
-1. Create a new empty repository on [GitHub](https://github.com/new) (for example, `uttara-kannada-darshan`) without adding a duplicate README or `.gitignore`.
-2. In your project folder terminal, run:
-
-```bash
-git init
-git add .
-git commit -m "Initial commit: Uttara Kannada Darshan travel guide"
-git branch -M main
-git remote add origin https://github.com/<your-github-username>/uttara-kannada-darshan.git
-git push -u origin main
-```
-
----
-
-## 3. Deploy to Netlify (Free Plan)
+## 2. Deploy to Netlify (Free Plan)
 
 1. Sign in to [Netlify](https://app.netlify.com/) with your GitHub account.
 2. Click **Add new site → Import an existing project → Deploy with GitHub**.
@@ -109,7 +93,7 @@ git push -u origin main
 
 ---
 
-## 4. Connect Contact Form Emails to Your Inbox
+## 3. Connect Contact Form Emails to Your Inbox
 
 The static form in `index.html` already includes Netlify Forms wiring (`name="contact"`, `method="POST"`, `data-netlify="true"`, `data-netlify-honeypot="bot-field"`, a hidden `form-name`, and a custom email `subject` field), plus AJAX submission in `js/app.js`.
 
@@ -133,7 +117,7 @@ Follow these steps once your site is deployed on Netlify so submissions are emai
 
 ---
 
-## 5. Customization Guide
+## 4. Customization Guide
 
 ### Adding or Updating a Place
 
